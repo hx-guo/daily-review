@@ -2449,9 +2449,11 @@
         "published": "2026-09-03",
         "url": "https://arxiv.org/abs/2609.04419v1",
         "pdf_url": "https://arxiv.org/pdf/2609.04419v1",
-        "doi": null,
+        "doi": "10.1140/epjc/s10052-026-16565-4",
         "external_ids": {
-          "arxiv": "2609.04419"
+          "ads": "2026EPJC...86.1267K",
+          "arxiv": "2609.04419",
+          "doi": "10.1140/epjc/s10052-026-16565-4"
         },
         "pubdate": ""
       },
@@ -2481,11 +2483,11 @@
       },
       "dates": {
         "preprint": "2026-09-03",
-        "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
-        "received": "",
+        "accepted": "2026-10-18",
+        "published": "2026-11-05",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-09-07",
         "ingested": "2026-09-07"
       },
       "archive_date": "2026-09-03",
