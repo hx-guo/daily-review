@@ -1,0 +1,1334 @@
+{
+  "ingested": "2026-11-27",
+  "items": [
+    {
+      "paper": {
+        "id": "ads:2026MNRAS.553g1281M",
+        "source": "ads",
+        "title": "Magnetospheric flows in X-ray pulsars II: heating, cooling, and ionization degree at sub-critical accretion",
+        "authors": [
+          "Mushtukov, Alexander A.",
+          "Potekhin, Alexander Y.",
+          "Suleimanov, Valery F.",
+          "Yu, Andrew",
+          "Tsygankov, Sergey S."
+        ],
+        "abstract": "Magnetospheric accretion flows in X-ray pulsars shape their spectra, polarization, and variability. We model the thermal balance of the flow enveloping the neutron star magnetosphere in the sub-critical regime (<inline-formula><tex-math>$L \\lesssim 10^{37}\\, \\mathrm{erg\\, s^{-1}}$</tex-math></inline-formula>), where radiation forces do not control the dynamics and single Compton scatterings dominate. The energy budget includes Compton heating by surface X-rays, compressional (adiabatic) heating in the converging flow, and radiative cooling dominated by free--free emission and contributed also by cyclotron emission. We show that the interplay of these processes leads to efficient cooling of the flow in the inner magnetosphere. We compute the flow temperature profile as a function of luminosity and find that near the stellar surface the temperature can fall to a few tens of eV at <inline-formula><tex-math>$L \\lt 10^{35}\\, \\mathrm{erg\\, s^{-1}}$</tex-math></inline-formula>. Under such conditions, the accreting plasma, modelled here as pure hydrogen, is no longer fully ionized. In the strong magnetic fields typical for X-ray pulsars, such temperatures permit partial recombination of electrons and protons into neutral hydrogen. As a result, a significant fraction of the flow becomes weakly ionized, while external illumination ionizes this gas only partially within a geometrically thin layer immediately above the neutron star surface. This implies that magnetospheric accretion at low luminosities proceeds through a partially ionized medium, in contrast to the commonly assumed fully ionized flow.",
+        "categories": [
+          "astro-ph.HE",
+          "astro-ph.SR",
+          "accretion",
+          "accretion discs",
+          "stars: neutron",
+          "X-rays: binaries",
+          "High Energy Astrophysical Phenomena",
+          "Solar and Stellar Astrophysics"
+        ],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.553g1281M/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2607.10342",
+        "doi": "10.1093/mnras/stag1281",
+        "external_ids": {
+          "ads": "2026MNRAS.553g1281M",
+          "arxiv": "2607.10342",
+          "doi": "10.1093/mnras/stag1281"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 72,
+        "tags": [
+          "X 射线双星与吸积致密天体",
+          "中子星吸积"
+        ],
+        "layer": "core",
+        "reason": "论文主要科学问题直接属于团队关注的 X 射线双星与吸积致密天体物理，可服务 X 射线脉冲星吸积流、能谱与辐射机制研究。",
+        "relation": "direct",
+        "core_path": "science",
+        "evidence": "摘要明确建模 X 射线脉冲星磁层吸积流在亚临界区的热平衡，计算温度剖面并讨论低光度下吸积等离子体由完全电离转为部分电离。"
+      },
+      "summary": {
+        "paper_id": "ads:2026MNRAS.553g1281M",
+        "title_zh": "X射线脉冲星中的磁层流 II：亚临界吸积下的加热、冷却与电离度",
+        "team": "",
+        "tldr": "模拟亚临界吸积 X 射线脉冲星磁层流的热平衡与电离态，发现低光度下内磁层温度降至几十 eV、氢部分复合形成弱电离区域。",
+        "review": "",
+        "highlight": "首次定量计算亚临界 X 射线脉冲星磁层流的温度与电离度演化，揭示低温下氢部分复合，挑战完全电离流的传统假设；这对低光度回旋线、偏振形成有潜在影响。",
+        "relation": "",
+        "authors_en": "Alexander A. Mushtukov (Mullard Space Science Laboratory, University College London, UK; Astrophysics, Department of Physics, University of Oxford, UK), Alexander Y. Potekhin (Ioffe Institute, St Petersburg, Russia; Space Research Institute of the Russian Academy of Sciences, Moscow, Russia), Valery F. Suleimanov (Institut für Astronomie und Astrophysik, Kepler Center for Astro and Particle Physics, Universität Tübingen, Germany), et al.",
+        "corresponding_en": "Alexander A. Mushtukov",
+        "context_outlook": "本文延续作者在磁层流动力学方面的工作 [[Mushtukov+ 2024]]，在亚临界吸积条件下加入热平衡与电离计算；其电离平衡采用强磁场下部分电离氢等离子体的化学图像 [[Potekhin+ 1999]]，并利用强磁场原子物理的近似 [[Potekhin 2014]] 描述 H 原子束缚能与光电离截面。结果显示低光度下磁层内流温度可降至几十 eV，导致氢部分复合、形成弱电离区域，这与此前普遍采用的完全电离假设不同。未来需要在光谱与偏振建模中纳入部分电离效应，例如其对回旋散射特征和介质介电张量的影响 [[Potekhin+ 2004]]，并进一步考虑部分电离等离子体与磁场的非完全耦合及双极扩散 [[Ballester+ 2018]]。",
+        "citations": [
+          {
+            "label": "Mushtukov+ 2024",
+            "authors": "Mushtukov",
+            "year": "2024",
+            "title": "Magnetospheric flows in X-ray pulsars - I. Instability at super-Eddington regime of accretion",
+            "ref": "A. A. Mushtukov, A. Ingram, V. F. Suleimanov, N. DiLullo, M. Middleton, S. S. Tsygankov, M. van der Klis, and S. Portegies Zwart, Magnetospheric flows in X-ray pulsars - I. Instability at super-Eddington regime of accretion, MNRAS 530 (1), pp. 730–742.",
+            "arxiv": "2402.12965",
+            "doi": "10.1093/mnras/stae781",
+            "bibcode": "2024MNRAS.530..730M",
+            "url": "https://arxiv.org/abs/2402.12965",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Potekhin+ 1999",
+            "authors": "Potekhin",
+            "year": "1999",
+            "title": "Partially ionized hydrogen plasma in strong magnetic fields",
+            "ref": "A. Y. Potekhin, G. Chabrier, and Y. A. Shibanov, Partially ionized hydrogen plasma in strong magnetic fields, Phys. Rev. E 60 (2), pp. 2193–2208.",
+            "arxiv": "astro-ph/9907006",
+            "doi": "10.1103/PhysRevE.60.2193",
+            "bibcode": "1999PhRvE..60.2193P",
+            "url": "https://arxiv.org/abs/astro-ph/9907006",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Potekhin 2014",
+            "authors": "Potekhin",
+            "year": "2014",
+            "title": "Atmospheres and radiating surfaces of neutron stars",
+            "ref": "A. Y. Potekhin, Atmospheres and radiating surfaces of neutron stars, Physics Uspekhi 57 (8), pp. 735–770.",
+            "arxiv": "1403.0074",
+            "doi": "10.3367/UFNe.0184.201408a.0793",
+            "bibcode": "2014PhyU...57..735P",
+            "url": "https://arxiv.org/abs/1403.0074",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Potekhin+ 2004",
+            "authors": "Potekhin",
+            "year": "2004",
+            "title": "Electromagnetic Polarization in Partially Ionized Plasmas with Strong Magnetic Fields and Neutron Star Atmosphere Models",
+            "ref": "A. Y. Potekhin, D. Lai, G. Chabrier, and W. C. G. Ho, Electromagnetic Polarization in Partially Ionized Plasmas with Strong Magnetic Fields and Neutron Star Atmosphere Models, ApJ 612 (2), pp. 1034–1043.",
+            "arxiv": "astro-ph/0405383",
+            "doi": "10.1086/422679",
+            "bibcode": "2004ApJ...612.1034P",
+            "url": "https://arxiv.org/abs/astro-ph/0405383",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Ballester+ 2018",
+            "authors": "Ballester",
+            "year": "2018",
+            "title": "Partially Ionized Plasmas in Astrophysics",
+            "ref": "J. L. Ballester, I. Alexeev, M. Collados, T. Downes, R. F. Pfaff, H. Gilbert, M. Khodachenko, E. Khomenko, I. F. Shaikhislamov, R. Soler, E. Vázquez-Semadeni, and T. Zaqarashvili, Partially Ionized Plasmas in Astrophysics, Space Sci. Rev. 214 (2), pp. 58.",
+            "arxiv": "1707.07975",
+            "doi": "10.1007/s11214-018-0485-6",
+            "bibcode": "2018SSRv..214...58B",
+            "url": "https://arxiv.org/abs/1707.07975",
+            "source": "ads",
+            "verified": true
+          }
+        ]
+      },
+      "dates": {
+        "preprint": "2026-07-11",
+        "accepted": "",
+        "published": "2026-07-07",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-07-07",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "纯理论模拟工作，预测低光度下磁层流部分电离，但未经观测验证，属于常规增量而非推翻长期关键认识的已证实突破。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-27"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026MNRAS.tmp.2007S",
+        "source": "ads",
+        "title": "Popcorn EMRIs: Transient Gravitational Wave Signals and Their Analysis in Schwartz Space",
+        "authors": [
+          "Seoane, Pau Amaro",
+          "Tzanavaris, Kostas"
+        ],
+        "abstract": "This study investigates extreme-mass ratio inspirals (EMRIs) with orbital periods exceeding the observation windows of mHz gravitational wave detectors. During their early, highly eccentric stages, these systems produce periodic gravitational wave eruptions at pericentre, separated by long quiescent periods. We define these systems as \"popcorn EMRIs\"-bound, coherent binaries in a deterministic evolutionary phase. This distinguishes them from stochastic, non-coherent bursts associated with parabolic fly-bys. Using a steady-state model based on the phase-space continuity equation, we estimate the population within a Milky Way-like galaxy. Because these estimates depend on sensitive astrophysical variables like stellar relaxation and density profiles, our figures are illustrative rather than absolute. For a one-year observation baseline, we estimate a steady-state population of 200 to 2,000 popcorn EMRIs, significantly outnumbering the 10 to 88 continuously observable EMRIs. This yields an expected rate of 5 to 44 detectable eruptions per year. Despite high signal-to-noise ratios (exceeding 700 for Galactic Centre events), the low duty cycle confirms their transient nature. Standard data processing techniques, designed for continuous signals, often employ windowing that distorts eruption morphology and artificially reduces the signal-to-noise ratio. To address this, we establish a mathematical apparatus using based on standard smoothing techniques, in the theory of tempered distributions. We demonstrate that standard windowing techniques irreversibly degrade the signal-to-noise ratio of transient sources when the taper overlaps the eruption, and we utilize Schwartz space regularization to justify the direct Fourier transform as the energy-preserving estimator.",
+        "categories": [
+          "gr-qc",
+          "astro-ph.CO",
+          "General Relativity and Quantum Cosmology",
+          "Cosmology and Nongalactic Astrophysics"
+        ],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.tmp.2007S/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2512.04167",
+        "doi": "10.1093/mnras/stag2184",
+        "external_ids": {
+          "ads": "2026MNRAS.tmp.2007S",
+          "arxiv": "2512.04167",
+          "doi": "10.1093/mnras/stag2184"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 15,
+        "tags": [
+          "引力波",
+          "暂现信号分析"
+        ],
+        "layer": "edge",
+        "reason": "主题是未来 mHz 引力波暂现源及其数据分析，与团队高能暂现源和引力波电磁对应体/多信使目标仅有间接方法关联，缺乏直接高能观测或任务联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "论文研究 mHz 引力波探测器观测窗口外的 popcorn EMRIs，估计其 transient gravitational wave eruptions 并讨论 Fourier transform/windowing 信号分析；摘要未涉及高能辐射、电磁对应体、GECAM/Insight-HXMT/SVOM 等任务或 LIGO/Virgo/KAGRA 多信使触发。"
+      },
+      "summary": {
+        "paper_id": "ads:2026MNRAS.tmp.2007S",
+        "title_zh": "爆米花型EMRI：瞬态引力波信号及其在Schwartz空间中的分析",
+        "team": "",
+        "tldr": "论文研究轨道周期超过mHz探测器观测窗的“爆米花型EMRI”，估计银河系内种群与爆发率，并指出常规加窗会扭曲瞬态信号，提出用Schwartz空间正则化支持直接傅里叶变换作为保能量估计方法。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2025-12-03",
+        "accepted": "",
+        "published": "2026-11-13",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2025-12-03",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026MNRAS.tmp.2028T",
+        "source": "ads",
+        "title": "Extending an X-ray &amp; Mid-Infrared diagnostic for absorption in Active Galactic Nuclei to higher redshifts using NuSTAR and XMM-Newton",
+        "authors": [
+          "Turney, Ryan J.",
+          "Greenwell, C. L.",
+          "Alexander, D. M."
+        ],
+        "abstract": "Determining the Compton thick fraction (f<SUB>CT</SUB>) within the population of Active Galactic Nuclei (AGN) provides insight into the evolution and growth of Supermassive Black Holes. Measuring f<SUB>CT</SUB> requires methods of modelling the AGN column density (N<SUB>H</SUB>), typically through spectral fitting which requires high source counts, or estimation methods such as the band ratio. We extend an N<SUB>H</SUB> estimation method using the ratio of observed X-ray and MIR luminosity (log (L<SUB>2 - 10keV</SUB>/L<SUB>12μm</SUB>)), previously applied in the local universe (z &lt; 0.1), to a higher redshift. We used a sample of 47 bright AGN from the NuSTAR 80-month catalogue (NSS80) with a median redshift of &lt;z&gt; = 0.35 as the high redshift comparison, and we applied X-ray spectral fitting to the NuSTAR sources with physically motivated AGN models to provide N<SUB>H</SUB> constraints. The high-z relationship was found to be consistent with the same model as the low-z comparison, but with modestly different parameters which we determined to be due to a higher X-ray luminosity within the NSS80 sample. We applied the model to the full NSS80 catalogue to determine a statistical measure of the observed Compton thick fraction at <inline-formula><tex-math id=\"TM0006\" notation=\"LaTeX\">$f_{CT}=4.9^{+2.0}_{-2.3}\\%$</tex-math></inline-formula> to 1σ uncertainty, consistent with other recent low-z Swift/BAT measurements.",
+        "categories": [],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.tmp.2028T/abstract",
+        "pdf_url": null,
+        "doi": "10.1093/mnras/stag2203",
+        "external_ids": {
+          "ads": "2026MNRAS.tmp.2028T",
+          "doi": "10.1093/mnras/stag2203"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 18,
+        "tags": [
+          "AGN",
+          "X射线能谱",
+          "NuSTAR",
+          "XMM-Newton"
+        ],
+        "layer": "edge",
+        "reason": "主题为AGN吸收与超massive black hole种群统计，仅使用X射线任务数据，与高能暂现源及团队核心科学目标没有实质联系，故归为边缘关注。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "论文研究活动星系核（AGN）的Compton thick fraction与N_H估计，使用NuSTAR 80-month catalogue和X射线/MIR光度比，样本为z~0.35的AGN；未涉及高能暂现源、引力波电磁对应体、磁星、FRB、X射线双星暂现或团队暂现源任务触发/后随。"
+      },
+      "summary": {
+        "paper_id": "ads:2026MNRAS.tmp.2028T",
+        "title_zh": "利用NuSTAR和XMM-Newton将活动星系核吸收的X射线与中红外诊断方法扩展到更高红移",
+        "team": "",
+        "tldr": "该研究将基于X射线与中红外光度比估计活动星系核柱密度的诊断方法从低红移扩展到中 redshift，用NuSTAR 80个月目录中47个亮AGN（中位红移0.35）结合X射线能谱拟合验证模型一致性，并对全目录统计得到观测康普顿厚比例约4.9%。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "",
+        "accepted": "",
+        "published": "2026-11-17",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-11-17",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026MNRAS.tmp.2032I",
+        "source": "ads",
+        "title": "The 2MIG isolated AGNs - 3. Optical-IR variability and dust reverberation in the NLSy1 galaxies Mrk 42 and Mrk 493",
+        "authors": [
+          "Izviekova, I. O.",
+          "Vavilova, I. B.",
+          "Kompaniiets, O. V.",
+          "Zamora, O.",
+          "Clavero, R."
+        ],
+        "abstract": "We present an optical-infrared variability study of two isolated narrow-line Seyfert 1 galaxies, Mrk 42 and Mrk 493, using ZTF optical and WISE/NEOWISE W1/W2 light curves, supplemented by ATLAS, SDSS, Swift, and IAC80 data. We analyse colour-magnitude and flux-flux relations and measure optical-infrared reverberation lags using flux-randomisation and random-subset-selection (FR/RSS) realisations of the interpolated cross-correlation function after correcting the WISE light curves for the variable accretion-disc contribution. For Mrk 42, we obtain observed-frame lags of <inline-formula><tex-math id=\"TM0001\" notation=\"LaTeX\">$54^{+13}_{-33}$</tex-math></inline-formula> and <inline-formula><tex-math id=\"TM0002\" notation=\"LaTeX\">$62^{+7}_{-35}$</tex-math></inline-formula> d in W1 and W2, respectively. After applying the redshift/wavelength correction, these correspond to dust-response radii of <inline-formula><tex-math id=\"TM0003\" notation=\"LaTeX\">$0.045^{+0.011}_{-0.028}$</tex-math></inline-formula> and <inline-formula><tex-math id=\"TM0004\" notation=\"LaTeX\">$0.052^{+0.006}_{-0.029}$</tex-math></inline-formula> pc. For Mrk 493, the corresponding observed-frame lags are <inline-formula><tex-math id=\"TM0005\" notation=\"LaTeX\">$94^{+18}_{-21}$</tex-math></inline-formula> and <inline-formula><tex-math id=\"TM0006\" notation=\"LaTeX\">$111^{+26}_{-24}$</tex-math></inline-formula> d, giving corrected dust-response radii of <inline-formula><tex-math id=\"TM0007\" notation=\"LaTeX\">$0.078^{+0.015}_{-0.017}$</tex-math></inline-formula> and <inline-formula><tex-math id=\"TM0008\" notation=\"LaTeX\">$0.092^{+0.021}_{-0.020}$</tex-math></inline-formula> pc, respectively. Both galaxies show optical bluer-when-brighter behaviour, whereas their W1 - W2 responses differ: the relation is significant in Mrk 493 but not in Mrk 42, where host and circumnuclear dilution may be stronger. For Mrk 42, SDSS spectral decomposition provides a host-corrected active galactic nucleus (AGN) luminosity for the contextual broad-line region (BLR) comparison. The measured dust-response radii are broadly consistent with the low-luminosity extension and intrinsic scatter of published R<SUB>dust</SUB>-L<SUB>bol</SUB> relations. The major optical flare in Mrk 42 exhibits four broad internal maxima with an intra-flare timescale of approximately 45-47 d; non-uniform peak intervals and stochastic-model comparisons favour flare substructure within a broader accretion-driven event. Both galaxies follow the expected disc-hot-dust reverberation framework while exhibiting distinct colour and optical-variability phenomenology.",
+        "categories": [],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.tmp.2032I/abstract",
+        "pdf_url": null,
+        "doi": "10.1093/mnras/stag2200",
+        "external_ids": {
+          "ads": "2026MNRAS.tmp.2032I",
+          "doi": "10.1093/mnras/stag2200"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 15,
+        "tags": [
+          "活动星系核",
+          "光学-红外光变",
+          "尘埃回响"
+        ],
+        "layer": "edge",
+        "reason": "论文主题是活动星系核尘埃回响与光变，仅将 Swift 作为补充数据，与高能暂现源及团队任务目标没有实质联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题和摘要聚焦两个孤立窄线 Seyfert 1 星系 Mrk 42 与 Mrk 493 的光学-红外光变和尘埃回响，使用 ZTF/WISE/NEOWISE 光变并辅以 Swift 等数据；未涉及伽马暴、引力波对应体、磁星、FRB、X 射线双星暂现、TDE 或团队任务触发/定位/能谱方法。"
+      },
+      "summary": {
+        "paper_id": "ads:2026MNRAS.tmp.2032I",
+        "title_zh": "2MIG 孤立活动星系核 III：窄线塞弗特1型星系 Mrk 42 与 Mrk 493 的光学-红外光变与尘埃回响",
+        "team": "",
+        "tldr": "利用 ZTF 与 WISE/NEOWISE 等光变数据研究两个孤立窄线塞弗特1型星系，在扣除吸积盘贡献后测得 Mrk 42 与 Mrk 493 的尘埃回响时标分别约为 54-62 天和 94-111 天（静止系尘埃响应半径约 0.045-0.052 pc 与 0.078-0.092 pc），二者光学呈“越亮越蓝”，且结果与 R_dust-L_bol 关系的低光度延伸一致。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "",
+        "accepted": "",
+        "published": "2026-11-17",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-11-17",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026NCimC..49..118L",
+        "source": "ads",
+        "title": "Type-II seesaw effects on neutrino trident scattering",
+        "authors": [
+          "Li, Ming-Wei"
+        ],
+        "abstract": "",
+        "categories": [],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026NCimC..49..118L/abstract",
+        "pdf_url": null,
+        "doi": "10.1393/ncc/i2026-26118-0",
+        "external_ids": {
+          "ads": "2026NCimC..49..118L",
+          "doi": "10.1393/ncc/i2026-26118-0"
+        },
+        "pubdate": "2026-06-00"
+      },
+      "score": {
+        "score": 8,
+        "tags": [
+          "多信使触发与联合"
+        ],
+        "layer": "edge",
+        "reason": "该文属于粒子物理中微子散射理论研究，与团队高能暂现源和多信使观测目标没有实质联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题仅涉及 Type-II seesaw 对中微子三叉散射（neutrino trident scattering）的理论效应，未涉及高能暂现源、观测事件、任务数据或可直接采用的方法。"
+      },
+      "summary": {
+        "paper_id": "ads:2026NCimC..49..118L",
+        "title_zh": "Type-II 跷跷板机制对中微子三叉散射的影响",
+        "team": "",
+        "tldr": "研究 Type-II 跷跷板模型对中微子三叉散射过程的修正与影响。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "",
+        "accepted": "",
+        "published": "2026-06",
+        "published_precision": "month",
+        "published_source": "ads-pubdate",
+        "received": "",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-06-01",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PASP..138k4506D",
+        "source": "ads",
+        "title": "GPU Acceleration for Rapid Localization of LIGO/Virgo/KAGRA",
+        "authors": [
+          "Davis, Jacob",
+          "Singer, Leo"
+        ],
+        "abstract": "Multi-messenger astrophysics relies on observing multiple signals relating to a cosmic event. Collecting both gravitational waves and electromagnetic transients is challenging for compact binary mergers, as many electromagnetic signatures fade quickly after the merger, and observing the transients relies on rapidly inferring the sky location of the gravitational-wave source. BAYESTAR is an algorithm that uses gravitational-wave data from the Laser Interferometer Gravitational-Wave Observatory (LIGO), Virgo, and KAmioka GRAvitational Wave Detector (KAGRA) observatories to pinpoint the sky location of compact binary mergers within seconds of merger. The current implementation of BAYESTAR uses C and OpenMP to parallelize the CPU computations. We show that BAYESTAR can leverage GPU acceleration via JAX to improve deployment flexibility and achieve competitive speedups on consumer-grade GPUs, with median runtime improvements of up to a factor of five on server-grade hardware. The current version of the GPU code is available online at https://github.com/jacobldavis/ligo.skymap under the GNU General Public License v3.",
+        "categories": [
+          "Gravitational waves",
+          "GPU computing",
+          "Stellar mergers",
+          "Astronomical instrumentation"
+        ],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PASP..138k4506D/abstract",
+        "pdf_url": null,
+        "doi": "10.1088/1538-3873/aeb97b",
+        "external_ids": {
+          "ads": "2026PASP..138k4506D",
+          "doi": "10.1088/1538-3873/aeb97b"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 92,
+        "tags": [
+          "引力波电磁对应体",
+          "多信使触发与联合",
+          "直接服务上述科学目标的触发、后随、标定、分类、定位、时域分析、能谱分析、数据产品与方法"
+        ],
+        "layer": "core",
+        "reason": "该工作直接改进引力波源快速天区定位方法，赋能电磁对应体与多信使后随观测，直接服务团队多信使触发与联合目标。",
+        "relation": "enabling",
+        "core_path": "method",
+        "evidence": "摘要指出 BAYESTAR 利用 LIGO/Virgo/KAGRA 数据在并合后数秒内定位致密双星并合天区，且电磁对应体快速衰减使快速天区定位成为后随观测关键；论文用 JAX/GPU 加速 BAYESTAR，提升部署灵活性与运行速度，最高中位运行时间改进 5 倍。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PASP..138k4506D",
+        "title_zh": "GPU加速实现LIGO/Virgo/KAGRA快速天空定位",
+        "team": "",
+        "tldr": "展示BAYESTAR算法经JAX实现GPU加速，在消费级GPU上中位运行时间最多提升5倍。",
+        "review": "",
+        "highlight": "用JAX将BAYESTAR移植到GPU，避免手写CUDA，在服务器级硬件上中位加速达5倍，提升部署灵活性。",
+        "relation": "",
+        "authors_en": "Jacob Davis, Leo Singer",
+        "corresponding_en": "",
+        "context_outlook": "BAYESTAR已在LIGO/Virgo/KAGRA的快速引力波天空定位中发挥关键作用，此前实现基于C与OpenMP的CPU并行。本研究将其迁移至JAX，利用GPU并行能力，在消费级GPU上取得中位最高五倍加速。这一工作显示，高级数值框架可以降低异构计算在引力波天文学中的使用门槛。未来随着探测器灵敏度和数据速率提升，GPU/异构加速有望成为实时定位流水线的标准组件，并可能与其他后验采样或机器学习方法进一步融合。",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "",
+        "accepted": "2026-10-25",
+        "published": "2026-11-18",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-04-23",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-10-25",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "将已有BAYESTAR算法用JAX移植到GPU实现5倍加速，属工程优化与方法增量，未带来此前不可能的已证实能力或科学认识突破。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-27"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PDU....5402510C",
+        "source": "ads",
+        "title": "Gravitational wave echoes from spatial energy potentiality black holes: A parameter-free template for LIGO-Virgo-KAGRA remnants",
+        "authors": [
+          "Chishtie, Farrukh A."
+        ],
+        "abstract": "The principle of spatial energy potentiality (PSEP), a first-order transition between pre-temporal spatial energy and emergent Lorentzian phases within the unified standard model with emergent gravity effective field theory (USMEG-EFT), is applied in time-reversed configuration to the stationary remnant of gravitational collapse. An explicit potential with coexisting phases is given. The temporal order parameter is the squared lapse of the static exterior, which vanishes on the horizon; the Lorentzian phase ends there and the interior is replaced by a static spatial energy configuration, evading the Schwarzschild and Kerr singularities structurally. Perturbations obey the Regge-Wheeler equation with an inner boundary of reflectivity modulus exponentially close to unity and phase π at leading order. The boundary sits at fractional displacement ϵ ~ (ℓ<SUB>P</SUB>/r<SUB>s</SUB>)<SUP>2</SUP>ln (r<SUB>s</SUB>/ℓ<SUB>P</SUB>), producing echoes with delay <mml:math><mml:mrow><mml:mstyle><mml:mi>∆</mml:mi></mml:mstyle><mml:msub><mml:mi>t</mml:mi><mml:mrow><mml:mrow><mml:mi>e</mml:mi></mml:mrow><mml:mi>c</mml:mi><mml:mi>h</mml:mi><mml:mi>o</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:msubsup><mml:mi>κ</mml:mi><mml:mi>H</mml:mi><mml:mrow><mml:mo>-</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msubsup><mml:msup><mml:mi>c</mml:mi><mml:mrow><mml:mo>-</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msup><mml:mrow><mml:mo>|</mml:mo><mml:mi>ln</mml:mi><mml:mi>ϵ</mml:mi><mml:mo>|</mml:mo></mml:mrow></mml:mrow></mml:math>, with κ<SUB>H</SUB> the horizon surface gravity. The prediction is parameter-free: the delay is insensitive at the percent level to the order-unity coefficient in ϵ and changes by less than 0.1% under the most conservative boundary treatment. Numerical integration of the Regge-Wheeler barrier yields the echo transfer function, a non-geometric decay pattern, and a spectral comb. With the leading Kerr spin correction, the predicted delay for the GW150914 remnant is 261 ms, within 10% of the 0.29 s best fit of Abedi, Dykaar, and Afshordi. Predictions for eight LIGO-Virgo-KAGRA events provide search targets with no trials penalty and test whether merging remnants are classical black holes or horizonless dark compact objects.",
+        "categories": [
+          "Gravitational wave echoes",
+          "Black hole singularity resolution",
+          "Exotic compact objects",
+          "Spatial energy potentiality",
+          "Quasinormal modes",
+          "USMEG-EFT"
+        ],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PDU....5402510C/abstract",
+        "pdf_url": null,
+        "doi": "10.1016/j.dark.2026.102510",
+        "external_ids": {
+          "ads": "2026PDU....5402510C",
+          "doi": "10.1016/j.dark.2026.102510"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 62,
+        "tags": [
+          "多信使触发与联合",
+          "由暂现源样本驱动的总体统计、宇宙学与基础物理应用"
+        ],
+        "layer": "related",
+        "reason": "属于 LVK 引力波暂现与基础物理检验，和团队多信使/引力波方向相邻，但不涉及高能电磁对应体或 GECAM/HXMT/SVOM 任务，故为相关而非核心。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要提出参数自由的引力波回声模板，预测 GW150914 残留天体延迟 261 ms，并为八个 LIGO-Virgo-KAGRA 事件提供搜索目标，用于检验并合残留是经典黑洞还是无地平线暗致密天体。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PDU....5402510C",
+        "title_zh": "空间能量势黑洞的引力波回声：LIGO-Virgo-KAGRA 遗迹的无参数模板",
+        "team": "",
+        "tldr": "基于空间能量势原理构造无奇点黑洞遗迹模型，导出参数无关的内边界与回声时延模板，并对多例 LIGO-Virgo-KAGRA 事件给出可检验预测。",
+        "review": "",
+        "highlight": "从 USMEG-EFT 相变机制同时固定反射内边界位置、反射率和相位，回声时延不受 O(1) 系数影响，预测与 GW150914 已有最佳拟合在 10% 内一致。",
+        "relation": "",
+        "authors_en": "Farrukh A. Chishtie",
+        "corresponding_en": "",
+        "context_outlook": "既往回声研究多依赖唯象反射边界或致密天体参数猜测，缺乏从量子引力机制同时给出内边界位置、反射率和时延的模板。本文将空间能量势一阶相变逆向用于静态塌缩遗迹，以视界处平方 lapse 消失为序参量，使 Schwarzschild/Kerr 奇点被空间能量构型取代，并自然导出内边界在 ϵ ~ (ℓ_P/r_s)^2 ln(r_s/ℓ_P)、反射率模指数接近 1、相位为 π。由此得到的回声时延仅由表面引力和对数 ϵ 决定，对量级 O(1) 系数不敏感，因而具备参数无关的搜索价值。未来可将该模板推广到高阶自旋修正、准简正模式叠加与下一代探测器数据，并在更多 LIGO-Virgo-KAGRA 事件中开展盲检验，以更可靠地区分经典黑洞与无地平线暗致密天体。",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "",
+        "accepted": "",
+        "published": "2026-10-31",
+        "published_precision": "day",
+        "published_source": "crossref-created",
+        "received": "",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-10-31",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "纯理论模型给出引力波回声的可观测预测，回声信号本身尚未被独立证实，且与已有争议性拟合的一致性不构成已验证的突破性结果。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-27"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PDU....5402514T",
+        "source": "ads",
+        "title": "Padé-screened quantum-corrected black holes: Ringdown spectroscopy and extreme-mass-ratio dephasing as complementary gravitational-wave probes",
+        "authors": [
+          "Thippeswamy, K. R.",
+          "Narasimhamurthy, S. K."
+        ],
+        "abstract": "It remains unclear which gravitational-wave channel constrains which feature of a black-hole deformation. We address this for a new two-parameter family of static black holes in which the leading inverse-cube quantum correction to the Newtonian potential is resummed by a Padé approximant into a bounded mass function, <mml:math><mml:mrow><mml:mi>m</mml:mi><mml:mrow><mml:mo>(</mml:mo><mml:mi>r</mml:mi><mml:mo>)</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:mi>M</mml:mi><mml:mo>[</mml:mo><mml:mn>1</mml:mn><mml:mo>-</mml:mo><mml:mi>ϵ</mml:mi><mml:msup><mml:mi>ℓ</mml:mi><mml:mn>2</mml:mn></mml:msup><mml:mo>/</mml:mo><mml:mrow><mml:mo>(</mml:mo><mml:msup><mml:mi>r</mml:mi><mml:mn>2</mml:mn></mml:msup><mml:mo>+</mml:mo><mml:msup><mml:mi>ℓ</mml:mi><mml:mn>2</mml:mn></mml:msup><mml:mo>)</mml:mo></mml:mrow><mml:mo>]</mml:mo></mml:mrow></mml:math>. The screening amplitude ϵ and length ℓ fix a cubic horizon equation, an effective source obeying the null and weak energy conditions for ϵ &gt; 0, and a strictly positive axial perturbation potential. We compute the <mml:math><mml:mrow><mml:mi>l</mml:mi><mml:mo>=</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:math> and <mml:math><mml:mrow><mml:mi>l</mml:mi><mml:mo>=</mml:mo><mml:mn>3</mml:mn></mml:mrow></mml:math> quasinormal modes with a Chebyshev spectral solver, validated against Schwarzschild and time-domain evolutions, and evolve adiabatic extreme-mass-ratio inspirals with exact geodesic energetics. A Bayesian analysis of explicitly synthetic ringdown data shows that a third-generation event bounds the tail coefficient <mml:math><mml:mrow><mml:mi>κ</mml:mi><mml:mo>=</mml:mo><mml:mi>ϵ</mml:mi><mml:msup><mml:mrow><mml:mo>(</mml:mo><mml:mi>ℓ</mml:mi><mml:mo>/</mml:mo><mml:mi>M</mml:mi><mml:mo>)</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:msup></mml:mrow></mml:math> to |κ| &lt; 0.11 at 90% credibility and detects a benchmark deviation with <mml:math><mml:mrow><mml:mi>ln</mml:mi><mml:mi>B</mml:mi><mml:mo>=</mml:mo><mml:mn>6.86</mml:mn></mml:mrow></mml:math>. A year-long inspiral into a 10<SUP>6</SUP> M<SUB>⊙</SUB> black hole accumulates a dephasing |∆Φ| ≈ 7.71 × 10<SUP>4</SUP> |κ| rad ( ≈ 20% flux-model uncertainty), giving sensitivity to <mml:math><mml:mrow><mml:mrow><mml:mo>|</mml:mo><mml:mi>κ</mml:mi><mml:mo>|</mml:mo></mml:mrow><mml:mo>~</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>-</mml:mo><mml:mn>5</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math> when ℓ scales with mass; for fixed ℓ, stellar-mass ringdowns give the stronger bound. Because both channels depend predominantly on κ, combining them breaks the ϵ--ℓ degeneracy only weakly.",
+        "categories": [
+          "Black-hole ringdown",
+          "Quasinormal modes",
+          "Extreme-mass-ratio inspirals",
+          "Quantum-corrected black holes",
+          "Tests of general relativity",
+          "Bayesian inference"
+        ],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PDU....5402514T/abstract",
+        "pdf_url": null,
+        "doi": "10.1016/j.dark.2026.102514",
+        "external_ids": {
+          "ads": "2026PDU....5402514T",
+          "doi": "10.1016/j.dark.2026.102514"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 18,
+        "tags": [
+          "多信使触发与联合（LIGO/Virgo/KAGRA 引力波、IceCube 中微子）",
+          "由暂现源样本驱动的总体统计、宇宙学与基础物理应用"
+        ],
+        "layer": "edge",
+        "reason": "论文属于引力波黑洞基础物理检验，与团队高能暂现源及电磁/多信使联合观测目标无实质直接联系，仅主题相邻。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题和摘要集中于量子修正黑洞的 ringdown 光谱与 EMRI 去相位，使用合成 ringdown 数据和贝叶斯分析检验黑洞形变参数 κ；未涉及高能暂现、电磁对应体、GECAM/Insight-HXMT/SVOM 等任务数据或触发后随。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PDU....5402514T",
+        "title_zh": "Padé屏蔽量子修正黑洞：铃宕谱学与极端质量比退相位作为互补引力波探针",
+        "team": "",
+        "tldr": "该文研究Padé重求和量子修正黑洞双参数族，计算准正则模与极端质量比旋进退相位，并用贝叶斯分析比较铃宕和EMRI对参数κ的约束能力。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "",
+        "accepted": "",
+        "published": "2026-11-12",
+        "published_precision": "day",
+        "published_source": "crossref-created",
+        "received": "",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-11-12",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2027A&C....5801220M",
+        "source": "ads",
+        "title": "Sensitivity of binary black hole parameter estimation to waveform configurations in GWTC-5.0",
+        "authors": [
+          "McCurley, Thomas"
+        ],
+        "abstract": "Waveform models enter the likelihood used to infer the properties of gravitational-wave sources, so changing the waveform configuration can shift a posterior while the detector data remain fixed. This study compared released posterior samples from XPHM-ST and XPNR in the Gravitational-Wave Transient Catalog 5.0 (GWTC-5.0). Seventeen development events shaped the analysis. A balanced 18-event sample then tested three frozen hypotheses, and nine prospectively locked reserve events tested whether the effective-spin ordering repeated. After those stages were complete, a post-lock generalization analysis used the fixed set of all 87 non-development events; 78 passed an outcome-blind matched-settings audit. Posterior disagreement was measured using normalized Wasserstein-1 distance (NW1) as the primary metric, the mean separation between corresponding quantiles divided by the mean central 90% interval width. In the balanced sample, the predicted association between network signal-to-noise ratio (SNR) and posterior disagreement was weak and nonsignificant (<mml:math><mml:mrow><mml:mi>ρ</mml:mi><mml:mo>=</mml:mo><mml:mn>0.146</mml:mn></mml:mrow></mml:math>, one-sided permutation <mml:math><mml:mrow><mml:mi>p</mml:mi><mml:mo>=</mml:mo><mml:mn>0.283</mml:mn></mml:mrow></mml:math>), whereas the catalog screening score closely preserved the related complete-posterior ranking (<mml:math><mml:mrow><mml:mi>ρ</mml:mi><mml:mo>=</mml:mo><mml:mn>0.971</mml:mn></mml:mrow></mml:math>). Effective-spin NW1 exceeded luminosity-distance NW1 in all 18 events and in all nine prospective replication events. The full non-development frame changed the H1 interpretation: network SNR showed a moderate positive association with median four-parameter disagreement (<mml:math><mml:mrow><mml:mi>ρ</mml:mi><mml:mo>=</mml:mo><mml:mn>0.503</mml:mn></mml:mrow></mml:math>, bootstrap 95% interval 0.309--0.658, Holm-adjusted <mml:math><mml:mrow><mml:mi>p</mml:mi><mml:mo>=</mml:mo><mml:mn>2.0</mml:mn><mml:mo>×</mml:mo><mml:mn>1</mml:mn><mml:msup><mml:mrow><mml:mn>0</mml:mn></mml:mrow><mml:mrow><mml:mo>-</mml:mo><mml:mn>5</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math>). Effective-spin NW1 exceeded luminosity-distance NW1 in 75 of 78 events, with median paired difference 0.0525 (Holm-adjusted <mml:math><mml:mrow><mml:mi>p</mml:mi><mml:mo>=</mml:mo><mml:mn>6.28</mml:mn><mml:mo>×</mml:mo><mml:mn>1</mml:mn><mml:msup><mml:mrow><mml:mn>0</mml:mn></mml:mrow><mml:mrow><mml:mo>-</mml:mo><mml:mn>13</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math>); the ordering was therefore highly prevalent but not universal. It also held in 89 of 93 strict matched-settings pairs across the complete catalog. Exploratory analysis of the 78-event primary frame found that joint <mml:math><mml:mrow><mml:mo>(</mml:mo><mml:mi>q</mml:mi><mml:mo>,</mml:mo><mml:msub><mml:mrow><mml:mi>χ</mml:mi></mml:mrow><mml:mrow><mml:mi>eff</mml:mi></mml:mrow></mml:msub><mml:mo>)</mml:mo></mml:mrow></mml:math> sliced-Wasserstein distance tracked marginal <mml:math><mml:msub><mml:mrow><mml:mi>χ</mml:mi></mml:mrow><mml:mrow><mml:mi>eff</mml:mi></mml:mrow></mml:msub></mml:math> NW1 (<mml:math><mml:mrow><mml:mi>ρ</mml:mi><mml:mo>=</mml:mo><mml:mn>0.941</mml:mn></mml:mrow></mml:math>), while <mml:math><mml:msub><mml:mrow><mml:mi>χ</mml:mi></mml:mrow><mml:mrow><mml:mi>eff</mml:mi></mml:mrow></mml:msub></mml:math> NW1 exceeded <mml:math><mml:msub><mml:mrow><mml:mi>χ</mml:mi></mml:mrow><mml:mrow><mml:mi>p</mml:mi></mml:mrow></mml:msub></mml:math> NW1 in 70 events. Shift alignment with the first principal axis remained variable. Thus the selected-sample SNR null did not generalize, while the spin--distance ordering generalized strongly with identifiable exceptions. These results establish configuration sensitivity, not waveform accuracy, and do not isolate its causal waveform component.",
+        "categories": [
+          "Gravitational waves",
+          "Binary black holes",
+          "Waveform configurations",
+          "Bayesian statistics",
+          "Parameter estimation",
+          "Computational methods"
+        ],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2027A&C....5801220M/abstract",
+        "pdf_url": null,
+        "doi": "10.1016/j.ascom.2026.101220",
+        "external_ids": {
+          "ads": "2027A&C....5801220M",
+          "doi": "10.1016/j.ascom.2026.101220"
+        },
+        "pubdate": "2027-01-00"
+      },
+      "score": {
+        "score": 42,
+        "tags": [
+          "多信使触发与联合（LIGO/Virgo/KAGRA 引力波、IceCube 中微子）"
+        ],
+        "layer": "related",
+        "reason": "论文属于引力波双黑洞参数估计与波形系统误差研究，与团队多信使/高能暂现目标仅有间接方法背景联系，不直接服务电磁对应体或触发后随。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要比较 GWTC-5.0 中 XPHM-ST 与 XPNR 波形配置对双黑洞后验参数估计的影响，使用 NW1、有效自旋与光度距离差异等；未涉及电磁对应体、高能暂现触发或 GECAM/Insight-HXMT/SVOM 数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2027A&C....5801220M",
+        "title_zh": "GWTC-5.0 中波形构型对双黑洞参数估计的敏感性",
+        "team": "",
+        "tldr": "比较 GWTC-5.0 中 XPHM-ST 与 XPNR 波形配置下的后验样本，量化波形构型引起的双黑洞参数估计偏移并检验其可推广性。",
+        "review": "",
+        "highlight": "采用分阶段锁定假设与结果盲审计，避免常见的波形比较选择偏差；发现有效自旋的归一化 Wasserstein-1 距离几乎总是超过光度距离（75/78，且 89/93 严格匹配对），而 SNR 关联的显著性随样本范围变化。",
+        "relation": "",
+        "authors_en": "Thomas McCurley",
+        "corresponding_en": "",
+        "context_outlook": "既往研究已注意到波形模型选择会改变引力波源参数的后验，但许多比较易受事后选择影响。本研究将 GWTC-5.0 事件按开发、平衡验证、锁定复现与全部非开发样本分层，用归一化 Wasserstein-1 距离量化 XPHM-ST 与 XPNR 的后验差异，形成一种预注册式盲分析流程。结果表明选定样本中 SNR 与后验差异的关联并不显著，但在更大样本上呈现中等正相关，说明样本范围会改变结论。方法层面，这种冻结假设、事后审计和推广设计可减少波形比较中的选择偏差，为未来波形系统误差研究提供模板。随着第三代探测器带来更多高 SNR 事件，还需把该框架扩展到更多波形族、高阶多极与进动参数，以厘清模型不确定性与波形精度的因果贡献。",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "",
+        "accepted": "",
+        "published": "2026-11-14",
+        "published_precision": "day",
+        "published_source": "crossref-created",
+        "received": "",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-11-14",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "该论文是对 GWTC-5.0 中两种波形配置下双黑洞参数估计差异的方法学比较研究，属于常规增量分析，未报告新暂现事件、突破性探测或显著改变科学认识的结果，且作者明确声明仅确立配置敏感性而非波形准确性。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-27"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2027APh...18503311A",
+        "source": "ads",
+        "title": "Measurement of the muon flux at the Sanford Underground Research Facility with the LUX-ZEPLIN dark matter detector",
+        "authors": [
+          "Akerib, D. S.",
+          "Al Musalhi, A. K.",
+          "Alder, F.",
+          "Almquist, B. J.",
+          "Amarasinghe, C. S.",
+          "Ames, A.",
+          "Anderson, T. J.",
+          "Angelides, N.",
+          "Araújo, H. M.",
+          "Armstrong, J. E.",
+          "Arthurs, M.",
+          "Baker, A.",
+          "Balashov, S.",
+          "Bang, J.",
+          "Bargemann, J. W.",
+          "Barillier, E. E.",
+          "Beattie, K.",
+          "Bhatti, A.",
+          "Biesiadzinski, T. P.",
+          "Birch, H. J.",
+          "Bishop, E.",
+          "Blockinger, G. M.",
+          "Brew, C. A. J.",
+          "Brás, P.",
+          "Burdin, S.",
+          "Carmona-Benitez, M. C.",
+          "Carter, M.",
+          "Chawla, A.",
+          "Chen, H.",
+          "Chin, Y. T.",
+          "Chott, N. I.",
+          "Contreras, S.",
+          "Converse, M. V.",
+          "Coronel, R.",
+          "Cottle, A.",
+          "Cox, G.",
+          "Curran, D.",
+          "Dahl, C. E.",
+          "Darlington, I.",
+          "Dave, S.",
+          "David, A.",
+          "Delgaudio, J.",
+          "Dey, S.",
+          "de Viveiros, L.",
+          "Di Felice, L.",
+          "Ding, C.",
+          "Dobson, J. E. Y.",
+          "Druszkiewicz, E.",
+          "Dubey, S.",
+          "Dunbar, C. L.",
+          "Eriksen, S. R.",
+          "Fearon, N. M.",
+          "Fieldhouse, N.",
+          "Fiorucci, S.",
+          "Flaecher, H.",
+          "Fraser, E. D.",
+          "Fruth, T. M. A.",
+          "Gaemers, P. W.",
+          "Gaitskell, R. J.",
+          "Geffre, A.",
+          "Genovesi, J.",
+          "Ghag, C.",
+          "Ghamsari, J.",
+          "Ghosh, A.",
+          "Gibbons, R.",
+          "Gokhale, S.",
+          "Green, J.",
+          "van der Grinten, M. G. D.",
+          "Haiston, J. J.",
+          "Hall, C. R.",
+          "Hall, T.",
+          "Hampp, R. H.",
+          "Haselschwardt, S. J.",
+          "Hernandez, M. A.",
+          "Hertel, S. A.",
+          "Homenides, G. J.",
+          "Horn, M.",
+          "Huang, D. Q.",
+          "Hunt, D.",
+          "James, R. S.",
+          "Jacquet, E.",
+          "Jenkins, K.",
+          "Kaboth, A. C.",
+          "Kamaha, A. C.",
+          "Kannichankandy, M. K.",
+          "Khaitan, D.",
+          "Khazov, A.",
+          "Kim, J.",
+          "Kim, Y. D.",
+          "Kodroff, D.",
+          "Korolkova, E. V.",
+          "Kraus, H.",
+          "Kravitz, S.",
+          "Kreczko, L.",
+          "Kudryavtsev, V. A.",
+          "Lawes, C.",
+          "Leonard, D. S.",
+          "Lesko, K. T.",
+          "Levy, C.",
+          "Lin, J.",
+          "Lindote, A.",
+          "Lippincott, W. H.",
+          "Long, J.",
+          "Lopes, M. I.",
+          "Lorenzon, W.",
+          "Lu, C.",
+          "Luitz, S.",
+          "Mahajan, V.",
+          "Majewski, P. A.",
+          "Manalaysay, A.",
+          "Mannino, R. L.",
+          "Matheson, R. J.",
+          "Maupin, C.",
+          "McCarthy, M. E.",
+          "McKinsey, D. N.",
+          "McLaughlin, J.",
+          "Mclaughlin, J. B.",
+          "McMonigle, R.",
+          "Mitra, B.",
+          "Mizrachi, E.",
+          "Monzani, M. E.",
+          "Morå, K.",
+          "Morrison, E.",
+          "Mount, B. J.",
+          "Murdy, M.",
+          "Murphy, A. St. J.",
+          "Nelson, H. N.",
+          "Neves, F.",
+          "Nguyen, A.",
+          "O'Brien, C. L.",
+          "O'Shea, F. H.",
+          "Olcina, I.",
+          "Oliver-Mallory, K. C.",
+          "Orpwood, J.",
+          "Oyulmaz, K. Y.",
+          "Palladino, K. J.",
+          "Pannifer, N. J.",
+          "Parveen, N.",
+          "Patton, S. J.",
+          "Penning, B.",
+          "Pereira, G.",
+          "Perry, E.",
+          "Pershing, T.",
+          "Piepke, A.",
+          "Poudel, S. S.",
+          "Qie, Y.",
+          "Reichenbacher, J.",
+          "Rhyne, C. A.",
+          "Rischbieter, G. R. C.",
+          "Ritchey, E.",
+          "Riyat, H. S.",
+          "Rosero, R.",
+          "Rowe, N. J.",
+          "Rushton, T.",
+          "Rynders, D.",
+          "Saltão, S.",
+          "Santone, D.",
+          "Sargeant, I.",
+          "Sazzad, A. B. M. R.",
+          "Schnee, R. W.",
+          "Sehr, G.",
+          "Shafer, B.",
+          "Shaw, S.",
+          "Sherman, W.",
+          "Shi, K.",
+          "Shutt, T.",
+          "Silva, C.",
+          "Sinev, G.",
+          "Siniscalco, J.",
+          "Slivar, A. M.",
+          "Smith, R.",
+          "Softley-Brown, A.",
+          "Solovov, V. N.",
+          "Sorensen, P.",
+          "Soria, J.",
+          "Sumner, T. J.",
+          "Swain, A.",
+          "Szydagis, M.",
+          "Tiedt, D. R.",
+          "Timalsina, M.",
+          "Tovey, D. R.",
+          "Tranter, J.",
+          "Trask, M.",
+          "Trengove, K.",
+          "Tripathi, M.",
+          "Usón, A.",
+          "Vaitkus, A. C.",
+          "Valentino, O.",
+          "Velan, V.",
+          "Wang, A.",
+          "Wang, J. J.",
+          "Wang, Y.",
+          "Weeldreyer, L.",
+          "Whitis, T. J.",
+          "Wild, K.",
+          "Williams, M.",
+          "Winnicki, J.",
+          "Wolf, L.",
+          "Wolfs, F. L. H.",
+          "Woodford, S.",
+          "Woodward, D.",
+          "Wright, C. J.",
+          "Xia, Q.",
+          "Xu, J.",
+          "Xu, Y.",
+          "Yeh, M.",
+          "Yeum, D.",
+          "Young, J.",
+          "Zha, W.",
+          "Zhang, H.",
+          "Zhang, T.",
+          "Zhou, Y."
+        ],
+        "abstract": "High-energy cosmic-ray muons reaching deep underground laboratories can cause events in detectors that mimic signals expected from dark matter particles, neutrinos, or rare decays. Knowledge of the muon flux and energy spectrum is important for evaluating the background rate caused by muons and their secondaries. In this paper, we report the measurement of the cosmic-ray muon flux in the Davis Campus of the Sanford Underground Research Facility with the LUX-ZEPLIN detector. Using 366.4 days of exposure, the muon rate through the detector was measured as <mml:math><mml:mrow><mml:mn>10.94</mml:mn><mml:mo>±</mml:mo><mml:mn>0.1</mml:mn><mml:msub><mml:mrow><mml:mn>7</mml:mn></mml:mrow><mml:mrow><mml:mtext>stat.</mml:mtext></mml:mrow></mml:msub><mml:mspace></mml:mspace><mml:msup><mml:mrow><mml:mtext>day</mml:mtext></mml:mrow><mml:mrow><mml:mo>-</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math> with energy thresholds of 20 MeV in the inner xenon detector and 8 MeV in the outer liquid scintillator detector. This rate corresponds to a muon flux of <mml:math><mml:mrow><mml:mrow><mml:mo>(</mml:mo><mml:mn>5.09</mml:mn><mml:mo>±</mml:mo><mml:mn>0.0</mml:mn><mml:msub><mml:mrow><mml:mn>8</mml:mn></mml:mrow><mml:mrow><mml:mtext>stat.</mml:mtext></mml:mrow></mml:msub><mml:mo>±</mml:mo><mml:mn>0.1</mml:mn><mml:msub><mml:mrow><mml:mn>0</mml:mn></mml:mrow><mml:mrow><mml:mtext>sys.</mml:mtext></mml:mrow></mml:msub><mml:mo>)</mml:mo></mml:mrow><mml:mo>×</mml:mo><mml:mn>1</mml:mn><mml:msup><mml:mrow><mml:mn>0</mml:mn></mml:mrow><mml:mrow><mml:mo>-</mml:mo><mml:mn>9</mml:mn></mml:mrow></mml:msup><mml:mspace></mml:mspace><mml:msup><mml:mrow><mml:mtext>cm</mml:mtext></mml:mrow><mml:mrow><mml:mo>-</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:msup><mml:msup><mml:mrow><mml:mtext>s</mml:mtext></mml:mrow><mml:mrow><mml:mo>-</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math> in the Davis Cavern.",
+        "categories": [
+          "hep-ex",
+          "Dark matter experiment",
+          "Cosmic-ray muons",
+          "Underground detectors",
+          "High Energy Physics - Experiment"
+        ],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2027APh...18503311A/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2602.16799",
+        "doi": "10.1016/j.astropartphys.2026.103311",
+        "external_ids": {
+          "ads": "2027APh...18503311A",
+          "arxiv": "2602.16799",
+          "doi": "10.1016/j.astropartphys.2026.103311"
+        },
+        "pubdate": "2027-02-00"
+      },
+      "score": {
+        "score": 5,
+        "tags": [],
+        "layer": "edge",
+        "reason": "该论文属暗物质实验的宇宙线缪子本底测量，与团队高能暂现源科学问题和任务能力没有实质联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题与摘要聚焦 LUX-ZEPLIN 暗物质探测器对 Sanford 地下实验室宇宙线缪子通量与本底的测量（10.94 day⁻¹、5.09×10⁻⁹ cm⁻² s⁻¹），用于评估暗物质/中微子探测的本底，未涉及伽马暴、磁星、FRB、引力波对应体、X 射线双星或任何高能暂现源，也未使用 GECAM、Insight-HXMT、SVOM 等团队任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2027APh...18503311A",
+        "title_zh": "利用LUX-ZEPLIN暗物质探测器测量桑福德地下研究设施的μ子通量",
+        "team": "",
+        "tldr": "该论文利用LUX-ZEPLIN探测器366.4天的数据测量了桑福德地下研究设施戴维斯校区的宇宙线μ子率和通量，为评估μ子及其次级粒子造成的本底提供依据。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-02-18",
+        "accepted": "",
+        "published": "2026-10-24",
+        "published_precision": "day",
+        "published_source": "crossref-created",
+        "received": "",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-02-18",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2027NewA..13102684C",
+        "source": "ads",
+        "title": "XMM-Newton long look on the spectral properties of the bright X-ray sources found in NGC 1365",
+        "authors": [
+          "Chanu, Laishram Tarubi",
+          "Devi, A. Senorita"
+        ],
+        "abstract": "Using multiple XMM-Newton observations of NGC 1365 from 2003 to 2024, we analyzed the spectral properties of ten X-ray sources with net counts exceeding 100, among which seven were classified as Ultraluminous X-ray sources (ULXs), while three of them are more consistent with X-ray binaries. We revisited the well-studied ULXs, X-1 and X-2 using newly available observations and examined their spectral evolution. Several sources exhibit significant long-term luminosity and spectral variations, while others remain remarkably stable throughout the observational period. In particular, X-2 exhibits strong variability consistent with a transient source, whereas X-6 maintains nearly constant spectral properties and luminosity, indicative of persistent accretion. For a subset of observations, X-1, X-2 and X-5, the inclusion of a soft thermal component together with a hard power-law tail suggested the presence of complex accretion structures and possible near or super-Eddington accretion states. Sources X-3, X-4, X-6, X-8, and X-9 predominantly display hard spectral states, with occasional mild transitions between softer and harder regimes. X-5 remains nearly constant except for a soft, low-luminosity state in the August 2003 observation, characterized by a steeper photon index (<mml:math><mml:mo>~</mml:mo></mml:math>3.06). Such intermittent spectral variations observed in some sources may be attributed to changes in accretion rate and disk--corona coupling. X-7 remains spectrally hard with relatively low luminosity, consistent with an X-ray binary in the low/hard state. Another subset of observations of the sources X-1, X-5 and X-6 can be adequately fitted with the two-thermal-component model, revealing distinct cool and hot thermal components indicating enhanced spectral complexity. X-10 exhibits a long-term spectral transition from the ULX regime toward the X-ray binary regime. Overall, the X-ray source population of NGC 1365 exhibits diverse spectral characteristics and accretion behaviors, ranging from persistent hard ULXs to transient systems and sources approaching the X-ray binary luminosity regime. The observed spectral diversity and the occasional requirement for multiple spectral components suggest changes in the relative contributions of different regions of the accretion flow, possibly associated with variations in accretion rate and disk-corona coupling.",
+        "categories": [
+          "Accretion",
+          "Accretion disks",
+          "Galaxies: Individual (NGC 1365)",
+          "X-ray binaries",
+          "ULXs"
+        ],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2027NewA..13102684C/abstract",
+        "pdf_url": null,
+        "doi": "10.1016/j.newast.2026.102684",
+        "external_ids": {
+          "ads": "2027NewA..13102684C",
+          "doi": "10.1016/j.newast.2026.102684"
+        },
+        "pubdate": "2027-02-00"
+      },
+      "score": {
+        "score": 78,
+        "tags": [
+          "X 射线双星与吸积致密天体",
+          "高能暂现天体",
+          "X 射线能谱分析"
+        ],
+        "layer": "core",
+        "reason": "论文直接研究吸积致密天体（ULX/XRB）的 X 射线能谱、暂现行为和吸积态，服务团队 X 射线双星与吸积物理目标。",
+        "relation": "direct",
+        "core_path": "science",
+        "evidence": "摘要分析 NGC 1365 中 10 个 X 射线源（7 个 ULX、3 个 XRB）的 XMM-Newton 长期能谱，发现 X-2 呈暂现源式强变异性、X-10 从 ULX 向 XRB 过渡，并讨论吸积率与盘-冕耦合导致的能谱态变化。"
+      },
+      "summary": {
+        "paper_id": "ads:2027NewA..13102684C",
+        "title_zh": "XMM-Newton 对 NGC 1365 中明亮 X 射线源光谱性质的长时标观测",
+        "team": "",
+        "tldr": "利用 2003–2024 年多次 XMM-Newton 观测，分析 NGC 1365 中 10 个亮 X 射线源（7 个 ULX、3 个 X 射线双星候选体）的光谱性质与长期演化。",
+        "review": "",
+        "highlight": "亮点：20 余年长基线样本统一分析，揭示 X-6 持续稳定、X-2 暂现强变、X-10 从 ULX 过渡到 XRB 等多样吸积行为，并对部分源发现双热成分或软热+硬幂律谱。",
+        "relation": "",
+        "authors_en": "Laishram Tarubi Chanu, A. Senorita Devi",
+        "corresponding_en": "",
+        "context_outlook": "既往对 NGC 1365 中 ULX 的研究多集中于 X-1、X-2 等单个源的短时标谱拟合，较少对全源群做跨 20 年的统一光谱比较。本文利用 2003–2024 年多次 XMM-Newton 数据，把 ULX 与 X 射线双星候选体置于同一框架，发现持续稳定、暂现活动以及 ULX 向 XRB 过渡等多种吸积状态，说明盘–冕耦合和吸积率变化是关键因素。未来结合 NuSTAR、XRISM 等宽波段/高分辨率观测，有望进一步分离盘与冕成分并检验近超爱丁顿吸积模型。对 NGC 1365 这类近邻星系的长期监测，也将成为追踪 ULX 演化和源态转变的重要探针。",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "",
+        "accepted": "",
+        "published": "2026-11-02",
+        "published_precision": "day",
+        "published_source": "crossref-created",
+        "received": "",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-11-02",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "对已知 NGC 1365 X 射线源群的长基线光谱再分析属常规增量工作，未提出突破性新认识或此前不可能的已证实能力。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-27"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2027NewA..13102689C",
+        "source": "ads",
+        "title": "LAMOST J052016.79+345651.7: An EW-type binary with emission line spectra and infrared excess",
+        "authors": [
+          "Chen, Y. H.",
+          "Duan, C. M.",
+          "Yu, Y."
+        ],
+        "abstract": "LAMOST J052016.79+345651.7 was identified as an EW-type eclipsing binary with an orbital period of 0.3507818d in r-band by Chen et al. when studying the periodic variable stars based on the ZTF telescope. We processed the photometric data from seven TESS sectors and noted that the orbital period might show a tentative indication of a decrease. This decrease is attributed to angular momentum loss via physical mechanisms including magnetic braking and gravitational wave radiation. The detailed light curve seems to exhibit signatures of physical mechanisms beyond those associated with orbital motion. All 19 low resolution spectra from LAMOST exhibit prominent H<mml:math><mml:mi>α</mml:mi></mml:math> emission lines, along with clear N II and S II emission lines, indicating that LAMOST J052016.79+345651.7 contains optically thin, warm ionized gas with extremely low electron density. The spectral energy distribution fitting to the multi-band data from Pan-STARRS, 2MASS, and WISE reveals that this source has an infrared excess. Doppler tomography of the emission lines from 19 spectra supports a mass flow from the primary star to the secondary star, as well as a backflow from the impact shock. Some of this material, after cooling, may contribute to the observed infrared excess. We performed light curve fitting and evolutionary simulation study on LAMOST J052016.79+345651.7 using PHOEBE and MESA, respectively. The best-fit model obtained from light curve fitting indicates a moderate inclination of 48 degrees and a shallow contact configuration with a <mml:math><mml:mrow><mml:mi>f</mml:mi><mml:mi>i</mml:mi><mml:mi>l</mml:mi><mml:mi>l</mml:mi><mml:mi>o</mml:mi><mml:mi>u</mml:mi><mml:msub><mml:mrow><mml:mi>t</mml:mi></mml:mrow><mml:mrow><mml:mi>f</mml:mi><mml:mi>a</mml:mi><mml:mi>c</mml:mi><mml:mi>t</mml:mi><mml:mi>o</mml:mi><mml:mi>r</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> of 0.0859. Evolutionary simulations of two 1.118<mml:math><mml:msub><mml:mrow><mml:mi>M</mml:mi></mml:mrow><mml:mrow><mml:mo>⊙</mml:mo></mml:mrow></mml:msub></mml:math> component stars can broadly reproduce the observed parameters. This binary system is expected to evolve into a blue straggler star in the future. Future LAMOST medium resolution time-domain spectra of LAMOST J052016.79+345651.7, if obtained, could offer an opportunity to reveal more detailed physical processes.",
+        "categories": [
+          "Binary-eclipsing binary (EW)-emission lines-infrared excess"
+        ],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2027NewA..13102689C/abstract",
+        "pdf_url": null,
+        "doi": "10.1016/j.newast.2026.102689",
+        "external_ids": {
+          "ads": "2027NewA..13102689C",
+          "doi": "10.1016/j.newast.2026.102689"
+        },
+        "pubdate": "2027-02-00"
+      },
+      "score": {
+        "score": 8,
+        "tags": [
+          "X射线双星与吸积致密天体",
+          "多信使触发与联合"
+        ],
+        "layer": "edge",
+        "reason": "该文是普通食双星的光变与光谱研究，虽涉及双星和引力波辐射背景，但与高能暂现源及团队任务目标没有直接联系，属于边缘关注。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "论文研究的是 EW 型食双星 LAMOST J052016.79+345651.7，基于 TESS 光变、LAMOST 光谱、红外 excess 和 PHOEBE/MESA 模型；摘要仅提及引力波辐射作为角动量损失机制，并无高能暂现、X/γ 射线观测、致密天体吸积或任务触发/后随的实质内容。"
+      },
+      "summary": {
+        "paper_id": "ads:2027NewA..13102689C",
+        "title_zh": "LAMOST J052016.79+345651.7：一具有发射线光谱和红外超的EW型双星",
+        "team": "",
+        "tldr": "结合TESS测光、LAMOST光谱和多波段SED及PHOEBE/MESA模型，分析该EW型双星的周期变化、发射线、红外超与演化，发现其为浅接触中等倾角系统并预计未来演化为蓝离散星。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "",
+        "accepted": "",
+        "published": "2026-11-14",
+        "published_precision": "day",
+        "published_source": "crossref-created",
+        "received": "",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-11-14",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2027RAA....27b5015Y",
+        "source": "ads",
+        "title": "AT 2023rcq: A Nuclear Flare in Coincidence with a High-energy Neutrino",
+        "authors": [
+          "Yang, Ruo-Heng",
+          "Wang, Zhong-Xiang",
+          "Zhu, Li-Tao",
+          "Lang, Man",
+          "Devanand, P. U.",
+          "Gupta, Alok C."
+        ],
+        "abstract": "We analyze the photometric and spectroscopic data for AT 2023rcq, a transient flare hosted in the quasar SDSS J014926.13+074311.1 at redshift z = 0.539. The flare appeared to have optical light curves of a tidal disruption event (TDE) type, i.e., a fast rise followed with a slow decay, and was accompanied with a delayed mid-infrared (MIR) flare. More interestingly, a high-energy (HE) neutrino event IC-240327A was found to be detected at the time of the MIR flare. Such temporal and positional coincidence cases have been found for TDEs and the nuclear accretion flares with strong accompanying MIR flares, suggesting TDEs and the accretion flares as potential HE-neutrino emitters. We determine the properties of AT 2023rcq. Based on the results from the light-curve fitting and spectral analysis, in which an optical spectrum obtained by us during the flare is used, AT 2023rcq is likely not a TDE. Also the strength of its MIR flare is relatively weak compared to the sample of the nuclear accretion flares. We discuss AT 2023rcq as a case that may represent a sample of similar properties. Investigations to build such a sample and their possible association with HE neutrinos are warranted.",
+        "categories": [
+          "galaxies: nuclei",
+          "galaxies: active",
+          "neutrinos"
+        ],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2027RAA....27b5015Y/abstract",
+        "pdf_url": null,
+        "doi": "10.1088/1674-4527/ae9844",
+        "external_ids": {
+          "ads": "2027RAA....27b5015Y",
+          "doi": "10.1088/1674-4527/ae9844"
+        },
+        "pubdate": "2027-02-00"
+      },
+      "score": {
+        "score": 88,
+        "tags": [
+          "多信使触发与联合",
+          "高能暂现天体：TDE、X/γ 射线暂现",
+          "中微子",
+          "核区暂现/吸积耀发"
+        ],
+        "layer": "core",
+        "reason": "论文以核区暂现耀发与高能中微子的符合为科学问题，直接服务团队多信使与高能暂现源目标。",
+        "relation": "direct",
+        "core_path": "science",
+        "evidence": "摘要研究 AT 2023rcq 核区耀发与高能中微子 IC-240327A 在时间/位置上的符合，讨论 TDE 与核吸积耀发作为高能中微子发射体，并检验其是否为 TDE；直接关联多信使高能暂现源科学。"
+      },
+      "summary": {
+        "paper_id": "ads:2027RAA....27b5015Y",
+        "title_zh": "AT 2023rcq：与高能中微子同时发生的核耀斑",
+        "team": "",
+        "tldr": "分析红移 0.539 类星体 SDSS J014926.13+074311.1 中的耀发 AT 2023rcq，发现其光学光变类似 TDE 但光变拟合与光谱分析表明可能不是 TDE，中红外耀发相对较弱；该耀发与高能中微子 IC-240327A 时空重合，提示需系统研究此类弱中红外核吸积耀发作为潜在中微子源。",
+        "review": "",
+        "highlight": "在延迟出现的中红外耀发时刻探测到高能中微子 IC-240327A，形成时间与位置上的符合；结合光学光谱和光变拟合排除典型 TDE 性质，指出这类较弱中红外核吸积耀发可能代表值得关注的潜在中微子源群体。",
+        "relation": "",
+        "authors_en": "Ruo-Heng Yang, Zhong-Xiang Wang, Li-Tao Zhu et al.",
+        "corresponding_en": "",
+        "context_outlook": "既往研究中，潮汐瓦解事件（TDE）和伴有强中红外耀发的核吸积耀发被认为是可能的高能中微子源。AT 2023rcq 的光学光变虽呈快升慢降的 TDE 形态，但光谱和光变拟合结果不支持其为 TDE，且其中红外耀发相对核吸积耀发样本偏弱。该事例表明，与中微子时空符合的核耀发未必是明亮或典型 TDE，可能存在一类性质相似但中红外辐射较弱的群体。未来应构建更大样本，系统检验这类弱中红外核吸积耀发与高能中微子的统计关联及物理机制。",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "",
+        "accepted": "2026-08-05",
+        "published": "2026-11-16",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-04-09",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-08-05",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "单源观测研究，耀发性质本身不确定（可能非TDE、MIR耀发偏弱），与中微子的符合仅为时空巧合性提示，作者自己也呼吁后续构建样本验证，未构成突破性或重大进展。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-27"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2027RAA....27b5016Z",
+        "source": "ads",
+        "title": "Timing and Polarization Study of PSR J1846-0258 with IXPE, EP-FXT, and NICER",
+        "authors": [
+          "Zhao, Zi-Xin",
+          "Wang, Xian-Ao",
+          "Ge, Ming-Yu",
+          "Zhang, Juan",
+          "Liu, Cong-Zhan",
+          "Zhang, Yi-Fei"
+        ],
+        "abstract": "We present a joint X-ray timing, spectral, and polarization study of the pulsar PSR J1846-0258 using observations from the Imaging X-ray Polarimetry Explorer (IXPE), the Einstein Probe Follow-up X-ray Telescope (EP-FXT), and the Neutron Star Interior Composition Explorer (NICER). IXPE observations obtained in 2025 April enable detailed timing and polarization analyses, yielding a well-defined pulse profile. Phase-resolved polarization measurements are performed in the 2--5 keV band, and a phase-averaged polarization degree (PD) of 12.2% ± 3.2% is derived, providing constraints on the X-ray polarization properties of this source. The polarization parameters do not show variations across the rotational phase, considering the current statistical quality. The relatively low polarization level suggests a complex magnetic-field geometry in the pulsar, which is similar to young pulsars, such as the Crab pulsar. The combined spectral analysis shows no statistically significant variability in the X-ray flux over this period from these observations.",
+        "categories": [
+          "(stars:) pulsars: individual (PSR J1846-0258)",
+          "polarization",
+          "X-rays: stars"
+        ],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2027RAA....27b5016Z/abstract",
+        "pdf_url": null,
+        "doi": "10.1088/1674-4527/ae9842",
+        "external_ids": {
+          "ads": "2027RAA....27b5016Z",
+          "doi": "10.1088/1674-4527/ae9842"
+        },
+        "pubdate": "2027-02-00"
+      },
+      "score": {
+        "score": 60,
+        "tags": [
+          "中子星/脉冲星",
+          "X射线定时与偏振",
+          "Einstein Probe/NICER任务"
+        ],
+        "layer": "related",
+        "reason": "研究对象为孤立旋转动力脉冲星的X射线定时与偏振，方法能力与团队邻近，但不直接服务高能暂现源主线，故判为相关。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要联合 IXPE、EP-FXT、NICER 对 PSR J1846-0258 开展 X 射线定时、能谱与偏振分析，给出脉冲轮廓和相位平均偏振度，未涉及暂现暴发、触发或后随事件。"
+      },
+      "summary": {
+        "paper_id": "ads:2027RAA....27b5016Z",
+        "title_zh": "PSR J1846-0258 的 IXPE、EP-FXT 与 NICER 计时与偏振研究",
+        "team": "",
+        "tldr": "利用 IXPE、EP-FXT 和 NICER 对脉冲星 PSR J1846-0258 进行 X 射线计时、光谱与偏振研究，测得相位平均偏振度 12.2% ± 3.2%，未见相位变化与通量显著变化。",
+        "review": "",
+        "highlight": "给出 PSR J1846-0258 的 X 射线相位分辨偏振测量；约 12% 的低偏振度且不随相位变化，暗示与蟹状脉冲星类似的复杂磁场几何，多仪器联合观测确认该时段通量稳定。",
+        "relation": "",
+        "authors_en": "Zi-Xin Zhao, Xian-Ao Wang, Ming-Yu Ge et al.",
+        "corresponding_en": "",
+        "context_outlook": "年轻脉冲星的 X 射线偏振已成为诊断其磁层磁场几何的重要手段。此前对蟹状脉冲星等源的观测已揭示复杂、偏离简单偶极磁场的偏振特征。本文对 PSR J1846-0258 的 IXPE 观测获得 2–5 keV 相位分辨偏振，相位平均偏振度约 12% 且未见相位依赖，支持该源具有类似的复杂磁场结构。同时 EP-FXT 与 NICER 的联合光谱未显示通量显著变化，暗示观测期间源处于相对稳定状态。随着 IXPE 曝光增加以及爱因斯坦探针等高灵敏度设备的快速后随，未来有望对更多高能脉冲星开展相分辨偏振统计和磁场几何系统研究。",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "",
+        "accepted": "2026-07-29",
+        "published": "2026-11-16",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-05-02",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-07-29",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "对单一已知脉冲星的偏振度测量属常规单源参数更新，~12%偏振度与蟹状脉冲星类似，无突破性发现或认知颠覆。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-27"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2027RAA....27b5029Z",
+        "source": "ads",
+        "title": "Interpretation of the Prompt Observations of EP240414a and its Multi-window Predictions",
+        "authors": [
+          "Zhao, Peng-Chong",
+          "Lan, Mi-Xiang",
+          "Dai, Zi-Gao"
+        ],
+        "abstract": "In recent years, especially after the Einstein Probe (EP) satellite started observations, abundant data of the fast X-ray transients (FXTs) had been accumulated. EP240414a is such an event with clear light curves and energy spectrum observations. We assume that the prompt radiation of EP240414a is from multiple shells and fit the prompt observations of the transient with four synchrotron radiation models. With the inferred parameters, we predict its multi-window properties (including light curve, energy spectrum and polarizations) and discuss the detection prospect of such an event by the Low-energy Polarimetry Detector (LPD) on board POLAR-2 and of its optical counterpart by Liverpool Telescope (LT). Because the rise and decay indices of the predicted light curve of the thermal accelerating model are both steeper than the observations, the model is rejected. Our parametric model could account for the observations of EP240414a. The inferred bulk Lorentz factor, energy of the electrons and the size of the radiation region are all smaller compared with these of the gamma-ray burst prompt phase. There are two polarization degree (PD) plateaus, connected around the peak energy, for both time-resolved and time-integrated PD spectra. The predicted PD will increase in general with observational frequency from optical band to X-rays. The field of view of POLAR-2/LPD covers the ~20% sky. The upper limit of the detection rate by LPD is around 56 for the FXTs without gamma-ray counterpart. The predicted time-integrated PD can range from 2% to 73% for FXTs without gamma-ray counterpart. The predicted time-integrated PD of the optical counterpart can reach ~47% with the ordered field in the radiation region.",
+        "categories": [
+          "stars: magnetic field",
+          "polarization",
+          "radiation mechanisms: non-thermal",
+          "shock waves"
+        ],
+        "published": "2026-11-22",
+        "url": "https://ui.adsabs.harvard.edu/abs/2027RAA....27b5029Z/abstract",
+        "pdf_url": null,
+        "doi": "10.1088/1674-4527/ae9849",
+        "external_ids": {
+          "ads": "2027RAA....27b5029Z",
+          "doi": "10.1088/1674-4527/ae9849"
+        },
+        "pubdate": "2027-02-00"
+      },
+      "score": {
+        "score": 88,
+        "tags": [
+          "高能暂现天体",
+          "X/γ 射线暂现",
+          "Einstein Probe",
+          "辐射机制与偏振"
+        ],
+        "layer": "core",
+        "reason": "论文直接解释 EP 快速 X 射线暂现的 prompt 观测并给出多窗口探测预测，直接服务高能暂现源与 EP 任务目标。",
+        "relation": "direct",
+        "core_path": "observation",
+        "evidence": "摘要明确以 Einstein Probe 观测到的快速 X 射线暂现 EP240414a 为对象，利用其清晰光变曲线和能谱观测拟合 prompt 辐射，并预测多波段光变、能谱和偏振及 POLAR-2/LPD、Liverpool Telescope 的探测前景。"
+      },
+      "summary": {
+        "paper_id": "ads:2027RAA....27b5029Z",
+        "title_zh": "EP240414a 的瞬时观测解释及其多窗口预测",
+        "team": "",
+        "tldr": "该文用四种同步辐射模型拟合 EP240414a 瞬时辐射，排除热加速模型，并用参数化模型预测其多窗口光变、能谱与偏振。",
+        "review": "",
+        "highlight": "将 EP240414a 瞬时辐射视为多壳层同步辐射，以参数化模型拟合观测并推断辐射区参数；预测 POLAR-2/LPD 对无伽马射线对应体 FXT 的探测率上限约 56，光学对应体时间积分偏振度可达约 47%。",
+        "relation": "",
+        "authors_en": "Peng-Chong Zhao, Mi-Xiang Lan, Zi-Gao Dai",
+        "corresponding_en": "",
+        "context_outlook": "快速 X 射线暂现源（FXT）样本在爱因斯坦探针（EP）时代快速积累，其中 EP240414a 具有清晰光变和能谱观测。本研究假设其瞬时辐射来自多个壳层，采用四种同步辐射模型拟合，排除热加速模型，并给出多窗口光变、能谱和偏振预言。这为未来 POLAR-2/LPD 的 X/伽马射线偏振巡天和 Liverpool Telescope 等光学后随观测提供了可检验的定量预期。随着样本扩大与多波段偏振测量开展，此类模型可进一步区分不同辐射机制并限制辐射区磁场结构。",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "",
+        "accepted": "2026-08-01",
+        "published": "2026-11-19",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-05-09",
+        "ingested": "2026-11-27"
+      },
+      "archive_date": "2026-08-01",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "该文用已知同步辐射模型拟合单源 EP240414a 并给出未经实测验证的偏振与探测率预测，属常规增量与纯理论可观测预测，未推翻关键认识或带来已证实的新能力。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-27"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    }
+  ]
+}
