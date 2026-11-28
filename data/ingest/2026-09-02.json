@@ -1634,9 +1634,11 @@
         "published": "2026-08-31",
         "url": "https://arxiv.org/abs/2609.00157v1",
         "pdf_url": "https://arxiv.org/pdf/2609.00157v1",
-        "doi": null,
+        "doi": "10.1007/JHEP11(2026)125",
         "external_ids": {
-          "arxiv": "2609.00157"
+          "ads": "2026JHEP...11..125G",
+          "arxiv": "2609.00157",
+          "doi": "10.1007/JHEP11(2026)125"
         },
         "pubdate": ""
       },
@@ -1664,11 +1666,11 @@
       },
       "dates": {
         "preprint": "2026-08-31",
-        "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
-        "received": "",
+        "accepted": "2026-10-15",
+        "published": "2026-11-12",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-09-04",
         "ingested": "2026-09-02"
       },
       "archive_date": "2026-08-31",

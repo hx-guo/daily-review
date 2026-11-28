@@ -1,0 +1,2621 @@
+{
+  "ingested": "2026-11-28",
+  "items": [
+    {
+      "paper": {
+        "id": "ads:2026APSOS...100220F",
+        "source": "ads",
+        "title": "Analysis of LIGO glitches during the first part of the fourth LIGO-Virgo-KAGRA observing run",
+        "authors": [
+          "Ferreira, Tabata Aira",
+          "González, Gabriela",
+          "Salas, Osvaldo"
+        ],
+        "abstract": "This paper presents an analysis of noise transients observed in data from the Laser Interferometer Gravitational-Wave Observatory during the first part of the fourth observing run, using the unsupervised machine learning technique t-distributed stochastic neighbor embedding (t-SNE) to examine the behavior of glitch groups. Based on the t-SNE output, we apply agglomerative clustering in combination with the silhouette score to determine the optimal number of groups. We then track these groups over time and investigate correlations between their occurrence and environmental or instrumental conditions. At the Livingston observatory, the most common glitches during O4a were seasonal and associated with ground motion, whereas at Hanford, the most prevalent glitches were related to instrumental conditions.",
+        "categories": [
+          "astro-ph.IM",
+          "gr-qc",
+          "Instrumentation and Methods for Astrophysics",
+          "General Relativity and Quantum Cosmology"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026APSOS...100220F/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2512.03440",
+        "doi": "10.1103/nz94-2p7q",
+        "external_ids": {
+          "ads": "2026APSOS...100220F",
+          "arxiv": "2512.03440",
+          "doi": "10.1103/nz94-2p7q"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 58,
+        "tags": [
+          "多信使触发与联合"
+        ],
+        "layer": "related",
+        "reason": "该工作通过表征 LIGO 噪声瞬变支持引力波数据质量与触发，间接服务多信使后随，但不直接研究高能暂现源或电磁对应体。",
+        "relation": "enabling",
+        "core_path": "method",
+        "evidence": "标题和摘要聚焦 LIGO O4a 数据中的噪声瞬变/glitch，使用 t-SNE 与聚类分析 glitch 分组，并研究其与环境和仪器条件的相关性。"
+      },
+      "summary": {
+        "paper_id": "ads:2026APSOS...100220F",
+        "title_zh": "LIGO 第四次观测运行第一阶段 glitch 分析",
+        "team": "",
+        "tldr": "利用 t-SNE 无监督聚类分析 LIGO O4a 期间的 glitch，发现 Livingston 主要受季节性地动影响，Hanford 主要与静电驱动系统相关。",
+        "review": "",
+        "highlight": "完全无监督的 t-SNE + 层次聚类 + 轮廓系数流程自动识别 glitch 群体并追踪月际演化；成功将 LLO 与 LHO 的主要暂态噪声分别关联到微震和 ESD 仪器条件，为跨探测器快速定位 glitch 来源提供了可推广范式。",
+        "relation": "",
+        "authors_en": "Tabata Aira Ferreira (Louisiana State University, Baton Rouge, LA 70803, USA), Gabriela González (Louisiana State University, Baton Rouge, LA 70803, USA), Osvaldo Salas (Louisiana State University, Baton Rouge, LA 70803, USA)",
+        "corresponding_en": "",
+        "context_outlook": "噪声暂现（glitch）研究持续连接着数据质量与引力波搜索：从早期散射光建模到 Gravity Spy 众包分类，已积累形态学基础。本文继承 [[Ferreira & González 2025]] 提出的基于 Omicron 非聚类触发构建高维表示并用 t-SNE 降维的无监督路径，系统应用于 LIGO O4a 数据，并加入层次聚类与轮廓系数自动确定群体。与同期 [[Soni+ 2025]] 的探测器表征结论相互印证，本文揭示出 Livingston 的主要 glitch 群体显著受微震地面运动季节性调制，而 Hanford 的宽带 glitch 则与静电驱动系统电压波动高度相关。展望未来，该方法仅依赖 Omicron 类触发器，易于推广至 Virgo 和 KAGRA；结合探测器日志与辅助通道的自动关联，有望形成从聚类、追踪到源头定位的半自动化流水线，进一步提升对仪器瞬态噪声的快速诊断与缓解能力。",
+        "citations": [
+          {
+            "label": "Ferreira & González 2025",
+            "authors": "Ferreira",
+            "year": "2025",
+            "title": "Using t-sne for characterizing glitches in ligo detectors",
+            "ref": "T. A. Ferreira and G. González (2025) Using t-sne for characterizing glitches in ligo detectors. Classical and Quantum Gravity 42 (10), pp. 105010.",
+            "arxiv": "2412.16796",
+            "doi": "10.1088/1361-6382/add3b5",
+            "bibcode": "2025CQGra..42j5010F",
+            "url": "https://arxiv.org/abs/2412.16796",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Soni+ 2025",
+            "authors": "Soni",
+            "year": "2025",
+            "title": "LIGO detector characterization in the first half of the fourth observing run",
+            "ref": "S. Soni, B. Berger, D. Davis, F. Di Renzo, A. Effler, T. Ferreira, J. Glanzer, E. Goetz, G. González, A. Helmling-Cornell, et al. (2025) LIGO detector characterization in the first half of the fourth observing run. Classical and Quantum Gravity 42 (8), pp. 085016.",
+            "arxiv": "2409.02831",
+            "doi": "10.1088/1361-6382/adc4b6",
+            "bibcode": "2025CQGra..42h5016S",
+            "url": "https://arxiv.org/abs/2409.02831",
+            "source": "ads",
+            "verified": true
+          }
+        ]
+      },
+      "dates": {
+        "preprint": "2025-12-03",
+        "accepted": "",
+        "published": "2026-11-17",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-05-09",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2025-12-03",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "对 LIGO O4a glitch 的 t-SNE 聚类与归因分析属于常规数据质量表征增量工作，未报告新暂现事件、突破性探测或对科学认识的显著改变。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-28"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026CQGra..43v5011D",
+        "source": "ads",
+        "title": "Thermodynamics and interior structure of density-responsive regular black holes",
+        "authors": [
+          "Drobczyk, Martin"
+        ],
+        "abstract": "This work studies regular black holes motivated by the scalar sector of density-responsive gravity (DRG). An algebraic prescription with phenomenological local running maps a Gaussian matter profile to a diagnostic density profile. A pressure check shows that this profile does not solve the full static DRG equations. It serves only to select an effective metric family with two horizons. The extremal mass is calibrated to <inline-formula> <mml:math><mml:mrow><mml:mrow><mml:msub><mml:mi>M</mml:mi><mml:mrow><mml:mo>min</mml:mo></mml:mrow></mml:msub></mml:mrow><mml:mo>=</mml:mo><mml:msqrt><mml:mn>1</mml:mn><mml:mo>+</mml:mo><mml:mi>A</mml:mi><mml:mrow><mml:mo>/</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:msqrt><mml:mstyle></mml:mstyle><mml:mrow><mml:msub><mml:mi>M</mml:mi><mml:mrow><mml:mrow><mml:mi>P</mml:mi></mml:mrow></mml:mrow></mml:msub></mml:mrow><mml:mo>≃</mml:mo><mml:mn>1.006</mml:mn><mml:mstyle></mml:mstyle><mml:mrow><mml:msub><mml:mi>M</mml:mi><mml:mrow><mml:mrow><mml:mi>P</mml:mi></mml:mrow></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:math></inline-formula>, where <inline-formula> <mml:math><mml:mrow><mml:mi>A</mml:mi><mml:mo>=</mml:mo><mml:mn>0.024</mml:mn></mml:mrow></mml:math></inline-formula> is the historical scalar response amplitude. A fit to <inline-formula> <mml:math><mml:mrow><mml:mi>ρ</mml:mi><mml:mo>(</mml:mo><mml:mi>r</mml:mi><mml:mo>)</mml:mo><mml:mo>=</mml:mo><mml:msub><mml:mi>ρ</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mi>exp</mml:mi><mml:mo>⁡</mml:mo><mml:mo>[</mml:mo><mml:mo>-</mml:mo><mml:mo>(</mml:mo><mml:mi>r</mml:mi><mml:mrow><mml:mo>/</mml:mo></mml:mrow><mml:msub><mml:mi>r</mml:mi><mml:mi>c</mml:mi></mml:msub><mml:msup><mml:mo>)</mml:mo><mml:mi>n</mml:mi></mml:msup><mml:mo>]</mml:mo></mml:mrow></mml:math></inline-formula> selects <inline-formula> <mml:math><mml:mrow><mml:mi>n</mml:mi><mml:mo>=</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:math></inline-formula>. The temperature is nonmonotonic, reaching <inline-formula> <mml:math><mml:mrow><mml:mrow><mml:msubsup><mml:mi>T</mml:mi><mml:mrow><mml:mi>H</mml:mi></mml:mrow><mml:mrow><mml:mo>max</mml:mo></mml:mrow></mml:msubsup></mml:mrow><mml:mo>=</mml:mo><mml:mn>0.025</mml:mn><mml:mtext> </mml:mtext><mml:mn>47</mml:mn><mml:mstyle></mml:mstyle><mml:mrow><mml:msub><mml:mi>M</mml:mi><mml:mrow><mml:mrow><mml:mi>P</mml:mi></mml:mrow></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:math></inline-formula> at <inline-formula> <mml:math><mml:mrow><mml:mi>M</mml:mi><mml:mo>=</mml:mo><mml:mn>1.332</mml:mn><mml:mstyle></mml:mstyle><mml:mrow><mml:msub><mml:mi>M</mml:mi><mml:mrow><mml:mrow><mml:mi>P</mml:mi></mml:mrow></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:math></inline-formula> before vanishing at <inline-formula> <mml:math><mml:mrow><mml:mrow><mml:msub><mml:mi>M</mml:mi><mml:mrow><mml:mo>min</mml:mo></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:math></inline-formula>. The calculation verifies the generic scaling near extremality <inline-formula> <mml:math><mml:mrow><mml:msub><mml:mrow><mml:mi>Z</mml:mi></mml:mrow><mml:mrow><mml:mrow><mml:mi>tr</mml:mi></mml:mrow></mml:mrow></mml:msub><mml:mo>∝</mml:mo><mml:mo>(</mml:mo><mml:mi>M</mml:mi><mml:mo>-</mml:mo><mml:mrow><mml:msub><mml:mi>M</mml:mi><mml:mrow><mml:mo>min</mml:mo></mml:mrow></mml:msub></mml:mrow><mml:msup><mml:mo>)</mml:mo><mml:mrow><mml:mo>-</mml:mo><mml:mn>1</mml:mn><mml:mrow><mml:mo>/</mml:mo></mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math></inline-formula> of a static lapse diagnostic for <inline-formula> <mml:math><mml:mrow><mml:mi>n</mml:mi><mml:mo>=</mml:mo><mml:mn>2</mml:mn><mml:mo>,</mml:mo><mml:mn>3</mml:mn><mml:mo>,</mml:mo><mml:mn>4</mml:mn><mml:mo>,</mml:mo><mml:mn>6</mml:mn></mml:mrow></mml:math></inline-formula> and for the Hayward and Bardeen controls. A regulated integral of coordinate time between the horizons provides a static cavity diagnostic, not a prediction of echoes of gravitational waves. The remaining area entropy equals the area entropy already lost at <inline-formula> <mml:math><mml:mrow><mml:msub><mml:mi>M</mml:mi><mml:mrow><mml:mrow><mml:mi>cross</mml:mi></mml:mrow></mml:mrow></mml:msub><mml:mrow><mml:mo>/</mml:mo></mml:mrow><mml:msub><mml:mi>M</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mo>=</mml:mo><mml:mn>0.707</mml:mn><mml:mtext> </mml:mtext><mml:mn>107</mml:mn><mml:mo>≃</mml:mo><mml:mn>1</mml:mn><mml:mrow><mml:mo>/</mml:mo></mml:mrow><mml:msqrt><mml:mn>2</mml:mn></mml:msqrt></mml:mrow></mml:math></inline-formula>. This geometric crossing does not establish a Page curve or unitarity. The endpoint area entropy is below <inline-formula> <mml:math><mml:mrow><mml:mn>2.6</mml:mn><mml:mi>%</mml:mi></mml:mrow></mml:math></inline-formula> of the initial Bekenstein--Hawking entropy for <inline-formula> <mml:math><mml:mrow><mml:msub><mml:mi>M</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mo>=</mml:mo><mml:mn>5</mml:mn><mml:mstyle></mml:mstyle><mml:mrow><mml:msub><mml:mi>M</mml:mi><mml:mrow><mml:mrow><mml:mi>P</mml:mi></mml:mrow></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:math></inline-formula> and below <inline-formula> <mml:math><mml:mrow><mml:mn>0.03</mml:mn><mml:mi>%</mml:mi></mml:mrow></mml:math></inline-formula> for <inline-formula> <mml:math><mml:mrow><mml:msub><mml:mi>M</mml:mi><mml:mn>0</mml:mn></mml:msub><mml:mo>=</mml:mo><mml:mn>50</mml:mn><mml:mstyle></mml:mstyle><mml:mrow><mml:msub><mml:mi>M</mml:mi><mml:mrow><mml:mrow><mml:mi>P</mml:mi></mml:mrow></mml:mrow></mml:msub></mml:mrow></mml:mrow></mml:math></inline-formula>. An inverse source reconstruction confirms an isotropic core of de Sitter type but retains the pressure mismatch. An exploratory collapse calculation with an imposed bounce factor produces bounded configurations with <inline-formula> <mml:math><mml:mrow><mml:mn>1</mml:mn><mml:mo>-</mml:mo><mml:mn>2</mml:mn><mml:mi>m</mml:mi><mml:mrow><mml:mo>/</mml:mo></mml:mrow><mml:mi>r</mml:mi><mml:mo>&lt;</mml:mo><mml:mn>0</mml:mn></mml:mrow></mml:math></inline-formula> without establishing formation of the calibrated geometry. The robust results are the calibrated thermodynamics and generic scaling near extremality.",
+        "categories": [
+          "gr-qc",
+          "hep-th",
+          "regular black holes",
+          "Hawking radiation",
+          "extremal endpoints",
+          "density-responsive gravity",
+          "near-extremal scaling",
+          "General Relativity and Quantum Cosmology",
+          "High Energy Physics - Theory"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026CQGra..43v5011D/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2611.18705",
+        "doi": "10.1088/1361-6382/aebebc",
+        "external_ids": {
+          "ads": "2026CQGra..43v5011D",
+          "arxiv": "2611.18705",
+          "doi": "10.1088/1361-6382/aebebc"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 8,
+        "tags": [
+          "黑洞物理",
+          "正则黑洞",
+          "Hawking辐射",
+          "理论引力"
+        ],
+        "layer": "edge",
+        "reason": "该文属正则黑洞热力学与理论引力研究，与团队高能暂现源科学目标无实质直接联系，仅可作为致密天体背景。 ",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要研究密度响应引力标量部门启发的正则黑洞热力学、内部结构、极端质量标定、近极端标度与熵，未涉及暂现源观测、GECAM/Insight-HXMT/SVOM等任务数据、引力波电磁对应体、FRB、TDE或吸积暂现现象。"
+      },
+      "summary": {
+        "paper_id": "ads:2026CQGra..43v5011D",
+        "title_zh": "密度响应正则黑洞的热力学与内部结构",
+        "team": "",
+        "tldr": "论文在密度响应引力的标量扇区框架下构造双视界正则黑洞度规族，标定其质量与热力学量（温度非单调、极值附近标度行为），并评估内部结构、熵与塌缩诊断。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-11-06",
+        "accepted": "2026-11-05",
+        "published": "2026-11-20",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-04-08",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-11-05",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026EPJC...86.1313C",
+        "source": "ads",
+        "title": "Modeling individual nearby radio galaxies as ultra-high-energy cosmic-ray accelerators",
+        "authors": [
+          "Colaço, Andressa",
+          "Azeredo, Gabriel",
+          "Parillo, Isadora",
+          "de Oliveira, Cainã",
+          "de Souza, Vitor"
+        ],
+        "abstract": "",
+        "categories": [
+          "astro-ph.HE",
+          "Physical Sciences",
+          "Astronomical and Space Sciences",
+          "High Energy Astrophysical Phenomena"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026EPJC...86.1313C/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2602.23458",
+        "doi": "10.1140/epjc/s10052-026-16558-3",
+        "external_ids": {
+          "ads": "2026EPJC...86.1313C",
+          "arxiv": "2602.23458",
+          "doi": "10.1140/epjc/s10052-026-16558-3"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 12,
+        "tags": [
+          "多信使触发与联合（LIGO/Virgo/KAGRA 引力波、IceCube 中微子）"
+        ],
+        "layer": "edge",
+        "reason": "该论文主题为射电星系作为超高能宇宙线加速器的模型研究，与团队高能暂现源及任务观测目标无实质直接联系，仅属邻近多信使背景。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题仅涉及将邻近射电星系建模为超高能宇宙线加速器；摘要信息缺失，标题与分类中未出现暂现源、GECAM/Insight-HXMT/SVOM 任务、触发/后随观测或中微子联合分析等具体内容。"
+      },
+      "summary": {
+        "paper_id": "ads:2026EPJC...86.1313C",
+        "title_zh": "将近邻射电星系逐个建模为超高能宇宙线加速器",
+        "team": "",
+        "tldr": "这篇论文对近邻射电星系逐个建模，考察它们作为超高能宇宙线加速源的可能性。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-02-26",
+        "accepted": "2026-10-18",
+        "published": "2026-11-13",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-05-27",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-02-26",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026EPJC...86.1332B",
+        "source": "ads",
+        "title": "A high-precision statistical analysis of the SN1987A neutrino temporal distribution",
+        "authors": [
+          "Bozza, Riccardo Maria",
+          "di Risi, Vigilante",
+          "Oliviero, Veronica",
+          "Ricciardi, Giulia",
+          "Vissani, Francesco"
+        ],
+        "abstract": "",
+        "categories": [
+          "hep-ph",
+          "astro-ph.HE",
+          "hep-ex",
+          "High Energy Physics - Phenomenology",
+          "High Energy Astrophysical Phenomena",
+          "High Energy Physics - Experiment"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026EPJC...86.1332B/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2605.06401",
+        "doi": "10.1140/epjc/s10052-026-16527-w",
+        "external_ids": {
+          "ads": "2026EPJC...86.1332B",
+          "arxiv": "2605.06401",
+          "doi": "10.1140/epjc/s10052-026-16527-w"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 45,
+        "tags": [
+          "多信使触发与联合",
+          "高能暂现天体"
+        ],
+        "layer": "related",
+        "reason": "SN1987A 中微子时间分布与多信使暂现相关，但主要是历史超新星中微子的统计分析，对团队高能暂现任务目标仅为间接参考。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题表明论文对 SN1987A 中微子时间分布做高精度统计分析，属于中微子多信使与超新星暂现背景，但未涉及 GECAM/Insight-HXMT/SVOM 等高能触发、后随或团队直接观测目标。"
+      },
+      "summary": {
+        "paper_id": "ads:2026EPJC...86.1332B",
+        "title_zh": "对 SN1987A 中微子时间分布的高精度统计分析",
+        "team": "",
+        "tldr": "通过区分本征/相对时间偏移并对 Kamiokande-II、IMB、Baksan 做统一 χ² 对齐，将 SN1987A 绝对定时精度提升至亚秒，并首次定量判定首个 Kamiokande-II 事件更可能来自吸积相 IBD 而非中子化暴 ES。",
+        "review": "",
+        "highlight": "首次估计 Baksan 与 Kamiokande-II 相对 IMB 的 RTO 及其误差，使绝对定时不确定度降低两个量级至亚秒；对 K1 事件做多维护似然分析，给出 IBD 相对 ES 的似然比 3–6，把以往定性假设变成定量约束。",
+        "relation": "",
+        "authors_en": "Riccardo Maria Bozza (Dipartimento di Fisica E. Pancini, Università di Napoli Federico II and INFN, Sezione di Napoli), Vigilante di Risi (ICTP-AP, University of Chinese Academy of Sciences), Veronica Oliviero (Dipartimento di Fisica E. Pancini, Università di Napoli Federico II and INFN, Sezione di Napoli), et al.",
+        "corresponding_en": "",
+        "context_outlook": "早期对 SN1987A 的时间分析曾把探测器间相对时钟偏移（RTO）作为显式参数，如 [[Burrows+ 1987]]；但自 [[Loredo+ 1989]] 起，后续多数分析转向探测器内部延迟（ITO），长期未再直接估计 RTO 及其误差。本文在此基础上重新引入并严格区分 ITO/RTO，并以 IMB 绝对时钟为参考，使 Kamiokande-II 与 Baksan 的绝对时间精度提升约两个数量级；所用的时间参数化模型延续 [[Bozza+ 2025]] 的似然框架。对 K1 事件是否来自中子化暴的弹性散射，早期 [[Krivoruchenko 1989]] 已从角分布提出候选，而本文首次将时间、能量、非高斯角分布和 MSW 振荡同时纳入定量比较，并与 [[Vissani+ 2009]] 的时间积分分析相互印证，得出 IBD 优势约 3–6 倍。展望方面，该 RTO 方法可直接用于 [[Fiorillo+ 2023]] 这类数值模拟的 SN 中微子流，未来银河超新星结合引力波毫秒级定时，有望进一步提升对中子化暴和早期坍缩动力学的解析能力。",
+        "citations": [
+          {
+            "label": "Burrows+ 1987",
+            "authors": "Burrows",
+            "year": "1987",
+            "title": "Neutrinos from SN 1987A",
+            "ref": "A. Burrows and J. M. Lattimer, Neutrinos from SN 1987A, Astrophys. J. Lett. 318, pp. L63–L68. External Links: Document",
+            "arxiv": "",
+            "doi": "10.1086/184938",
+            "bibcode": "1987ApJ...318L..63B",
+            "url": "https://doi.org/10.1086/184938",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Loredo+ 1989",
+            "authors": "Loredo",
+            "year": "1989",
+            "title": "Neutrino from SN1987A: Implications for cooling of the nascent neutron star and the mass of the electron anti-neutrino",
+            "ref": "T. J. Loredo and D. Q. Lamb, Neutrino from SN1987A: Implications for cooling of the nascent neutron star and the mass of the electron anti-neutrino, Annals N. Y. Acad. Sci. 571, pp. 601–630. External Links: Document",
+            "arxiv": "",
+            "doi": "10.1111/j.1749-6632.1989.tb50547.x",
+            "bibcode": "1989NYASA.571..601L",
+            "url": "https://doi.org/10.1111/j.1749-6632.1989.tb50547.x",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Bozza+ 2025",
+            "authors": "Bozza",
+            "year": "2025",
+            "title": "The flux of electron antineutrinos from supernova SN1987A data",
+            "ref": "R. M. Bozza, V. di Risi, G. Matteucci, V. Oliviero, G. Ricciardi, and F. Vissani, The flux of electron antineutrinos from supernova SN1987A data, JCAP 05, pp. 027 (2025). External Links: Document",
+            "arxiv": "2501.09445",
+            "doi": "10.1088/1475-7516/2025/05/027",
+            "bibcode": "2025JCAP...05..027B",
+            "url": "https://arxiv.org/abs/2501.09445",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Krivoruchenko 1989",
+            "authors": "Krivoruchenko",
+            "year": "1989",
+            "title": "A statistival analysis of angular distribution of neutrino events observed in Kamiokande-II and IMB detectors from supernova SN1987A",
+            "ref": "M. I. Krivoruchenko, A statistival analysis of angular distribution of neutrino events observed in Kamiokande-II and IMB detectors from supernova SN1987A, Z. Phys. C 44, pp. 633. External Links: Document",
+            "arxiv": "",
+            "doi": "10.1007/bf01549084",
+            "bibcode": "",
+            "url": "https://doi.org/10.1007/bf01549084",
+            "source": "crossref",
+            "verified": true
+          },
+          {
+            "label": "Vissani+ 2009",
+            "authors": "Vissani",
+            "year": "2009",
+            "title": "Features of Kamiokande-II, IMB and Baksan observations and their interpretation in a two-component model for the signal",
+            "ref": "F. Vissani and G. Pagliaroli, Features of Kamiokande-II, IMB and Baksan observations and their interpretation in a two-component model for the signal, Astron. Lett. 35, pp. 1–6. External Links: 0810.0456, Document",
+            "arxiv": "0810.0456",
+            "doi": "10.1134/S1063773709010010",
+            "bibcode": "2009AstL...35....1V",
+            "url": "https://arxiv.org/abs/0810.0456",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Fiorillo+ 2023",
+            "authors": "Fiorillo",
+            "year": "2023",
+            "title": "Supernova simulations confront SN 1987A neutrinos",
+            "ref": "D.F.G. Fiorillo, M. Heinlein, H. Janka, G. Raffelt, E. Vitagliano, and R. Bollig, Supernova simulations confront SN 1987A neutrinos, Phys. Rev. D 108 (8), pp. 083040. External Links: Document",
+            "arxiv": "2308.01403",
+            "doi": "10.1103/PhysRevD.108.083040",
+            "bibcode": "2023PhRvD.108h3040F",
+            "url": "https://arxiv.org/abs/2308.01403",
+            "source": "ads",
+            "verified": true
+          }
+        ]
+      },
+      "dates": {
+        "preprint": "2026-05-07",
+        "accepted": "2026-10-11",
+        "published": "2026-11-17",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-08-25",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-05-07",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "对1987年历史数据的统计再分析，将已有定性假设（K1事件IBD优于ES）转化为似然比3–6的定量约束并将定时精度提升至亚秒，属方法/参数精化而非新探测或对长期关键认识的推翻，未达headline门槛。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-28"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026EPJC...86.1338S",
+        "source": "ads",
+        "title": "Mass varying neutrino oscillation in teleparallel gravity",
+        "authors": [
+          "Sadjadi, H. Mohseni",
+          "Ahmadabadi, H. Yazdani"
+        ],
+        "abstract": "",
+        "categories": [
+          "hep-ph",
+          "gr-qc",
+          "hep-th",
+          "High Energy Physics - Phenomenology",
+          "General Relativity and Quantum Cosmology",
+          "High Energy Physics - Theory"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026EPJC...86.1338S/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2606.12915",
+        "doi": "10.1140/epjc/s10052-026-16557-4",
+        "external_ids": {
+          "ads": "2026EPJC...86.1338S",
+          "arxiv": "2606.12915",
+          "doi": "10.1140/epjc/s10052-026-16557-4"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 5,
+        "tags": [],
+        "layer": "edge",
+        "reason": "该文是引力和中微子振荡的理论研究，与高能暂现源及团队观测/任务目标没有实质联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题为“Mass varying neutrino oscillation in teleparallel gravity”，分类为 hep-ph、gr-qc、hep-th；摘要为空，未涉及高能暂现源、引力波/中微子多信使观测、GECAM/Insight-HXMT/SVOM 等任务或相关方法。"
+      },
+      "summary": {
+        "paper_id": "ads:2026EPJC...86.1338S",
+        "title_zh": "远平行引力中的变质量中微子振荡",
+        "team": "",
+        "tldr": "研究远平行引力框架下质量变化的中微子振荡。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-06-11",
+        "accepted": "2026-10-18",
+        "published": "2026-11-18",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-05-21",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-06-11",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026JHEP...11..128A",
+        "source": "ads",
+        "title": "Minimal Majoron dark matter",
+        "authors": [
+          "Akita, Kensuke",
+          "Hamaguchi, Koichi",
+          "Kitagawa, Haruto",
+          "Yokoyama, Tatsuya"
+        ],
+        "abstract": "",
+        "categories": [
+          "hep-ph",
+          "astro-ph.CO",
+          "Models for Dark Matter",
+          "Particle Nature of Dark Matter",
+          "Baryo-and Leptogenesis",
+          "Sterile or Heavy Neutrinos",
+          "High Energy Physics - Phenomenology",
+          "Cosmology and Nongalactic Astrophysics"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026JHEP...11..128A/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2605.12946",
+        "doi": "10.1007/JHEP11(2026)128",
+        "external_ids": {
+          "ads": "2026JHEP...11..128A",
+          "arxiv": "2605.12946",
+          "doi": "10.1007/JHEP11(2026)128"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 3,
+        "tags": [],
+        "layer": "edge",
+        "reason": "纯粒子物理/宇宙学暗物质模型论文，与高能暂现源观测及团队任务能力无实质联系，属边缘关注。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题“Minimal Majoron dark matter”与分类 hep-ph、astro-ph.CO 表明论文讨论的是 Majoron 暗物质粒子模型与宇宙学，摘要未涉及任何暂现源观测、伽马暴、引力波电磁对应体、磁星、FRB 或 GECAM/Insight-HXMT/SVOM 等任务数据与方法。"
+      },
+      "summary": {
+        "paper_id": "ads:2026JHEP...11..128A",
+        "title_zh": "最小Majoron暗物质",
+        "team": "",
+        "tldr": "研究最小Majoron暗物质模型。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-05-13",
+        "accepted": "2026-10-12",
+        "published": "2026-11-12",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-05-21",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-05-13",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026JHEP...11..167H",
+        "source": "ads",
+        "title": "Matching second-order classical and 1-loop quantum tensor power spectra in de Sitter spacetime",
+        "authors": [
+          "Hauser, A.",
+          "Laine, M."
+        ],
+        "abstract": "",
+        "categories": [
+          "hep-ph",
+          "gr-qc",
+          "Early Universe Particle Physics",
+          "de Sitter space",
+          "Non-Equilibrium Field Theory",
+          "Renormalization and Regularization",
+          "High Energy Physics - Phenomenology",
+          "General Relativity and Quantum Cosmology"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026JHEP...11..167H/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2605.27910",
+        "doi": "10.1007/JHEP11(2026)167",
+        "external_ids": {
+          "ads": "2026JHEP...11..167H",
+          "arxiv": "2605.27910",
+          "doi": "10.1007/JHEP11(2026)167"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 6,
+        "tags": [
+          "宇宙学与基础物理应用"
+        ],
+        "layer": "edge",
+        "reason": "纯早期宇宙量子场论/暴胀扰动计算，与高能暂现源观测及团队任务能力无实质联系，仅主题词“宇宙学”相邻，故判为边缘。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题与分类（hep-ph、gr-qc、Early Universe Particle Physics、de Sitter space、Non-Equilibrium Field Theory、Renormalization and Regularization）显示论文讨论 de Sitter 时空中的二阶经典与 1-loop 量子张量功率谱，属早期宇宙量子场论计算，摘要中未涉及任何暂现源、观测事件或 GECAM/Insight-HXMT/SVOM 等任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026JHEP...11..167H",
+        "title_zh": "德西特时空中二阶经典与单圈量子张量功率谱的匹配",
+        "team": "",
+        "tldr": "在德西特时空中计算并比较二阶经典张量功率谱与单圈量子张量功率谱，论证两者相互匹配。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-05-27",
+        "accepted": "2026-10-13",
+        "published": "2026-11-16",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-06-04",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-05-27",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PTEP.2026k3B07O",
+        "source": "ads",
+        "title": "Probing Majoron Dark Matter with Gravitational Wave Detectors",
+        "authors": [
+          "Obata, Ippei",
+          "Yanagida, Tsutomu T."
+        ],
+        "abstract": "The Majoron is a hypothetical (pseudo-) Nambu--Goldstone boson arising from the spontaneous breaking of a global lepton number symmetry, and is known as a candidate for dark matter in our universe. In this paper, we investigate the possibility of probing the Majoron dark matter with a linear optical cavity used in interferometric gravitational wave detectors. We consider a scenario in which the Majoron dark matter couples to photons through a quantum electrodynamics anomaly, leading to an oscillatory photon birefringence induced by the coherent dark matter background. The anomaly coefficient is fixed by requiring the model to simultaneously reproduce the electroweak Higgs scale and a typical right-handed Majorana neutrino mass scale, and the resulting dark matter--photon coupling naturally falls within the sensitivity range of optical interferometers. By incorporating additional optics to extract the birefringence signal, we find that ground-based laser interferometers such as Advanced LIGO, KAGRA, as well as future detectors, can probe a region of the parameter space of Majoron dark matter.",
+        "categories": [
+          "hep-ph",
+          "astro-ph.CO",
+          "astro-ph.IM",
+          "physics.ins-det",
+          "physics.optics",
+          "High Energy Physics - Phenomenology",
+          "Cosmology and Nongalactic Astrophysics",
+          "Instrumentation and Methods for Astrophysics",
+          "Instrumentation and Detectors",
+          "Optics"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PTEP.2026k3B07O/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2604.08193",
+        "doi": "10.1093/ptep/ptag167",
+        "external_ids": {
+          "ads": "2026PTEP.2026k3B07O",
+          "arxiv": "2604.08193",
+          "doi": "10.1093/ptep/ptag167"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 12,
+        "tags": [
+          "引力波探测",
+          "暗物质/基础物理"
+        ],
+        "layer": "edge",
+        "reason": "论文仅把引力波探测器作为暗物质探测工具，与高能暂现源及团队科学目标没有实质联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要研究利用干涉引力波探测器的光学腔探测 Majoron 暗物质通过光子双折射产生的信号，并未涉及高能暂现源、引力波电磁对应体、多信使触发或 GECAM/Insight-HXMT/SVOM 等任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PTEP.2026k3B07O",
+        "title_zh": "用引力波探测器探测马约拉子暗物质",
+        "team": "",
+        "tldr": "论文研究利用干涉引力波探测器的线性光学腔，通过马约拉子暗物质与光子异常耦合产生的振荡双折射信号来探测其参数空间。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-04-09",
+        "accepted": "",
+        "published": "2026-11-11",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-04-09",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhLB..88341169A",
+        "source": "ads",
+        "title": "Dark matter explanations for the neutrino emission from the Seyfert galaxy NGC 1068",
+        "authors": [
+          "Akita, Kensuke",
+          "Ibarra, Alejandro",
+          "Zimmermann, Robert"
+        ],
+        "abstract": "We investigate the possibility that the high-energy neutrino flux observed from the Seyfert galaxy NGC 1068 originates from dark matter annihilations within the density spike surrounding the supermassive black hole at its center. The comparatively lower gamma-ray flux is attributed to a dark sector that couples predominantly to Standard Model neutrinos. To explain the absence of a corresponding neutrino signal from the center of the Milky Way, we propose two scenarios: (i) the disruption of the dark matter spike at the Milky Way center due to stellar heating, or (ii) the annihilation into a dark scalar that decays exclusively into neutrinos, with a decay length longer than the size of the Milky Way but shorter than the distance from Earth to NGC 1068.",
+        "categories": [
+          "hep-ph",
+          "astro-ph.HE",
+          "Dark matter annihilation",
+          "High-energy neutrinos",
+          "NGC 1068",
+          "Dark matter spikes",
+          "IceCube",
+          "High Energy Physics - Phenomenology",
+          "High Energy Astrophysical Phenomena"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhLB..88341169A/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2507.16539",
+        "doi": "10.1016/j.physletb.2026.141169",
+        "external_ids": {
+          "ads": "2026PhLB..88341169A",
+          "arxiv": "2507.16539",
+          "doi": "10.1016/j.physletb.2026.141169"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 22,
+        "tags": [
+          "多信使触发与联合",
+          "中微子"
+        ],
+        "layer": "edge",
+        "reason": "主题仅以 IceCube 高能中微子和多信使为背景，核心是暗物质模型解释稳态 AGN 中微子发射，与团队高能暂现源及任务目标无实质直接联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "论文讨论 Seyfert 星系 NGC 1068 的高能中微子通量是否来自超大质量黑洞附近的暗物质湮灭，并提及 IceCube 与银河系中心缺乏对应中微子信号；摘要未涉及暂现源爆发、引力波/中微子触发后随、GECAM/Insight-HXMT/SVOM 等任务数据或可直接采用的方法。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhLB..88341169A",
+        "title_zh": "对赛弗特星系NGC 1068中微子辐射的暗物质解释",
+        "team": "",
+        "tldr": "论文探讨NGC 1068的高能中微子是否来自其中心超大质量黑洞周围暗物质密度尖峰中的湮灭，并提出暗扇区耦合与尖峰破坏或长寿命暗标量衰变两种情景来解释银河系中心缺乏对应中微子信号。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2025-07-22",
+        "accepted": "",
+        "published": "2026-11-14",
+        "published_precision": "day",
+        "published_source": "crossref-created",
+        "received": "",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2025-07-22",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114g5008C",
+        "source": "ads",
+        "title": "Matter flavor conversion mediated by pseudosterile states as the possible origin of neutrino oscillation anomalies",
+        "authors": [
+          "Chatterjee, Sabya Sachi",
+          "Palazzo, Antonio"
+        ],
+        "abstract": "Neutrino oscillation experiments present anomalous results across a vast range of baselines and energies. Here we show that a <inline-formula><mml:math><mml:mrow><mml:mn>3</mml:mn><mml:mo>+</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:math></inline-formula> scenario in which sterile neutrinos feel a novel matter potential <inline-formula><mml:math><mml:msub><mml:mi>V</mml:mi><mml:mi>s</mml:mi></mml:msub></mml:math></inline-formula> proportional to background density of ordinary or (asymmetric) dark matter is able to explain several anomalies. In the limit of low-energies <inline-formula><mml:math><mml:mi>E</mml:mi><mml:mo>≲</mml:mo><mml:mn>1</mml:mn><mml:mtext> </mml:mtext><mml:mtext> </mml:mtext><mml:mi>TeV</mml:mi></mml:math></inline-formula> the model gives rise to effective nonstandard interactions (NSI)-like couplings among active flavors arranged in a distinctive nongeneric rank-1 Hamiltonian. Remarkably, unlike the ordinary NSI, the induced NSI-like couplings, being generated via mixing with a gauge-singlet state, are immune to the stringent constraints from <inline-formula><mml:math><mml:mi>S</mml:mi><mml:mi>U</mml:mi><mml:mo>(</mml:mo><mml:mn>2</mml:mn><mml:mo>)</mml:mo></mml:math></inline-formula> gauge invariance involving the charged leptons. The NSI-like couplings eliminate the tension between the two long-baseline (LBL) experiments NOvA and T2K provided that the potential is negative and the two sterile mixing angles <inline-formula><mml:math><mml:msub><mml:mi>θ</mml:mi><mml:mn>14</mml:mn></mml:msub></mml:math></inline-formula> and <inline-formula><mml:math><mml:msub><mml:mi>θ</mml:mi><mml:mn>24</mml:mn></mml:msub></mml:math></inline-formula> are nonzero. Solar neutrino data further constrain the strength of the potential and impose the bound <inline-formula><mml:math><mml:mo>|</mml:mo><mml:msub><mml:mi>U</mml:mi><mml:mrow><mml:mi>e</mml:mi><mml:mn>4</mml:mn></mml:mrow></mml:msub><mml:msup><mml:mo>|</mml:mo><mml:mn>2</mml:mn></mml:msup><mml:mo>≃</mml:mo><mml:msup><mml:mi>sin</mml:mi><mml:mn>2</mml:mn></mml:msup><mml:msub><mml:mi>θ</mml:mi><mml:mn>14</mml:mn></mml:msub><mml:mo>≲</mml:mo><mml:mn>0.04</mml:mn></mml:math></inline-formula>, while LBL and low-energy atmospheric data establish the hierarchical pattern <inline-formula><mml:math><mml:mo>|</mml:mo><mml:msub><mml:mi>U</mml:mi><mml:mrow><mml:mi>μ</mml:mi><mml:mn>4</mml:mn></mml:mrow></mml:msub><mml:msup><mml:mo>|</mml:mo><mml:mn>2</mml:mn></mml:msup><mml:mo>≪</mml:mo><mml:mo>|</mml:mo><mml:msub><mml:mi>U</mml:mi><mml:mrow><mml:mi>e</mml:mi><mml:mn>4</mml:mn></mml:mrow></mml:msub><mml:msup><mml:mo>|</mml:mo><mml:mn>2</mml:mn></mml:msup></mml:math></inline-formula> and <inline-formula><mml:math><mml:mo>|</mml:mo><mml:msub><mml:mi>U</mml:mi><mml:mrow><mml:mi>τ</mml:mi><mml:mn>4</mml:mn></mml:mrow></mml:msub><mml:msup><mml:mo>|</mml:mo><mml:mn>2</mml:mn></mml:msup><mml:mo>≪</mml:mo><mml:mo>|</mml:mo><mml:msub><mml:mi>U</mml:mi><mml:mrow><mml:mi>e</mml:mi><mml:mn>4</mml:mn></mml:mrow></mml:msub><mml:msup><mml:mo>|</mml:mo><mml:mn>2</mml:mn></mml:msup></mml:math></inline-formula>. A further indication in favor of a nonzero negative potential comes from the anomalous excess of <inline-formula><mml:math><mml:msub><mml:mi>ν</mml:mi><mml:mi>e</mml:mi></mml:msub></mml:math></inline-formula>-like events observed in Super-Kamiokande multi-GeV atmospheric neutrinos, which, in the new scenario can be explained by a modification of the 3-flavor resonance at energies of a few GeV. In the high-energy regime (<inline-formula><mml:math><mml:mi>E</mml:mi><mml:mo>≳</mml:mo><mml:mn>1</mml:mn><mml:mtext> </mml:mtext><mml:mtext> </mml:mtext><mml:mi>TeV</mml:mi></mml:math></inline-formula>) the new framework reveals its genuine 4-flavor nature and can produce a resonant behavior at <inline-formula><mml:math><mml:mi>E</mml:mi><mml:mo>≃</mml:mo><mml:mn>10</mml:mn><mml:mtext> </mml:mtext><mml:mtext> </mml:mtext><mml:mi>TeV</mml:mi></mml:math></inline-formula> as hinted at by IceCube which, for the preferred negative values of the potential, occurs in the neutrino channel. The resonance presents unconventional features, reflecting the complex structure of the amplification phenomenon. Specifically, we identify an irreducible three-level dynamics generating a new resonance in the <inline-formula><mml:math><mml:mo>(</mml:mo><mml:msub><mml:mi>ν</mml:mi><mml:mi>e</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mi>ν</mml:mi><mml:mi>μ</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:math></inline-formula> sector intertwined with two conventional resonances in the <inline-formula><mml:math><mml:mo>(</mml:mo><mml:msub><mml:mi>ν</mml:mi><mml:mi>e</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mi>ν</mml:mi><mml:mi>s</mml:mi></mml:msub></mml:math></inline-formula>) and <inline-formula><mml:math><mml:mo>(</mml:mo><mml:msub><mml:mi>ν</mml:mi><mml:mi>μ</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:msub><mml:mi>ν</mml:mi><mml:mi>s</mml:mi></mml:msub><mml:mo>)</mml:mo></mml:math></inline-formula> subsystems. The novel amplification mechanism manifests with the emergence of effective mixing angles in matter (<inline-formula><mml:math><mml:msubsup><mml:mi>θ</mml:mi><mml:mn>12</mml:mn><mml:mi>m</mml:mi></mml:msubsup></mml:math></inline-formula> or <inline-formula><mml:math><mml:msubsup><mml:mi>θ</mml:mi><mml:mn>13</mml:mn><mml:mi>m</mml:mi></mml:msubsup></mml:math></inline-formula>) involving active neutrinos unrelated to their vacuum counterparts and can be operative even in the absence of conventional resonances. In order to have maximal phenomenological relevance the scenario requires values of <inline-formula><mml:math><mml:mi>f</mml:mi><mml:mo>=</mml:mo><mml:msub><mml:mi>V</mml:mi><mml:mi>s</mml:mi></mml:msub><mml:mo>/</mml:mo><mml:mo>|</mml:mo><mml:msub><mml:mi>V</mml:mi><mml:mrow><mml:mi>N</mml:mi><mml:mi>C</mml:mi></mml:mrow></mml:msub><mml:mo>|</mml:mo><mml:mo>~</mml:mo><mml:mo>-</mml:mo><mml:mn>20</mml:mn></mml:math></inline-formula>, <inline-formula><mml:math><mml:mi>∆</mml:mi><mml:msubsup><mml:mi>m</mml:mi><mml:mn>41</mml:mn><mml:mn>2</mml:mn></mml:msubsup><mml:mo>~</mml:mo><mml:mn>60</mml:mn><mml:mtext> </mml:mtext><mml:mtext> </mml:mtext><mml:msup><mml:mrow><mml:mi>eV</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:math></inline-formula> (both roughly uncertain by a factor of two), <inline-formula><mml:math><mml:mo>|</mml:mo><mml:msub><mml:mi>U</mml:mi><mml:mrow><mml:mi>e</mml:mi><mml:mn>4</mml:mn></mml:mrow></mml:msub><mml:msup><mml:mo>|</mml:mo><mml:mn>2</mml:mn></mml:msup><mml:mo>≃</mml:mo><mml:msup><mml:mi>sin</mml:mi><mml:mn>2</mml:mn></mml:msup><mml:msub><mml:mi>θ</mml:mi><mml:mn>14</mml:mn></mml:msub><mml:mo>≃</mml:mo><mml:mn>0.01</mml:mn><mml:mi>--</mml:mi><mml:mn>0.03</mml:mn></mml:math></inline-formula> and <inline-formula><mml:math><mml:mo>|</mml:mo><mml:msub><mml:mi>U</mml:mi><mml:mrow><mml:mi>μ</mml:mi><mml:mn>4</mml:mn></mml:mrow></mml:msub><mml:msup><mml:mo>|</mml:mo><mml:mn>2</mml:mn></mml:msup><mml:mo>≃</mml:mo><mml:msup><mml:mi>sin</mml:mi><mml:mn>2</mml:mn></mml:msup><mml:msub><mml:mi>θ</mml:mi><mml:mn>24</mml:mn></mml:msub><mml:mo>≃</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>-</mml:mo><mml:mn>4</mml:mn></mml:mrow></mml:msup><mml:mi>--</mml:mi><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>-</mml:mo><mml:mn>3</mml:mn></mml:mrow></mml:msup></mml:math></inline-formula>. Such a very small size of <inline-formula><mml:math><mml:mo>|</mml:mo><mml:msub><mml:mi>U</mml:mi><mml:mrow><mml:mi>μ</mml:mi><mml:mn>4</mml:mn></mml:mrow></mml:msub><mml:msup><mml:mo>|</mml:mo><mml:mn>2</mml:mn></mml:msup></mml:math></inline-formula> eliminates the tension between IceCube and the other (all negative) <inline-formula><mml:math><mml:msub><mml:mi>ν</mml:mi><mml:mi>μ</mml:mi></mml:msub></mml:math></inline-formula> disappearance searches. The third mixing angle can have a sizable impact even for tiny values as small as <inline-formula><mml:math><mml:mo>|</mml:mo><mml:msub><mml:mi>U</mml:mi><mml:mrow><mml:mi>τ</mml:mi><mml:mn>4</mml:mn></mml:mrow></mml:msub><mml:msup><mml:mo>|</mml:mo><mml:mn>2</mml:mn></mml:msup><mml:mo>≃</mml:mo><mml:msup><mml:mi>sin</mml:mi><mml:mn>2</mml:mn></mml:msup><mml:msub><mml:mi>θ</mml:mi><mml:mn>34</mml:mn></mml:msub><mml:mo>~</mml:mo><mml:mn>3</mml:mn><mml:mo>×</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>-</mml:mo><mml:mn>4</mml:mn></mml:mrow></mml:msup></mml:math></inline-formula>. Concerning the nature (Dirac vs Majorana) of the pseudosterile neutrino, the null results from <inline-formula><mml:math><mml:mn>0</mml:mn><mml:mi>ν</mml:mi><mml:mn>2</mml:mn><mml:mi>β</mml:mi></mml:math></inline-formula> decay strongly favor the Dirac case. However, this conclusion can be evaded in <inline-formula><mml:math><mml:mrow><mml:mn>3</mml:mn><mml:mo>+</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:math></inline-formula> and <inline-formula><mml:math><mml:mrow><mml:mn>3</mml:mn><mml:mo>+</mml:mo><mml:mn>3</mml:mn></mml:mrow></mml:math></inline-formula> frameworks if an underlying symmetry forces the effective Majorana mass close to zero. The model can play a substantial role in the Reactor anomaly and can partially explain the Gallium one. More crucially, it can be directly probed by KATRIN, which is very sensitive to the electron-sterile neutrino admixture in the region of high <inline-formula><mml:math><mml:mi>∆</mml:mi><mml:msubsup><mml:mi>m</mml:mi><mml:mn>41</mml:mn><mml:mn>2</mml:mn></mml:msubsup></mml:math></inline-formula>.",
+        "categories": [
+          "hep-ph",
+          "astro-ph.CO",
+          "hep-ex",
+          "Beyond the standard model",
+          "High Energy Physics - Phenomenology",
+          "Cosmology and Nongalactic Astrophysics",
+          "High Energy Physics - Experiment"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114g5008C/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2605.15146",
+        "doi": "10.1103/6ft1-rk5b",
+        "external_ids": {
+          "ads": "2026PhRvD.114g5008C",
+          "arxiv": "2605.15146",
+          "doi": "10.1103/6ft1-rk5b"
+        },
+        "pubdate": "2026-10-00"
+      },
+      "score": {
+        "score": 8,
+        "tags": [
+          "多信使触发与联合"
+        ],
+        "layer": "edge",
+        "reason": "论文属于中微子振荡与新物理模型研究，仅在数据背景中提及IceCube，与高能暂现源及团队任务目标无实质联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要主要讨论惰性中微子物质势解释NOvA/T2K、太阳中微子、Super-K大气中微子和IceCube高能中微子振荡异常，未涉及高能暂现源、引力波/中微子触发或联合观测。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114g5008C",
+        "title_zh": "赝惰性态介导的物质味转换作为中微子振荡反常的可能起源",
+        "team": "",
+        "tldr": "提出3+1赝惰性中微子与新型物质势方案，可统一解释NOvA/T2K、太阳、大气和IceCube等中微子振荡反常并给出可检验参数预言。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-05-14",
+        "accepted": "",
+        "published": "2026-10-07",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-06-12",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-05-14",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114h1101C",
+        "source": "ads",
+        "title": "Detector orientation matters: Consequences for gravitational-wave background detectability",
+        "authors": [
+          "Christensen, Nelson",
+          "Romano, Joseph D.",
+          "Sakellariadou, Mairi",
+          "Suresh, Jishnu"
+        ],
+        "abstract": "Cross-correlation searches for gravitational-wave backgrounds depend on the geometrical configuration (physical separation and relative orientation) of the detectors comprising the network. Applying standard techniques to a few simple examples, we illustrate how the relative orientation of a pair of Earth-based L-shaped laser interferometers can drastically impact the detectability of both isotropic and anisotropic gravitational-wave backgrounds.",
+        "categories": [
+          "gr-qc",
+          "astro-ph.CO",
+          "astro-ph.IM",
+          "hep-th",
+          "General Relativity and Quantum Cosmology",
+          "Cosmology and Nongalactic Astrophysics",
+          "Instrumentation and Methods for Astrophysics",
+          "High Energy Physics - Theory"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114h1101C/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2606.22985",
+        "doi": "10.1103/pb46-wwt8",
+        "external_ids": {
+          "ads": "2026PhRvD.114h1101C",
+          "arxiv": "2606.22985",
+          "doi": "10.1103/pb46-wwt8"
+        },
+        "pubdate": "2026-10-00"
+      },
+      "score": {
+        "score": 18,
+        "tags": [
+          "多信使触发与联合"
+        ],
+        "layer": "edge",
+        "reason": "论文主题是引力波背景探测的探测器几何与方法，虽属引力波多信使邻近领域，但与高能暂现源及团队核心目标无实质直接联系，仅作背景参考。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要讨论的是引力波背景的交叉相关搜索，指出两台地面 L 形激光干涉仪的相对朝向会显著影响各向同性和各向异性引力波背景的可探测性；未涉及高能暂现源、电磁对应体、触发后随或团队任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114h1101C",
+        "title_zh": "探测器取向很重要：对引力波背景可探测性的影响",
+        "team": "",
+        "tldr": "论文通过简单示例说明一对地面L形激光干涉仪的相对取向会极大影响各向同性和各向异性引力波背景的可探测性。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-06-22",
+        "accepted": "",
+        "published": "2026-10-05",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-06-23",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-06-22",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114h5022B",
+        "source": "ads",
+        "title": "Gravitational Compton scattering at the fourth post-Minkowskian order",
+        "authors": [
+          "Brunello, Giacomo",
+          "Meo, Mario",
+          "Smith, Sid"
+        ],
+        "abstract": "We compute the classical gravitational Compton amplitude at the fourth post-Minkowskian order, <inline-formula><mml:math><mml:mi>O</mml:mi><mml:mo>(</mml:mo><mml:msup><mml:mi>G</mml:mi><mml:mn>4</mml:mn></mml:msup><mml:mo>)</mml:mo></mml:math></inline-formula>, within the Worldline Quantum Field Theory framework. We derive the associated <inline-formula><mml:math><mml:mi>N</mml:mi></mml:math></inline-formula>-matrix element, which provides the gravitational-wave scattering phase shift at the same order. As a nontrivial check, we show that our result agrees with black hole perturbation theory.",
+        "categories": [
+          "hep-th",
+          "gr-qc",
+          "Formal aspects of field theory",
+          "field theory in curved space",
+          "High Energy Physics - Theory",
+          "General Relativity and Quantum Cosmology"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114h5022B/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2606.28239",
+        "doi": "10.1103/nbxl-68tz",
+        "external_ids": {
+          "ads": "2026PhRvD.114h5022B",
+          "arxiv": "2606.28239",
+          "doi": "10.1103/nbxl-68tz"
+        },
+        "pubdate": "2026-10-00"
+      },
+      "score": {
+        "score": 5,
+        "tags": [
+          "引力波电磁对应体",
+          "由暂现源样本驱动的总体统计、宇宙学与基础物理应用"
+        ],
+        "layer": "edge",
+        "reason": "该文是引力波散射振幅的基础理论研究，与团队高能暂现源和多信使观测目标仅有非常间接的背景联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题与摘要聚焦于 fourth post-Minkowskian order 的经典引力 Compton 振幅及引力波散射相移，属 hep-th/gr-qc 的引力量子场论计算；未涉及高能暂现源、电磁对应体、多信使触发或 GECAM/Insight-HXMT/SVOM 等任务观测与方法。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114h5022B",
+        "title_zh": "第四后闵可夫斯基阶的引力康普顿散射",
+        "team": "",
+        "tldr": "在世界线量子场论框架下计算了 O(G⁴) 阶的经典引力康普顿振幅及其对应的 N-矩阵元，从而给出同阶引力波散射相移，并验证结果与黑洞微扰论一致。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-06-26",
+        "accepted": "",
+        "published": "2026-10-22",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-07-14",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-06-26",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114i1704G",
+        "source": "ads",
+        "title": "Probing dark matter interactions with stellar motion near Sagittarius A*",
+        "authors": [
+          "Gustafson, R. Andrew",
+          "Shoemaker, Ian M.",
+          "Takhistov, Volodymyr"
+        ],
+        "abstract": "Stars orbiting Sagittarius A* (Sgr A*) at the Milky Way's center provide a unique laboratory to test gravity and dark matter (DM). We demonstrate that DM interactions in stellar interiors induce a novel momentum transfer force, altering orbits beyond gravitational effects. We derive the first astrophysical constraints on DM-nucleon scattering using S2's 2000--2019 orbital data probing sub-GeV parameter space for specified DM distributions near Sgr A*. We further show that complementary orbital survival constraints and future observations of highly eccentric S stars extend the reach to DM profiles allowed by present gravitational measurements. Unlike bounds requiring DM capture and annihilation, our constraints apply broadly to scattering DM including asymmetric DM and extend to masses where methods based on capture can lose sensitivity. Stellar lifetime constraints over megayear timescales complement these, surpassing some direct detection and cosmological limits. This work establishes stellar dynamics as a novel probe of DM interactions.",
+        "categories": [
+          "hep-ph",
+          "astro-ph.GA",
+          "hep-ex",
+          "High Energy Physics - Phenomenology",
+          "Astrophysics of Galaxies",
+          "High Energy Physics - Experiment"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114i1704G/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2510.07387",
+        "doi": "10.1103/mjzl-ymsz",
+        "external_ids": {
+          "ads": "2026PhRvD.114i1704G",
+          "arxiv": "2510.07387",
+          "doi": "10.1103/mjzl-ymsz"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 5,
+        "tags": [
+          "暗物质",
+          "恒星动力学",
+          "Sgr A*"
+        ],
+        "layer": "edge",
+        "reason": "论文主要问题是暗物质相互作用与恒星动力学限制，属于星系中心天体物理，与高能暂现源及团队任务能力无实质联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要聚焦于利用Sgr A*附近S2等恒星轨道数据限制暗物质-核子散射，并讨论暗物质相互作用引起的动量转移对恒星轨道的影响；未涉及伽马暴、引力波电磁对应体、磁星、FRB、X射线双星、TDE、太阳耀斑或GECAM/Insight-HXMT/SVOM等任务与暂现源观测。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114i1704G",
+        "title_zh": "利用人马座A*附近恒星运动探测暗物质相互作用",
+        "team": "",
+        "tldr": "该论文利用S2恒星2000—2019年轨道数据，首次从恒星内部暗物质相互作用导致动量转移的效应出发，给出暗物质-核子散射的天体物理限制，并表明轨道存活与恒星寿命约束可覆盖更广泛的散射暗物质参数空间。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2025-10-08",
+        "accepted": "",
+        "published": "2026-11-19",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2025-10-17",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2025-10-08",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114i5038B",
+        "source": "ads",
+        "title": "Probing the dynamical inverse seesaw mechanism with low-frequency gravitational waves",
+        "authors": [
+          "Borah, Debasish",
+          "Dutta, Sounak",
+          "Paul, Partha Kumar",
+          "Saha, Indrajit",
+          "Sahu, Narendra"
+        ],
+        "abstract": "We study the possibility of probing the dynamical inverse seesaw mechanism for the origin of light neutrino masses via the detection of stochastic gravitational waves (GWs) in the low-frequency regime currently being probed by pulsar timing arrays. As the lepton-number-violating term in inverse seesaw typically remains in the sub-MeV ballpark, its dynamical origin naturally brings the possibility of a low-scale first-order phase transition, which can be probed at low-frequency GW experiments. We also find interesting complementarity with heavy neutral lepton searches, as GW experiments remain sensitive to parameter space with small active-sterile mixing, which is out of reach for most particle physics experiments.",
+        "categories": [
+          "hep-ph",
+          "astro-ph.CO",
+          "hep-ex",
+          "hep-th",
+          "Beyond the standard model",
+          "High Energy Physics - Phenomenology",
+          "Cosmology and Nongalactic Astrophysics",
+          "High Energy Physics - Experiment",
+          "High Energy Physics - Theory"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114i5038B/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2605.27519",
+        "doi": "10.1103/jr3f-6g27",
+        "external_ids": {
+          "ads": "2026PhRvD.114i5038B",
+          "arxiv": "2605.27519",
+          "doi": "10.1103/jr3f-6g27"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 12,
+        "tags": [
+          "多信使触发与联合",
+          "由暂现源样本驱动的总体统计、宇宙学与基础物理应用"
+        ],
+        "layer": "edge",
+        "reason": "论文属于粒子物理与宇宙学中的随机引力波理论探测，仅以引力波为探针，与团队高能暂现源及多信使触发后随目标无实质联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要研究通过脉冲星计时阵列探测低频随机引力波来检验动态逆跷跷板机制，核心是低能标一阶相变产生的引力波背景及与重中性轻子搜索的互补性；未涉及高能暂现源、引力波电磁对应体、触发后随或GECAM/Insight-HXMT/SVOM等任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114i5038B",
+        "title_zh": "用低频引力波探测动力学逆跷跷板机制",
+        "team": "",
+        "tldr": "该论文研究利用脉冲星计时阵列探测的低频随机引力波来检验解释轻中微子质量的动力学逆跷跷板机制，指出亚MeV能标的动力学起源可产生可探测的低能标一阶相变，并与重中性轻子搜寻形成互补。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-05-26",
+        "accepted": "",
+        "published": "2026-11-19",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-07-03",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-05-26",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j1303C",
+        "source": "ads",
+        "title": "Nonthermal leptogenesis via cosmological gravitational particle production is tested by inflationary gravitational waves",
+        "authors": [
+          "Chowdhury, Tammi",
+          "Jenks, Leah",
+          "Kolb, Edward W.",
+          "Long, Andrew J.",
+          "McDonough, Evan"
+        ],
+        "abstract": "We explore the coincidence of scales between cosmic inflation and right-handed neutrinos in seesaw models. We show that inflation models, which will be tested by next-generation cosmic microwave background experiments, can produce right-handed neutrinos in sufficient abundance to explain the observed baryon asymmetry of the Universe. The model can be tested by gravitational wave signatures from cosmic inflation and particle production.",
+        "categories": [
+          "hep-ph",
+          "astro-ph.CO",
+          "gr-qc",
+          "hep-th",
+          "High Energy Physics - Phenomenology",
+          "Cosmology and Nongalactic Astrophysics",
+          "General Relativity and Quantum Cosmology",
+          "High Energy Physics - Theory"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j1303C/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2605.05304",
+        "doi": "10.1103/mzv7-7v5q",
+        "external_ids": {
+          "ads": "2026PhRvD.114j1303C",
+          "arxiv": "2605.05304",
+          "doi": "10.1103/mzv7-7v5q"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 8,
+        "tags": [
+          "宇宙学与基础物理应用",
+          "引力波（原初/暴胀）"
+        ],
+        "layer": "edge",
+        "reason": "论文属早期宇宙暴胀与轻子生成的基础物理研究，其中的引力波是原初张量扰动而非致密天体并合信号，与团队的高能暂现源观测、触发及多信使后随目标无实质联系，仅主题词相邻，故判为边缘。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要聚焦于暴胀与右手中微子在跷跷板模型中的尺度重合、宇宙重子不对称（leptogenesis），以及由下一代 CMB 实验检验的暴胀原初引力波信号；未涉及任何高能暂现源、引力波并合的电磁对应体或空间高能任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j1303C",
+        "title_zh": "宇宙学引力粒子产生的非热轻子生成受暴胀引力波检验",
+        "team": "",
+        "tldr": "论文表明将被下一代宇宙微波背景实验检验的暴胀模型可通过宇宙学引力粒子产生足量右手中微子来解释宇宙重子不对称，并可由暴胀引力波及粒子产生信号检验。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-05-06",
+        "accepted": "",
+        "published": "2026-11-20",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-05-27",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-05-06",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j2004M",
+        "source": "ads",
+        "title": "Scattered light noise due to dust particle contamination in the vacuum pipes of the Einstein Telescope",
+        "authors": [
+          "Moscatello, Andrea",
+          "Ciani, Giacomo",
+          "Conti, Livia",
+          "Bazzan, Marco",
+          "Zendri, Jean-Pierre"
+        ],
+        "abstract": "High-sensitivity optical measurements such as those performed in interferometric gravitational wave detectors are prone to scattered light noise. To minimize it, optical components must meet tight requirements on surface roughness and bulk defects. Nonetheless, the effectiveness of these measures can be undermined by other sources of scattered light. In this article, we examine scattered light noise caused by particles deposited on surfaces, especially on the baffles inside the vacuum pipes of the Einstein Telescope's interferometer arms. First, we study light scattering by particles deposited on a surface and having diameters from about one tenth to hundred times the light wavelength; we discuss its angular distribution and dependence on particle size and refractive index, and on polarization. Then, we specialize to the case of the Einstein Telescope arms and quantify the maximum allowed density of particles on each arm baffle. We conclude with cleanliness guidelines for the assembly of the vacuum pipes, including the required cleanliness class of the installation environment.",
+        "categories": [
+          "gr-qc",
+          "astro-ph.IM",
+          "Experiments in gravity",
+          "cosmology",
+          "cosmic rays",
+          "General Relativity and Quantum Cosmology",
+          "Instrumentation and Methods for Astrophysics"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j2004M/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2510.26919",
+        "doi": "10.1103/4yrb-cv2l",
+        "external_ids": {
+          "ads": "2026PhRvD.114j2004M",
+          "arxiv": "2510.26919",
+          "doi": "10.1103/4yrb-cv2l"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 15,
+        "tags": [
+          "多信使触发与联合",
+          "引力波探测器"
+        ],
+        "layer": "edge",
+        "reason": "论文属于未来引力波干涉仪仪器噪声与洁净度研究，仅以引力波探测器为背景，与团队高能暂现源科学目标没有实质直接联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题和摘要聚焦 Einstein Telescope 真空管道中尘埃颗粒导致的散射光噪声，讨论颗粒散射角分布、允许密度和洁净度指南，未涉及高能暂现源、引力波电磁对应体或联合观测触发。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j2004M",
+        "title_zh": "爱因斯坦望远镜真空管道中尘埃颗粒污染引起的散射光噪声",
+        "team": "",
+        "tldr": "论文研究了沉积在表面上的尘埃颗粒（直径约为光波长的十分之一到一百倍）所引起的光散射，分析其角分布及对粒径、折射率和偏振的依赖，并针对爱因斯坦望远镜干涉臂量化了每块挡板允许的最大颗粒密度，最后给出真空管道装配的洁净度指南。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2025-10-30",
+        "accepted": "",
+        "published": "2026-11-23",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2025-11-17",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2025-10-30",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j3036F",
+        "source": "ads",
+        "title": "Parameter estimation of the gravitational-wave angular power spectrum in the dirty-map space",
+        "authors": [
+          "Floden, Erik T.",
+          "Granados, Alex E.",
+          "Mandic, Vuk"
+        ],
+        "abstract": "We consider a search for the anisotropic stochastic gravitational-wave background (SGWB) that decomposes the sky map into its spherical harmonics components in order to obtain estimators of the angular power spectrum. Such a search often requires the inversion of a Fisher information matrix, which contains small singular values. Rather than dealing with biases induced by regularization methods used to facilitate this matrix inversion, we opt to avoid this inversion step entirely by working in the so-called ``dirty map'' space, and we introduce methodology for statistical model inference in this space. We apply our methodology to simulated model signals added to detector noise characterized by Advanced LIGO's third observing run and consider angular power spectra for both the SGWB auto-correlation search as well as a cross-correlation search between the SGWB and electromagnetic tracers of matter structure in the universe. In both cases we are able to reliably recover simulated model parameters for sufficiently strong signals up to maximum order spherical harmonic modes of <inline-formula><mml:math><mml:msub><mml:mo>ℓ</mml:mo><mml:mi>max</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>10</mml:mn></mml:math></inline-formula>. We find the limitations of our methodology to arise from the computational cost of testing complex models, the assumption of Gaussianity of the angular power spectrum, and a cosmic variancelike source of uncertainty that scales with the strength of the underlying signal.",
+        "categories": [
+          "gr-qc",
+          "Astrophysics and astroparticle physics",
+          "General Relativity and Quantum Cosmology"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j3036F/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2604.17610",
+        "doi": "10.1103/lc9n-3h5v",
+        "external_ids": {
+          "ads": "2026PhRvD.114j3036F",
+          "arxiv": "2604.17610",
+          "doi": "10.1103/lc9n-3h5v"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 25,
+        "tags": [
+          "多信使触发与联合",
+          "总体统计、宇宙学与基础物理应用"
+        ],
+        "layer": "edge",
+        "reason": "该文是随机引力波背景各向异性统计方法，与团队高能暂现源及后随触发目标无实质直接联系，仅属引力波多信使/宇宙学背景性相关。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要研究各向异性随机引力波背景的角功率谱参数估计，使用dirty-map空间方法，并应用于模拟的Advanced LIGO O3噪声及SGWB与电磁物质结构示踪的互相关，未涉及高能暂现源、引力波电磁对应体触发或GECAM/Insight-HXMT/SVOM等任务。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j3036F",
+        "title_zh": "脏图空间中引力波角功率谱的参数估计",
+        "team": "",
+        "tldr": "该论文为避免Fisher信息矩阵求逆，在脏图空间中建立了统计推断方法，并用Advanced LIGO第三轮观测噪声的模拟信号，验证了随机引力波背景自相关及与电磁示踪物互相关的角功率谱参数在ℓmax=10以内可被可靠恢复。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-04-19",
+        "accepted": "",
+        "published": "2026-11-17",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-04-22",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-04-19",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j3037C",
+        "source": "ads",
+        "title": "Quasiperiodic eruptions from warped disk collisions with EMRIs: Brightness recurrence correlation and gravitational-wave follow-up",
+        "authors": [
+          "Chen, Bo-An",
+          "You, Bei",
+          "Miniutti, Giovanni",
+          "Jiang, Ning",
+          "Pan, Zhen",
+          "Yang, Tao",
+          "Fan, Xi-Long",
+          "Liao, Kai",
+          "Ding, Xu-Heng",
+          "Zhu, Zong-Hong",
+          "Yang, Shuai-Kang",
+          "Xu, Sai-En",
+          "He, Han",
+          "Fan, Xiao"
+        ],
+        "abstract": "Quasiperiodic eruptions (QPEs) display correlated long (short) and strong (weak) patterns that remain unexplained by existing flat-disk collision models. We propose that these features arise from an extreme-mass-ratio inspiral (EMRI) colliding with a warped accretion disk, likely formed after a tidal disruption event. The warp modulates both recurrence time and burst energy, encoding the disk geometry---and, thus, the spin of the central supermassive black hole---into the x-ray light curve. We introduce the brightness-recurrence diagram to visualize this correlation, where QPE bursts trace an elliptical trajectory driven by the EMRI's apsidal precession; the tilt of this ellipse encodes whether the EMRI is prograde or retrograde relative to the supermassive black hole spin. Applying this model to the prototypical QPE source GSN 069 successfully reproduces the observed patterns. The data are consistent with either a prograde stellar secondary or a retrograde stellar-mass black hole. In the stellar-mass black hole scenario, ongoing orbital decay could render the EMRI detectable by the Laser Interferometer Space Antenna within a few decades, facilitating gravitational-wave follow-up and independent multimessenger constraints on the system.",
+        "categories": [
+          "astro-ph.HE",
+          "astro-ph.CO",
+          "astro-ph.GA",
+          "gr-qc",
+          "Astrophysics and astroparticle physics",
+          "High Energy Astrophysical Phenomena",
+          "Cosmology and Nongalactic Astrophysics",
+          "Astrophysics of Galaxies",
+          "General Relativity and Quantum Cosmology"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j3037C/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2605.24905",
+        "doi": "10.1103/c326-h7cs",
+        "external_ids": {
+          "ads": "2026PhRvD.114j3037C",
+          "arxiv": "2605.24905",
+          "doi": "10.1103/c326-h7cs"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 82,
+        "tags": [
+          "高能暂现天体",
+          "TDE",
+          "X射线双星与吸积致密天体",
+          "多信使触发与联合",
+          "X射线定时与能谱"
+        ],
+        "layer": "core",
+        "reason": "论文直接研究X射线准周期暴发这一高能暂现现象，关联TDE、吸积致密天体、X射线定时及引力波多信使后随，主要科学问题与团队目标直接相关。",
+        "relation": "direct",
+        "core_path": "science",
+        "evidence": "摘要提出QPE由EMRI与可能形成于TDE之后的翘曲吸积盘碰撞产生，翘曲调制复发时间与暴发能量，并用亮度-复发图解释GSN 069的X射线光变；还讨论LISA对EMRI引力波后随探测。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j3037C",
+        "title_zh": "翘曲盘与 EMRI 碰撞产生的准周期爆发：亮度–复发时间相关性与引力波跟进",
+        "team": "",
+        "tldr": "提出翘曲TDE盘–EMRI碰撞模型，解释QPE长/短与强/弱关联，并用BRD图编码SMBH自旋方向以引导LISA引力波跟进。",
+        "review": "",
+        "highlight": "创新点在于把晚期TDE盘的Bardeen–Petterson翘曲引入EMRI–盘碰撞，用亮度–复发图（BRD）把长/短–强/弱相关与SMBH自旋方向直接联系起来；对GSN 069的成功拟合表明BRD可区分正/逆行轨道及恒星/恒星级黑洞伴星，并为LISA多信使跟进提供判据。",
+        "relation": "",
+        "authors_en": "Bo-An Chen (Department of Astronomy, School of Physics and Technology, Wuhan University, Wuhan 430072, China), Bei You (Department of Astronomy, School of Physics and Technology, Wuhan University, Wuhan 430072, China), Giovanni Miniutti (Centro de Astrobiología (CAB), CSIC-INTA, Camino Bajo del Castillo s/n, 28692 Villanueva de la Cañada, Madrid, Spain) et al.",
+        "corresponding_en": "Bei You, Zong-Hong Zhu",
+        "context_outlook": "自 [[Miniutti+ 2019]] 发现首批 QPE 以来，EMRI–盘碰撞模型（如 [[Franchini+ 2023]]）普遍假设平盘，能解释长/短交替，却难以解释强/弱与长/短的长期相关；[[Giustini+ 2024]] 等观测表明不同源的相关趋势甚至相反。本文把晚期 TDE 盘中由 Lense–Thirring 效应形成的翘曲结构（[[Teboul+ 2023]] 等已讨论其形成）引入碰撞模型，证明翘曲几何可将 SMBH 自旋方向编码进 BRD 轨迹。未来高时间分辨的长期 X 射线监测有望通过 BRD 的椭圆旋转方向区分恒星与恒星级黑洞伴星；若为恒星级黑洞，盘相互作用驱动的轨道衰减可能使 EMRI 在数十年内进入 LISA 探测带，与 [[Zhan+ 2026]] 等预言的引力波跟进形成多信使检验。",
+        "citations": [
+          {
+            "label": "Miniutti+ 2019",
+            "authors": "Miniutti",
+            "year": "2019",
+            "title": "",
+            "ref": "G. Miniutti, R. D. Saxton, M. Giustini, K. D. Alexander, R. P. Fender, I. Heywood, I. Monageng, M. Coriat, A. K. Tzioumis, A. M. Read, C. Knigge, P. Gandhi, M. L. Pretorius, and B. Agís-González, Nature (London) 573, 381 (2019).",
+            "arxiv": "1909.04693",
+            "doi": "10.1038/s41586-019-1556-x",
+            "bibcode": "2019Natur.573..381M",
+            "url": "https://arxiv.org/abs/1909.04693",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Franchini+ 2023",
+            "authors": "Franchini",
+            "year": "2023",
+            "title": "",
+            "ref": "A. Franchini, M. Bonetti, A. Lupi, G. Miniutti, E. Bortolas, M. Giustini, M. Dotti, A. Sesana, R. Arcodia, and T. Ryu, Astron. Astrophys. 675, A100 (2023).",
+            "arxiv": "2304.00775",
+            "doi": "10.1051/0004-6361/202346565",
+            "bibcode": "2023A&A...675A.100F",
+            "url": "https://arxiv.org/abs/2304.00775",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Giustini+ 2024",
+            "authors": "Giustini",
+            "year": "2024",
+            "title": "",
+            "ref": "M. Giustini, G. Miniutti, R. Arcodia, A. Goodwin, K. D. Alexander, J. Chakraborty, J. Buchner, P. Kosec, R. Saxton, M. Bonetti, et al., Astron. Astrophys. 692, A15 (2024).",
+            "arxiv": "2409.01938",
+            "doi": "10.1051/0004-6361/202450861",
+            "bibcode": "2024A&A...692A..15G",
+            "url": "https://arxiv.org/abs/2409.01938",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Teboul+ 2023",
+            "authors": "Teboul",
+            "year": "2023",
+            "title": "",
+            "ref": "O. Teboul and B. D. Metzger, Astrophys. J. Lett. 957, L9 (2023).",
+            "arxiv": "2308.05161",
+            "doi": "10.3847/2041-8213/ad0037",
+            "bibcode": "2023ApJ...957L...9T",
+            "url": "https://arxiv.org/abs/2308.05161",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Zhan+ 2026",
+            "authors": "Zhan",
+            "year": "2026",
+            "title": "",
+            "ref": "Y. Zhan, D. Wang, S.-X. Yi, and F.-Y. Wang, Astrophys. J. 997, 134 (2026).",
+            "arxiv": "",
+            "doi": "10.5281/zenodo.18320514",
+            "bibcode": "2026zndo..18320514Z",
+            "url": "https://doi.org/10.5281/zenodo.18320514",
+            "source": "ads",
+            "verified": true
+          }
+        ]
+      },
+      "dates": {
+        "preprint": "2026-05-24",
+        "accepted": "",
+        "published": "2026-11-17",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-03-16",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-05-24",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "理论模型成功拟合单源 GSN 069 的已有 QPE 数据，但未提供独立观测验证，LISA 可探测性仅为预测，属常规理论增量而非已证实的突破性能力。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-28"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j3038L",
+        "source": "ads",
+        "title": "Gravitational lensing of gravitational waves: Spin-wave optics through black hole scattering",
+        "authors": [
+          "Li, Zhao",
+          "Hou, Shaoqi",
+          "Zhao, Wen"
+        ],
+        "abstract": "Gravitational-wave (GW) scattering in the strong gravitational field is a central problem in GW lensing. Yet, the conventional treatment based on the asymptotic expansion suffers from divergences and encounters difficulties near the optical axis. In this work, we present a rigorous calculation of GW scattering by a Schwarzschild black hole (BH) within the BH perturbation theory. By placing the observer at a finite distance and abandoning the asymptotic expansion of radial wave functions, we obtain a well-convergent partial-wave description without invoking any regularization scheme, thereby naturally resolving the divergences of the partial-wave series and the Poisson spot. We numerically computed the scattered GW waveforms by reconstructing the full metric perturbation from the master variables, revealing the formation of the Poisson spot and pronounced wavefront distortions. A systematic comparison with the corresponding asymptotic treatment shows that it reproduces the main qualitative features at large scattering angles but becomes inaccurate in the forward-scattering region at the finite observer distances considered here. We further compare the frequency-domain transmission factors derived from the scattering formalism with those obtained from the Kirchhoff diffraction integral, finding significant discrepancies at high frequencies and in the off-axis region due to the latter's neglect of long-range gravitational effects and polarization evolution. Our results establish a stable and physically transparent framework for GW scattering in strong-field regimes and provide a solid foundation for accurate modeling of GW lensing beyond standard approximations.",
+        "categories": [
+          "gr-qc",
+          "Astrophysics and astroparticle physics",
+          "General Relativity and Quantum Cosmology"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j3038L/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2512.23933",
+        "doi": "10.1103/bsm1-j2ys",
+        "external_ids": {
+          "ads": "2026PhRvD.114j3038L",
+          "arxiv": "2512.23933",
+          "doi": "10.1103/bsm1-j2ys"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 58,
+        "tags": [
+          "多信使触发与联合",
+          "由暂现源样本驱动的总体统计、宇宙学与基础物理应用"
+        ],
+        "layer": "related",
+        "reason": "论文属于引力波强场透镜/散射的理论方法工作，可为多信使引力波物理提供背景或建模基础，但与团队高能暂现源观测和任务能力无直接联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要研究 Schwarzschild 黑洞强场中的引力波散射与透镜化，基于 BH 扰动理论计算散射波形，并比较渐近处理与 Kirchhoff 衍射积分；未涉及高能暂现源、电磁对应体或 GECAM/Insight-HXMT/SVOM 等任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j3038L",
+        "title_zh": "引力波引力透镜：黑洞散射中的自旋波光学",
+        "team": "",
+        "tldr": "本文在黑洞微扰论框架下，对史瓦西黑洞散射的引力波进行严格偏波计算，抛弃径向波函数渐近展开并将观测者置于有限距离，重建 +/× 偏振，自然规避泊松斑与偏波级数发散，并与传统渐近方法和基尔霍夫积分系统比较。",
+        "review": "",
+        "highlight": "以有限距离、无正则化的偏波方案首次在强场获得收敛的散射波形与偏振，天然消解传统渐近展开导致的偏波级数与泊松斑发散；并揭示基尔霍夫积分在高频因忽略长程引力与自旋-2 偏振演化而显著偏离。",
+        "relation": "",
+        "authors_en": "Zhao Li (Department of Astronomy, Peking University; Department of Astronomy, University of Science and Technology of China), Shaoqi Hou (School of Physics and Technology, Wuhan University), Wen Zhao (Department of Astronomy, University of Science and Technology of China; College of Physics, Guizhou University)",
+        "corresponding_en": "Wen Zhao",
+        "context_outlook": "既往引力波透镜研究长期依赖几何光学与基尔霍夫衍射积分[[Takahashi & Nakamura 2003]]，虽能描述放大与相位变化，却把引力波视作标量并忽略强场与偏振演化。黑洞微扰散射框架可纳入自旋-2 特性，但传统渐近展开导致偏波级数与泊松斑发散，通常需借助级数约化等正则化[[Stratton+ 2020]]。本文承接作者先前对标量散射的严格处理[[Li & Zhao 2025]]，将观测者置于有限距离并放弃渐近展开，在 Schwarzschild 背景中重建 +/× 偏振，从而天然消除发散。数值比较显示基尔霍夫方法在高频区偏离显著，提示波光学波形模板需纳入强场修正。未来工作将向 Kerr 透镜与天体物理尺度推广，有望与 [[Kubota+ 2024]]、[[Saketh+ 2025]] 等强场波光学计算相互补充，为天基探测器透镜搜索提供更可靠模板。",
+        "citations": [
+          {
+            "label": "Takahashi & Nakamura 2003",
+            "authors": "Takahashi",
+            "year": "2003",
+            "title": "Wave effects in the gravitational lensing of gravitational waves from chirping binaries",
+            "ref": "R. Takahashi and T. Nakamura (2003) Wave effects in the gravitational lensing of gravitational waves from chirping binaries. The Astrophysical Journal 595(2), pp. 1039. External Links: Document, Link.",
+            "arxiv": "astro-ph/0305055",
+            "doi": "10.1086/377430",
+            "bibcode": "2003ApJ...595.1039T",
+            "url": "https://arxiv.org/abs/astro-ph/0305055",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Stratton+ 2020",
+            "authors": "Stratton",
+            "year": "2020",
+            "title": "Series reduction method for scattering of planar waves by Kerr black holes",
+            "ref": "T. Stratton et al. (2020) Series reduction method for scattering of planar waves by Kerr black holes. Phys. Rev. D 102, pp. 044025. External Links: Document, Link.",
+            "arxiv": "2004.10773",
+            "doi": "10.1103/PhysRevD.102.044025",
+            "bibcode": "2020PhRvD.102d4025S",
+            "url": "https://arxiv.org/abs/2004.10773",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Li & Zhao 2025",
+            "authors": "Li",
+            "year": "2025",
+            "title": "Rigorous calculation of scalar scattering in the Schwarzschild background: the convergence of the partial-wave series and the Poisson spot",
+            "ref": "Z. Li and W. Zhao (2025) Rigorous calculation of scalar scattering in the Schwarzschild background: the convergence of the partial-wave series and the Poisson spot. Phys. Rev. D 112, pp. 083030. External Links: Document, Link.",
+            "arxiv": "2508.17253",
+            "doi": "10.1103/xsxj-9vdw",
+            "bibcode": "2025PhRvD.112h3030L",
+            "url": "https://arxiv.org/abs/2508.17253",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Kubota+ 2024",
+            "authors": "Kubota",
+            "year": "2024",
+            "title": "Spin wave optics for gravitational waves lensed by a Kerr black hole",
+            "ref": "K. Kubota et al. (2024) Spin wave optics for gravitational waves lensed by a Kerr black hole. Phys. Rev. D 110, pp. 124011. External Links: Document, Link.",
+            "arxiv": "2408.03289",
+            "doi": "10.1103/PhysRevD.110.124011",
+            "bibcode": "2024PhRvD.110l4011K",
+            "url": "https://arxiv.org/abs/2408.03289",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Saketh+ 2025",
+            "authors": "Saketh",
+            "year": "2025",
+            "title": "Strong-field gravitational wave lensing in the Kerr background",
+            "ref": "M. Saketh, R. Ghosh, and A. Mishra (2025) Strong-field gravitational wave lensing in the Kerr background. arXiv preprint arXiv:2511.23110.",
+            "arxiv": "",
+            "doi": "10.1103/9bxg-sqn5",
+            "bibcode": "",
+            "url": "https://doi.org/10.1103/9bxg-sqn5",
+            "source": "crossref",
+            "verified": true
+          }
+        ]
+      },
+      "dates": {
+        "preprint": "2025-12-30",
+        "accepted": "",
+        "published": "2026-11-17",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-01-02",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2025-12-30",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "纯理论方法工作，改进引力波强场散射的偏波计算框架，无新探测、无真实数据验证，属常规方法增量。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-28"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j3044C",
+        "source": "ads",
+        "title": "Inpainting to search for premerger massive black hole binaries in realistic LISA datasets",
+        "authors": [
+          "Cabourn Davies, Gareth",
+          "Harry, Ian"
+        ],
+        "abstract": "A key science target of the Laser Interferometer Space Antenna (LISA) is to carry out multimessenger observations of massive black hole binaries, observing the merger simultaneously in gravitational waves and with electromagnetic observatories. Identifying that a merger is happening and providing an updating estimate of the sky location in the hours, days and weeks before the merger is critical to enable electromagnetic observations of the merger event. In this work we demonstrate and compare two methods for premerger identification of massive black hole binaries; a zero-latency filter approach and, for the first time, an approach using an ``inpainting'' technique. We apply these methods to the LISA data challenge dataset 2a---Sangria-HM---and demonstrate the successful recovery of the 14 signals in the dataset that we expected to be identifiable at least half a day before merger. We demonstrate that the inpainting method can identify premerger signals even when gaps are present in the data, demonstrating the recovery of a signal even when three day-long data gaps are added to the 14 days preceding merger. Finally, we explore the challenge of overlapping signals, using a region of overlapping signals in the Sangria-HM dataset, all of which merge within a 10-day window, and show how removing signals that have been confidently identified from the data allows us to identify quieter signals in the same period.",
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.CO",
+          "gr-qc",
+          "hep-ex",
+          "Astrophysics and astroparticle physics",
+          "Instrumentation and Methods for Astrophysics",
+          "Cosmology and Nongalactic Astrophysics",
+          "General Relativity and Quantum Cosmology",
+          "High Energy Physics - Experiment"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j3044C/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2605.13738",
+        "doi": "10.1103/kksx-247v",
+        "external_ids": {
+          "ads": "2026PhRvD.114j3044C",
+          "arxiv": "2605.13738",
+          "doi": "10.1103/kksx-247v"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 58,
+        "tags": [
+          "引力波电磁对应体",
+          "多信使触发与联合"
+        ],
+        "layer": "related",
+        "reason": "其并合前触发与定位方法可迁移至引力波多信使后随，但对象为 LISA 大质量黑洞双星，与团队高能暂现源及 BNS/NSBH 电磁对应体目标仅为邻近/间接相关。",
+        "relation": "enabling",
+        "core_path": "method",
+        "evidence": "论文面向 LISA 大质量黑洞双星并合前识别与天区定位，以支持电磁观测的多信使联合；使用 inpainting 方法处理 Sangria-HM 数据、数据缺口与重叠信号。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j3044C",
+        "title_zh": "在真实 LISA 数据集中利用修复（inpainting）搜索并合前大质量黑洞双星",
+        "team": "",
+        "tldr": "本文在 LISA 数据挑战 Sangria-HM 训练集上首次将 inpainting 技术用于大质量黑洞双星并合前搜索，并与零延迟滤波方法对比，恢复 14 个信号且能处理数据间隙和重叠信号。",
+        "review": "",
+        "highlight": "首次将地面引力波分析中的 inpainting 方法引入 LISA 预并合搜索；在含银河双星前景的真实挑战数据中恢复 14/15 个信号，并证明在三天长间隙下仍可识别目标。",
+        "relation": "",
+        "authors_en": "Gareth Cabourn Davies (Institute of Cosmology & Gravitation, University of Portsmouth, Portsmouth, United Kingdom), Ian Harry (Institute of Cosmology & Gravitation, University of Portsmouth, Portsmouth, United Kingdom)",
+        "corresponding_en": "Gareth Cabourn Davies, Ian Harry",
+        "context_outlook": "此前的预并合观测工作 [[Cabourn Davies+ 2025]] 已发展出零延迟白化滤波器，可对 LISA 数据即时进行匹配滤波，但该方法对数据间隙不鲁棒，且只在 0.5、1、4、7、14 天等离散时间点搜索。地面引力波分析中，[[Tsukada+ 2018]] 展示了零延迟白化在低延迟并合搜索中的应用，[[Zackay+ 2021]] 提出的 inpainting 技术则能处理非平稳、非高斯噪声与数据间隙。本文将 [[Zackay+ 2021]] 的 inpainting 首次用于 LISA 预并合大质量黑洞双星搜索，在包含银河双星前景的 Sangria-HM 训练数据上恢复 14/15 个预期信号，并证明加入三个单日长间隙后仍能识别目标。展望未来，结合 [[Colpi+ 2024]] 描述的 LISA 任务数据预期和 [[Baghi+ 2022]] 总结的 LISA 数据挑战框架，此类低延迟搜索有望与更真实的任务模拟、低延迟参数推断及全局拟合信号消减相结合，推动多信使预警从演示走向实际运行。",
+        "citations": [
+          {
+            "label": "Cabourn Davies+ 2025",
+            "authors": "Cabourn Davies",
+            "year": "2025",
+            "title": "Premerger observation and characterization of massive black hole binaries",
+            "ref": "[13] G. Cabourn Davies et al. (2025) Premerger observation and characterization of massive black hole binaries. Phys. Rev. D 111 (4), pp. 043045. External Links: 2411.07020, Document",
+            "arxiv": "",
+            "doi": "10.1103/kksx-247v",
+            "bibcode": "",
+            "url": "https://doi.org/10.1103/kksx-247v",
+            "source": "crossref",
+            "verified": true
+          },
+          {
+            "label": "Tsukada+ 2018",
+            "authors": "Tsukada",
+            "year": "2018",
+            "title": "Application of a Zero-latency Whitening Filter to Compact Binary Coalescence Gravitational-wave Searches",
+            "ref": "[38] L. Tsukada, K. Cannon, C. Hanna, D. Keppel, D. Meacher, and C. Messick (2018) Application of a Zero-latency Whitening Filter to Compact Binary Coalescence Gravitational-wave Searches. Phys. Rev. D 97 (10), pp. 103009. External Links: 1708.04125, Document",
+            "arxiv": "1708.04125",
+            "doi": "10.1103/PhysRevD.97.103009",
+            "bibcode": "2018PhRvD..97j3009T",
+            "url": "https://arxiv.org/abs/1708.04125",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Zackay+ 2021",
+            "authors": "Zackay",
+            "year": "2021",
+            "title": "Detecting gravitational waves in data with non-stationary and non-Gaussian noise",
+            "ref": "[40] B. Zackay, T. Venumadhav, J. Roulet, L. Dai, and M. Zaldarriaga (2021) Detecting gravitational waves in data with non-stationary and non-Gaussian noise. Phys. Rev. D 104 (6), pp. 063034. External Links: 1908.05644, Document",
+            "arxiv": "1908.05644",
+            "doi": "10.1103/PhysRevD.104.063034",
+            "bibcode": "2021PhRvD.104f3034Z",
+            "url": "https://arxiv.org/abs/1908.05644",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Colpi+ 2024",
+            "authors": "Colpi",
+            "year": "2024",
+            "title": "LISA Definition Study Report",
+            "ref": "[17] M. Colpi et al. (2024) LISA Definition Study Report. External Links: 2402.07571",
+            "arxiv": "2402.07571",
+            "doi": "10.48550/arXiv.2402.07571",
+            "bibcode": "2024arXiv240207571C",
+            "url": "https://arxiv.org/abs/2402.07571",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Baghi+ 2022",
+            "authors": "Baghi",
+            "year": "2022",
+            "title": "The LISA Data Challenges",
+            "ref": "[12] Q. Baghi (2022) The LISA Data Challenges. In 56th Rencontres de Moriond on Gravitation, External Links: 2204.12142",
+            "arxiv": "2204.12142",
+            "doi": "10.48550/arXiv.2204.12142",
+            "bibcode": "2022arXiv220412142B",
+            "url": "https://arxiv.org/abs/2204.12142",
+            "source": "ads",
+            "verified": true
+          }
+        ]
+      },
+      "dates": {
+        "preprint": "2026-05-13",
+        "accepted": "",
+        "published": "2026-11-19",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-06-03",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-05-13",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "方法演示性工作，基于LISA数据挑战模拟数据集验证inpainting与零延迟滤波的并合前搜索能力，未涉及真实观测数据或新天体物理发现，属常规方法增量。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-28"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j3046K",
+        "source": "ads",
+        "title": "Neutron stars with an agnostic dark sector: Core and halo configurations from a two-fluid approach",
+        "authors": [
+          "Karan, Asit",
+          "Malik, Tuhin",
+          "Saha, Asim Kumar",
+          "Providência, Constança",
+          "Mallick, Ritam"
+        ],
+        "abstract": "The study of dark matter admixed neutron stars has the potential to advance our understanding of dark matter particle candidates. However, the large parameter space of dark matter particle masses restricts a systematic, model-independent study. In this analysis, we employ agnostic hadronic and dark matter equations of state to construct dark matter admixed neutron stars within a two-fluid formalism. Dark matter is characterized solely by its low-density equation of state and mass and is modeled as a Fermi gas, while hadronic matter is anchored at low and high densities by chiral effective field theory and perturbative quantum chromodynamics calculations. A speed-of-sound parametrization describes the intermediate- and high-density regimes of both hadronic and dark matter, enabling an agnostic treatment of the dark matter equation of state that is constrained only by thermodynamic consistency and does not favor softer or stiffer behavior. Within this agnostic framework, we find that dark matter does not generically compactify the star: light dark matter forms extended halos that raise the tidal deformability, while heavy dark matter forms compact cores that lower it. Consequently, the dominant observational constraint shifts from gravitational wave tidal deformability for light, halo-dominated models to NICER mass-radius data for heavy, core-dominated models. Using current data at <inline-formula><mml:math><mml:mn>1</mml:mn><mml:mi>σ</mml:mi></mml:math></inline-formula>, we constrain the dark matter fraction to <inline-formula><mml:math><mml:msub><mml:mi>f</mml:mi><mml:mi>DM</mml:mi></mml:msub><mml:mo>≲</mml:mo><mml:mn>0.11</mml:mn></mml:math></inline-formula> for light dark matter. By treating the medium- and high-density dark matter equation of state agnostically within a fermionic framework, our approach yields conservative and broadly applicable bounds on the dark matter content of neutron stars. Neutron stars with similar masses but very different tidal deformabilities could be a smoking-gun signature of dark matter in neutron stars.",
+        "categories": [
+          "astro-ph.HE",
+          "hep-ph",
+          "Astrophysics and astroparticle physics",
+          "High Energy Astrophysical Phenomena",
+          "High Energy Physics - Phenomenology"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j3046K/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2607.03840",
+        "doi": "10.1103/qbv7-lzqf",
+        "external_ids": {
+          "ads": "2026PhRvD.114j3046K",
+          "arxiv": "2607.03840",
+          "doi": "10.1103/qbv7-lzqf"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 22,
+        "tags": [
+          "中子星/黑洞暂现现象",
+          "NICER",
+          "引力波"
+        ],
+        "layer": "edge",
+        "reason": "主要贡献是中子星内部结构与暗物质物态方程的基础物理，仅以引力波潮汐形变和NICER数据作约束，与团队高能暂现源研究无实质性直接联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要研究暗物质混合中子星的两流体物态方程、潮汐形变和NICER质量-半径约束，未涉及暂现源事件、触发/后随观测或GECAM、Insight-HXMT、SVOM等任务目标。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j3046K",
+        "title_zh": "具有不可知暗扇区的中子星：双流体方法下的核心与晕配置",
+        "team": "",
+        "tldr": "该文用双流体框架和模型无关的强子与暗物质状态方程研究中子星，发现轻暗物质形成扩展晕、重暗物质形成致密核并分别提高或降低潮汐形变，同时给出暗物质分数约束。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-07-04",
+        "accepted": "",
+        "published": "2026-11-19",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-07-10",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-07-04",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j3047J",
+        "source": "ads",
+        "title": "Hybrid stars with hyperons: Structure based on QCD sum rule coupling constants",
+        "authors": [
+          "Jangal, F. Moradi",
+          "Moshfegh, H. R.",
+          "Azizi, K."
+        ],
+        "abstract": "We present a comprehensive study of hybrid stars composed of hadrons, leptons, and quarks within a relativistic mean-field framework. Using coupling constants derived from QCD sum rules, we first determine the bulk properties of nuclear matter and evaluate the single-particle potentials of nucleons and hyperons to constrain the hadronic sector. The equation of state (EOS) under beta equilibrium is then constructed employing the <inline-formula><mml:math><mml:mrow><mml:mi>σ</mml:mi><mml:mtext>-</mml:mtext><mml:mi>ω</mml:mi><mml:mtext>-</mml:mtext><mml:mi>ρ</mml:mi></mml:mrow></mml:math></inline-formula> model for the hadronic phase, while the quark phase is described using both the MIT bag model and the Nambu--Jona-Lasinio model. The hadron--quark phase transition is analyzed through both Gibbs and Maxwell constructions. Based on resulting EOSs, we obtain the mass--radius relations of hybrid stars, investigate particle fractions and their radial distributions, and calculate the tidal Love number (<inline-formula><mml:math><mml:msub><mml:mi>K</mml:mi><mml:mn>2</mml:mn></mml:msub></mml:math></inline-formula>) and the dimensionless tidal deformability (<inline-formula><mml:math><mml:mrow><mml:mi>Λ</mml:mi></mml:mrow></mml:math></inline-formula>). Our results provide quantitative predictions relevant for comparison with current multimessenger astrophysical observations.",
+        "categories": [
+          "nucl-th",
+          "astro-ph.HE",
+          "astro-ph.SR",
+          "hep-ph",
+          "Astrophysics and astroparticle physics",
+          "Nuclear Theory",
+          "High Energy Astrophysical Phenomena",
+          "Solar and Stellar Astrophysics",
+          "High Energy Physics - Phenomenology"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j3047J/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2606.20111",
+        "doi": "10.1103/fvk8-brk3",
+        "external_ids": {
+          "ads": "2026PhRvD.114j3047J",
+          "arxiv": "2606.20111",
+          "doi": "10.1103/fvk8-brk3"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 18,
+        "tags": [
+          "引力波电磁对应体"
+        ],
+        "layer": "edge",
+        "reason": "论文核心是中子星结构与核物态计算，虽与致密星多信使观测有背景关联，但不直接服务团队高能暂现源科学或任务目标。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要主要研究混合星的状态方程、质量—半径关系、潮汐Love数K2与无量纲潮汐形变Λ，仅在结尾称结果可用于与当前多信使天文观测比较；未涉及暂现源事件、触发后随、GECAM/Insight-HXMT/SVOM等任务数据或方法。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j3047J",
+        "title_zh": "含超子的混合星：基于QCD求和规则耦合常数的结构",
+        "team": "",
+        "tldr": "该论文在相对论平均场框架下采用QCD求和规则给出的耦合常数，结合MIT袋模型和NJL模型描述夸克相，通过Gibbs与Maxwell构造分析强子-夸克相变，并计算含超子混合星的质量-半径关系、粒子分布及潮汐Love数和无量纲潮汐形变。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-06-18",
+        "accepted": "",
+        "published": "2026-11-20",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-06-19",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-06-18",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j3048M",
+        "source": "ads",
+        "title": "Assessing the imprint of eccentricity in GW signatures using two independent waveform models",
+        "authors": [
+          "Malagon, Natalie",
+          "O'Shaughnessy, Richard"
+        ],
+        "abstract": "The gravitational-wave signal from merging compact binaries encodes information about their orbital and intrinsic properties. Over the last few years, state-of-the-art waveform models have begun to incorporate the effects of orbital eccentricity into their estimated signal. Over a similar period, many groups have applied these waveforms to characterize whether the imprint of eccentricity is present and, if so, measure this time-evolving property (at a suitably defined reference point). In this work, we present a comprehensive analysis of 162 confident sources identified in the O3 and O4a observing runs of the International Gravitational Wave Network (LIGO-Virgo-KAGRA). Using the Rapid Iterative FiTting parameter inference engine, we employ two independently implemented waveform models (SEOBNRv5EHM and TEOBResumS-Dali), which account for orbital eccentricity and the effects of aligned compact object spins. Using these two waveforms, we find consistent conclusions that disfavor the eccentric hypothesis. Unlike previous work, among binary black hole candidates, we find potential evidence for eccentricity in three events: GW200129, GW231001, and GW231123. For the latter two events, the evidence for eccentricity is ambiguous, with different degrees of support from different waveforms. Consistent with previous work, we find conclusions obtained about GW200129 can be sensitive to analysis settings, as expected, given the nonstationary noise present.",
+        "categories": [
+          "astro-ph.HE",
+          "Astrophysics and astroparticle physics",
+          "High Energy Astrophysical Phenomena"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j3048M/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2605.12818",
+        "doi": "10.1103/7zsf-3nbf",
+        "external_ids": {
+          "ads": "2026PhRvD.114j3048M",
+          "arxiv": "2605.12818",
+          "doi": "10.1103/7zsf-3nbf"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 48,
+        "tags": [
+          "多信使触发与联合"
+        ],
+        "layer": "related",
+        "reason": "该文属于 LIGO-Virgo-KAGRA 引力波双黑洞波形与偏心率参数推断，与团队多信使/引力波方向相邻，但未涉及电磁对应体、高能暂现观测或任务触发后随，因而判为相关。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要对 O3 和 O4a 观测中 162 个确认源进行引力波偏心率波形分析，使用 SEOBNRv5EHM 与 TEOBResumS-Dali 两个波形模型，并讨论 GW200129、GW231001、GW231123 等双黑洞候选体的偏心率证据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j3048M",
+        "title_zh": "利用两个独立波形模型评估偏心性在引力波信号中的印记",
+        "team": "",
+        "tldr": "用 SEOBNRv5EHM 与 TEOBResumS-Dali 两种独立偏心波形模型对 O3/O4a 162 个引力波事件做系统参数推断，评估轨道偏心率证据，发现多数不支持偏心假设，仅 GW200129 等少数候选有潜在信号。",
+        "review": "",
+        "highlight": "以统一 RIFT 框架和两种独立波形模型进行大样本系统对比，量化波形系统误差；发现 GW200129 的较强偏心证据并揭示其对采样率/参考频率的敏感性，同时指出 GW231123 等高质量事件存在显著模型分歧。",
+        "relation": "",
+        "authors_en": "Natalie Malagon (Center for Computational Relativity and Gravitation, Rochester Institute of Technology, Rochester, New York 14623, USA), Richard O’Shaughnessy (Center for Computational Relativity and Gravitation, Rochester Institute of Technology, Rochester, New York 14623, USA)",
+        "corresponding_en": "",
+        "context_outlook": "此前，随着 SEOBNRv5EHM、TEOBResumS-Dali 和 IMRPhenomTEHM 等偏心波形模型的出现，多个团队已对 GWTC 事件开展偏心搜索，但结论受模型与分析设置影响：例如 [[Romero-Shaw+ 2022]] 用 SEOBNRE 识别出 GW190521 等四个偏心候选，[[Gupte+ 2025]] 用 SEOBNRv4EHM 支持 GW200129 的偏心证据，[[Planas+ 2025]] 用 IMRPhenomTEHM 报告更强支持，[[Xu+ 2026]] 在 O4a 中给出若干新候选。本文以 RIFT 统一框架和两种独立波形模型对 O3/O4a 共162个高显著性事件进行系统再分析，发现大多数事件与零偏心一致，仅 GW200129、GW231001、GW231123 出现正 Bayes 因子，其中 GW200129 证据最强但对采样率和参考频率敏感，GW231123 在两种波形间存在显著系统误差。这些结果表明，当前偏心推断仍受限于波形系统误差、偏心定义/参考频率不统一以及 glitch 缓解等分析设置。未来需发展更可靠的高偏心波形、统一偏心标准化，并结合进动与种群模型，以把单事件候选转化为形成通道约束；本文生成的 RIFT 偏心参数估计目录已被 [[Zeeshan+ 2026]] 用于双黑洞偏心种群研究。",
+        "citations": [
+          {
+            "label": "Romero-Shaw+ 2022",
+            "authors": "Romero-Shaw",
+            "year": "2022",
+            "title": "Four Eccentric Mergers Increase the Evidence that LIGO-Virgo-KAGRA’s Binary Black Holes Form Dynamically",
+            "ref": "I. Romero-Shaw, P. D. Lasky, and E. Thrane (2022) Four Eccentric Mergers Increase the Evidence that LIGO-Virgo-KAGRA’s Binary Black Holes Form Dynamically. ApJ 940(2), pp. 171. External Links: Document, 2206.14695",
+            "arxiv": "",
+            "doi": "10.3847/1538-4357/ac9798",
+            "bibcode": "",
+            "url": "https://doi.org/10.3847/1538-4357/ac9798",
+            "source": "crossref",
+            "verified": true
+          },
+          {
+            "label": "Gupte+ 2025",
+            "authors": "Gupte",
+            "year": "2025",
+            "title": "Evidence for eccentricity in the population of binary black holes observed by LIGO-Virgo-KAGRA",
+            "ref": "N. Gupte, A. Ramos-Buades, A. Buonanno, J. Gair, M. Coleman Miller, M. Dax, S. R. Green, M. Pürrer, J. Wildberger, J. Macke, I. M. Romero-Shaw, and B. Schölkopf (2025) Evidence for eccentricity in the population of binary black holes observed by LIGO-Virgo-KAGRA. Phys. Rev. D 112(10), pp. 104045. External Links: Document, 2404.14286",
+            "arxiv": "2404.14286",
+            "doi": "10.1103/vpyp-nvfp",
+            "bibcode": "2025PhRvD.112j4045G",
+            "url": "https://arxiv.org/abs/2404.14286",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Planas+ 2025",
+            "authors": "Planas",
+            "year": "2025",
+            "title": "Reanalysis of binary black hole gravitational wave events for orbital eccentricity signatures",
+            "ref": "M. d. L. Planas, A. Ramos-Buades, C. García-Quirós, H. Estellés, S. Husa, and M. Haney (2025) Reanalysis of binary black hole gravitational wave events for orbital eccentricity signatures. Phys. Rev. D 112(12), pp. 123004. External Links: Document, 2504.15833",
+            "arxiv": "2504.15833",
+            "doi": "10.1103/cv75-y8dr",
+            "bibcode": "2025PhRvD.112l3004P",
+            "url": "https://arxiv.org/abs/2504.15833",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Xu+ 2026",
+            "authors": "Xu",
+            "year": "2026",
+            "title": "Parameter estimation for the gwtc-4.0 catalog with phenomenological waveform models that include orbital eccentricity and an updated description of spin precession",
+            "ref": "Y. Xu, J. Valencia, H. E. Estrella, A. Ramos-Buades, S. Husa, M. Rosselló-Sastre, J. L. Querol, F. A. Ramis Vidal, M. d. L. P. Llompart, M. Colleoni, E. Hamilton, A. M. Agudo, J. Y. Carrilero, and A. Heffernan (2026) Parameter estimation for the gwtc-4.0 catalog with phenomenological waveform models that include orbital eccentricity and an updated description of spin precession. Phys. Rev. D 113, pp. 083001. External Links: Document, Link, 2512.19513",
+            "arxiv": "2512.19513",
+            "doi": "10.1103/w6vy-v8vz",
+            "bibcode": "2026PhRvD.113h3001X",
+            "url": "https://arxiv.org/abs/2512.19513",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Zeeshan+ 2026",
+            "authors": "Zeeshan",
+            "year": "2026",
+            "title": "Population properties of binary black holes with eccentricity",
+            "ref": "M. Zeeshan, R. O’Shaughnessy, and N. Malagon (2026) Population properties of binary black holes with eccentricity. Phys. Rev. D 113, pp. 123025. External Links: Document, Link, 2602.11030",
+            "arxiv": "2602.11030",
+            "doi": "10.1103/87fs-tqrz",
+            "bibcode": "2026PhRvD.113l3025Z",
+            "url": "https://arxiv.org/abs/2602.11030",
+            "source": "ads",
+            "verified": true
+          }
+        ]
+      },
+      "dates": {
+        "preprint": "2026-05-12",
+        "accepted": "",
+        "published": "2026-11-20",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-07-31",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-05-12",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "对O3/O4a已有162个事件做偏心率参数推断的系统对比分析，多数事件不支持偏心假设，仅个别候选证据模糊且对分析设置敏感，属常规增量工作。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-28"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j3526B",
+        "source": "ads",
+        "title": "Gravitational wave propagation in <inline-formula><mml:math><mml:mi>k</mml:mi></mml:math></inline-formula>-essence cosmology: Theory and observational constraints",
+        "authors": [
+          "Bhunia, Sougata",
+          "Manna, Goutam",
+          "Guendelman, Eduardo",
+          "Gangopadhyay, Debashis",
+          "Herrera, Ramón",
+          "Bhattacharyya, Abhijit"
+        ],
+        "abstract": "Gravitational waves (GWs) provide a powerful, theory-independent probe of the dynamical structure of spacetime and the cosmological background. We investigate the propagation of linearized tensor modes in <inline-formula><mml:math><mml:mi>k</mml:mi></mml:math></inline-formula>-essence cosmology, where the dark sector is described by a noncanonical scalar field. Working in the high-frequency (short-wavelength) limit on a Friedmann-Lemaître-Robertson-Walker background and restricting to the transverse-traceless sector, we obtain a modified evolution equation in which the GW speed remains strictly luminal (compatible with GW170817), while the background field <inline-formula><mml:math><mml:mover><mml:mi>ϕ</mml:mi><mml:mo>̄</mml:mo></mml:mover></mml:math></inline-formula> generates a time-dependent effective mass term <inline-formula><mml:math><mml:msub><mml:mi>m</mml:mi><mml:mi>eff</mml:mi></mml:msub></mml:math></inline-formula>. This background-induced mass alters the dispersion relation without introducing extra propagating degrees of freedom, producing an accumulated, frequency-dependent phase shift over cosmological distances. We show that <inline-formula><mml:math><mml:msub><mml:mi>m</mml:mi><mml:mi>eff</mml:mi></mml:msub></mml:math></inline-formula> is uniquely determined by background cosmological parameters and can be expressed as a redshift-dependent function <inline-formula><mml:math><mml:msub><mml:mi>m</mml:mi><mml:mi>eff</mml:mi></mml:msub><mml:mo>(</mml:mo><mml:mi>z</mml:mi><mml:mo>)</mml:mo></mml:math></inline-formula>, providing a direct connection between GW observables and scalar-field dynamics. The GW luminosity distance stays identical to the electromagnetic one, preserving standard-siren consistency. We confront the model with a joint Bayesian analysis combining cosmic chronometers, baryon acoustic oscillations, Pantheon + SH0ES, and standard-siren measurements from gravitational wave transient catalogs <inline-formula><mml:math><mml:mrow><mml:mn>2.1</mml:mn><mml:mo>/</mml:mo><mml:mn>3</mml:mn><mml:mo>/</mml:mo><mml:mn>4</mml:mn></mml:mrow></mml:math></inline-formula> and assess performance using <inline-formula><mml:math><mml:msup><mml:mi>χ</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:math></inline-formula>, <inline-formula><mml:math><mml:msubsup><mml:mi>χ</mml:mi><mml:mrow><mml:mi>red</mml:mi></mml:mrow><mml:mn>2</mml:mn></mml:msubsup></mml:math></inline-formula>, Akaike, Bayesian, and deviance information criterion. The reconstruction is consistent with current data, reproduces the late-time expansion history, and provides data-driven constraints on the redshift evolution of <inline-formula><mml:math><mml:msub><mml:mi>m</mml:mi><mml:mi>eff</mml:mi></mml:msub><mml:mo>(</mml:mo><mml:mi>z</mml:mi><mml:mo>)</mml:mo></mml:math></inline-formula>.",
+        "categories": [
+          "gr-qc",
+          "astro-ph.CO",
+          "Cosmology",
+          "General Relativity and Quantum Cosmology",
+          "Cosmology and Nongalactic Astrophysics"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j3526B/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2605.25466",
+        "doi": "10.1103/j6fc-jbkj",
+        "external_ids": {
+          "ads": "2026PhRvD.114j3526B",
+          "arxiv": "2605.25466",
+          "doi": "10.1103/j6fc-jbkj"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 32,
+        "tags": [
+          "多信使触发与联合（LIGO/Virgo/KAGRA 引力波）",
+          "由暂现源样本驱动的总体统计、宇宙学与基础物理应用"
+        ],
+        "layer": "related",
+        "reason": "主题为暗能量理论下的引力波传播与宇宙学参数约束，引力波暂现仅作为标准汽笛数据集之一，未涉及高能暂现源观测、触发后随或任务能力，属背景性/邻近应用。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "论文研究 k-essence 宇宙学中标量张量模式的传播，给出含有效质量项 meff(z) 的修正演化方程，并用宇宙钟、BAO、Pantheon+SH0ES 与 GWTC-2.1/3/4 标准汽笛联合贝叶斯分析进行参数约束；仅在速度约束处引用 GW170817。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j3526B",
+        "title_zh": "k-essence宇宙学中引力波的传播：理论与观测约束",
+        "team": "",
+        "tldr": "在 k-essence 暗能量背景下推导线性引力波传播方程，发现背景诱导的有效质量项产生频率相关相移，并用 CC/BAO/Pantheon+/GWTC 数据约束模型。",
+        "review": "",
+        "highlight": "最小耦合 k-essence 模型保持引力波速度严格为光速，自动满足 GW170817 多信使限制；同时背景标量场诱导超轻有效质量 m_eff(z)，产生频率相关的累积相位偏移，且 GW 光度距离与电磁一致，保留标准警笛一致性。",
+        "relation": "",
+        "authors_en": "S. Bhunia (Department of Physics, University of Calcutta, 92, A.P.C. Road, Kolkata-700009, India), G. Manna (Department of Physics, Prabhat Kumar College, Contai, Purba Medinipur 721404, India; Institute of Astronomy, Space and Earth Science, Kolkata 700054, India), E. Guendelman (Department of Physics, Ben-Gurion University of the Negev, Beer-Sheva, Israel; Frankfurt Institute for Advanced Studies, Ruth-Moufang-Strasse 1, 60438 Frankfurt am Main, Germany; Bahamas Advanced Study Institute and Conferences, 4A Ocean Heights, Hill View Circle, Stella Maris, Long Island, The Bahamas) et al.",
+        "corresponding_en": "Goutam Manna",
+        "context_outlook": "本研究承接自爱因斯坦线性化引力波理论 [[Einstein 1916]] 及双星脉冲星对引力辐射的间接检验 [[Taylor+ 1982]]，并利用 GWTC 标准警笛距离测量 [[Abbott+ 2024]] 等对晚期宇宙膨胀史进行约束。与许多 Horndeski 或修改引力框架不同，该最小耦合 k-essence 模型保持引力波速度为光速，因此自动满足 GW170817 多信使限制，同时通过背景诱导的有效质量项产生色散相位修正。该方法将 GW 传播观测量直接与暗能量标量场动力学参数 m_eff(z)、w_phi(z) 联系起来。展望未来，随着 LISA、Einstein Telescope、Cosmic Explorer 等下一代探测器积累高红移事件及波形级参数估计，有望对 m_eff(z) 和非正则动能指数 n 给出更紧约束；将线性微扰推广到二阶或嵌入 DHOST、联合 CMB 与大尺度结构探针，也可能揭示更丰富现象。",
+        "citations": [
+          {
+            "label": "Einstein 1916",
+            "authors": "Einstein",
+            "year": "1916",
+            "title": "Näherungsweise Integration der Feldgleichungen der Gravitation",
+            "ref": "A. Einstein, “Näherungsweise Integration der Feldgleichungen der Gravitation”, Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften (Berlin), 688–696, (1916), https://doi.org/10.34663/9783945561317-04",
+            "arxiv": "",
+            "doi": "",
+            "bibcode": "1916SPAW.......688E",
+            "url": "https://ui.adsabs.harvard.edu/abs/1916SPAW.......688E",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Taylor+ 1982",
+            "authors": "Taylor",
+            "year": "1982",
+            "title": "A new test of general relativity - Gravitational radiation and the binary pulsar PSR 1913+16",
+            "ref": "J. H. Taylor and J. M. Weisberg, “A new test of general relativity - Gravitational radiation and the binary pulsar PSR 1913+16”, Astrophys. Jour., 253, p. 908-920. (1982), https://doi.org/10.1086/159690",
+            "arxiv": "",
+            "doi": "10.1086/159690",
+            "bibcode": "1982ApJ...253..908T",
+            "url": "https://doi.org/10.1086/159690",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Abbott+ 2024",
+            "authors": "Abbott",
+            "year": "2024",
+            "title": "GWTC-2.1: Deep extended catalog of compact binary coalescences observed by LIGO and Virgo during the first half of the third observing run",
+            "ref": "R. Abbott, et al. (The LIGO Scientific Collaboration and the Virgo Collaboration), “GWTC-2.1: Deep extended catalog of compact binary coalescences observed by LIGO and Virgo during the first half of the third observing run”, Phys. Rev. D 109, 022001, (2024), https://doi.org/10.1103/PhysRevD.109.022001",
+            "arxiv": "2108.01045",
+            "doi": "10.1103/PhysRevD.109.022001",
+            "bibcode": "2024PhRvD.109b2001A",
+            "url": "https://arxiv.org/abs/2108.01045",
+            "source": "ads",
+            "verified": true
+          }
+        ]
+      },
+      "dates": {
+        "preprint": "2026-05-25",
+        "accepted": "",
+        "published": "2026-11-17",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-05-29",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-05-25",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "纯理论模型在k-essence暗能量背景下推导引力波传播方程并用现有数据约束，属常规增量工作，无新暂现事件、突破性探测或对长期关键认识的推翻。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-28"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j3530J",
+        "source": "ads",
+        "title": "Spherical collapse and cluster number counts in degenerate higher-order scalar-tensor theories that pass the constraints from gravitational waves",
+        "authors": [
+          "Jitpienka, Sakdithut",
+          "Karwan, Khamphee",
+          "Mota, David F."
+        ],
+        "abstract": "We investigate the spherical collapse model and the abundance of galaxy clusters in a class of degenerate higher-order scalar--tensor (DHOST) theories in which gravitational waves do not decay into scalar perturbations and which are consistent with current constraints from gravitational-wave observations. We find that deviations from Einstein gravity can become significant at late times when the background universe is close to the scaling regime during the matter-dominated epoch. These deviations suppress the growth of linear matter perturbations on small scales while increasing the extrapolated linear density contrast at collapse, obtained from the spherical collapse model. Using the analytic mass function, we compute the corresponding cluster number counts. The minimum mass threshold in the mass integration for each redshift bin is determined by matching the predicted number counts in the <inline-formula><mml:math><mml:mi>Λ</mml:mi><mml:mi>CDM</mml:mi></mml:math></inline-formula> model with those inferred from the eROSITA survey. We find that the cluster abundance reaches its maximum at low redshift bin, and that the number of clusters in the highest redshift bin is suppressed as the deviation from Einstein gravity becomes larger. The parameters of the theory are chosen such that the deviation from Einstein gravity at present is consistent with the local astrophysical bounds from binary pulsar observations. We find that even under such strict constraints, the upper bound on the deviation leads to lower predicted number counts compared with the Poisson error of the eROSITA survey results. However, this may be a consequence of the uncertainties in computing the number counts for the DHOST theories using the spherical collapse model and the analytical mass function. In general, it may be concluded that the suppression of the cluster number counts is a consequence of the enhancement of the extrapolated linear density contrast.",
+        "categories": [
+          "astro-ph.CO",
+          "Cosmology",
+          "Cosmology and Nongalactic Astrophysics"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j3530J/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2605.13937",
+        "doi": "10.1103/bmvq-cbvf",
+        "external_ids": {
+          "ads": "2026PhRvD.114j3530J",
+          "arxiv": "2605.13937",
+          "doi": "10.1103/bmvq-cbvf"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 6,
+        "tags": [],
+        "layer": "edge",
+        "reason": "该论文属于修改引力宇宙学/大尺度结构研究，仅把引力波约束当作理论筛选条件，没有高能暂现或任务能力方面的实质联系，因此归为边缘关注。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题和摘要聚焦于 DHOST 修改引力理论中的球塌缩模型与星系团数量计数；引力波只在理论约束（张量模不退化为标量扰动、符合引力波观测限制）和双脉冲星局部限制的语境中出现，研究对象是 eROSITA 星系团计数，并没有涉及任何高能暂现源、引力波电磁对应体或团队参与任务的观测数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j3530J",
+        "title_zh": "满足引力波约束的退化高阶标量-张量理论中的球对称坍缩与星系团数目计数",
+        "team": "",
+        "tldr": "该论文在满足引力波约束的DHOST理论中研究球对称坍缩和星系团丰度，发现偏离爱因斯坦引力会抑制小尺度线性扰动增长并提高外推线性密度阈值，从而压低高红移星系团数目计数。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-05-13",
+        "accepted": "",
+        "published": "2026-11-18",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-05-22",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-05-13",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j4053A",
+        "source": "ads",
+        "title": "From mergers to collapse: Scalarization dynamics in neutron star binaries",
+        "authors": [
+          "Aresté Saló, Llibert",
+          "Aguilera-Miret, Ricard",
+          "Bezares, Miguel",
+          "Sotiriou, Thomas P."
+        ],
+        "abstract": "We present the first fully nonlinear evolutions of binary neutron star mergers in a moving-punctures approach in Einstein-scalar-Gauss-Bonnet gravity. We study both linear- and quadratic-type couplings between the scalar and the Gauss-Bonnet invariant and uncover new postmerger phenomena. These include an enhancement of the prompt collapse of a long-lived hypermassive neutron star remnant and cases where the remnant develops a scalar configuration due to different scalarization instabilities. This study initiates the exploration of beyond-general-relativistic effects enhanced by the nonlinear dynamics of the neutron star's fluid.",
+        "categories": [
+          "gr-qc",
+          "General relativity",
+          "alternative theories of gravity",
+          "General Relativity and Quantum Cosmology"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j4053A/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2602.10755",
+        "doi": "10.1103/jg1y-ybqt",
+        "external_ids": {
+          "ads": "2026PhRvD.114j4053A",
+          "arxiv": "2602.10755",
+          "doi": "10.1103/jg1y-ybqt"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 25,
+        "tags": [
+          "引力波电磁对应体"
+        ],
+        "layer": "edge",
+        "reason": "论文属于修改引力下的双中子星并合理论模拟，虽涉及 BNS 并合与塌缩，但与高能暂现源观测、电磁对应体或任务能力无实质直接联系，仅作背景相关。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题和摘要研究的是 Einstein-scalar-Gauss-Bonnet 引力下双中子星并合的完全非线性演化与标量化不稳定性，以及并合后超大质量中子星遗迹的塌缩，未涉及电磁对应体、高能暂现观测、引力波触发或团队任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j4053A",
+        "title_zh": "从并合到坍缩：双中子星中的标量化动力学",
+        "team": "",
+        "tldr": "本文首次在Einstein-scalar-Gauss-Bonnet引力中用移动穿刺法全非线性模拟双中子星并合，发现线性和二次耦合会促进长寿命超质量残余的即时坍缩，或通过不同标量化不稳定性使残余形成标量构型。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-02-11",
+        "accepted": "",
+        "published": "2026-11-17",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-02-17",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-02-11",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j4056L",
+        "source": "ads",
+        "title": "Assessing the robustness of amortized simulation-based inference to transient noise in gravitational-wave ringdowns",
+        "authors": [
+          "Liu, Song-Tao",
+          "Sun, Tian-Yang",
+          "Wang, Yu-Xin",
+          "Zhang, Yong-Xin",
+          "Jin, Shang-Jie",
+          "Zhang, Jing-Fei",
+          "Zhang, Xin"
+        ],
+        "abstract": "Gravitational waves (GW) emitted by binary systems allow us to perform precision tests of general relativity in the strong field regime. Ringdown signals allow for probing black hole mass and spin with high precision in GW astronomy. With improvements in current and next-generation GW detectors, developing likelihood-free parameter inference methods is crucial. This is especially important when facing challenges such as nonstandard noise, partial data, or incomplete signal models that prevent the use of analytical likelihood functions. In this work, we propose an amortized simulation-based inference strategy to estimate ringdown parameters directly. Specifically, our method is based on amortized neural posterior estimation, which trains a neural density estimator of the posterior for all data segments within the prior range. The results show that our trained amortized network achieves valid confidence coverage and yields posteriors in agreement with established Markov-chain methods at moderate signal-to-noise ratios. At higher signal-to-noise ratios (<inline-formula><mml:math><mml:mrow><mml:mi>ρ</mml:mi><mml:mo>≈</mml:mo><mml:mn>50</mml:mn></mml:mrow></mml:math></inline-formula>), the recovered posteriors agree with the Markov-chain results in location, although the amplitude posterior is broader. The network provides inference speeds that are orders of magnitude faster. Furthermore, we evaluate the robustness of the method against transient noise contamination. Our results indicate that the timing of glitch injection significantly affects estimation bias, in particular when the glitch contaminates the early, high-amplitude portion of the signal. Glitch strength is positively correlated with estimation error, but has limited effect at low glitch signal-to-noise ratios. The sensitivity is parameter dependent and varies with the glitch configuration. This study not only provides an efficient and statistically validated inference framework under the tested conditions for ringdown analysis but also lays a foundation for developing robust data-processing pipelines for future GW astronomy in realistic noise environments.",
+        "categories": [
+          "gr-qc",
+          "astro-ph.CO",
+          "astro-ph.IM",
+          "hep-ph",
+          "General relativity",
+          "alternative theories of gravity",
+          "General Relativity and Quantum Cosmology",
+          "Cosmology and Nongalactic Astrophysics",
+          "Instrumentation and Methods for Astrophysics",
+          "High Energy Physics - Phenomenology"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j4056L/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2603.12032",
+        "doi": "10.1103/cbk2-178c",
+        "external_ids": {
+          "ads": "2026PhRvD.114j4056L",
+          "arxiv": "2603.12032",
+          "doi": "10.1103/cbk2-178c"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 50,
+        "tags": [
+          "多信使触发与联合"
+        ],
+        "layer": "related",
+        "reason": "该文属于引力波数据分析与参数推断方法，与团队多信使/引力波能力相邻且方法可迁移，但主要科学问题不是高能暂现源或电磁对应体，故判为 related。",
+        "relation": "enabling",
+        "core_path": "",
+        "evidence": "论文提出 amortized simulation-based inference 用于直接估计引力波 ringdown 参数，并评估其对 transient noise/glitch 污染的稳健性；摘要强调为未来引力波天文学 robust data-processing pipelines 奠定基础，但未涉及高能暂现源、电磁对应体或 GECAM/Insight-HXMT/SVOM 等任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j4056L",
+        "title_zh": "评估摊销式模拟基推断对引力波铃宕瞬态噪声的鲁棒性",
+        "team": "",
+        "tldr": "提出并验证一种摊销式神经后验估计（NPE）框架，用于直接估计引力波铃宕参数，并系统评估其对瞬态噪声（glitch）的鲁棒性。",
+        "review": "",
+        "highlight": "充分训练的 NPE 在清洁数据上与 MCMC 统计一致，推断速度提升数个量级；首次定量显示 glitch 注入时间（尤其早期高振幅段）比其 SNR 更显著地影响估计偏差。",
+        "relation": "",
+        "authors_en": "Song-Tao Liu (Northeastern University), Tian-Yang Sun (Northeastern University), Yu-Xin Wang (Northeastern University) et al.",
+        "corresponding_en": "Xin Zhang",
+        "context_outlook": "在引力波铃宕的时域分析中，已有工作通过 GW150914 等事件约束铃宕参数 [[Isi+ 2019]]；但传统似然框架依赖高斯稳态噪声假设，真实数据中的非高斯瞬态噪声（glitch）会使似然失配。近年来，摊销式神经后验估计（NPE）作为模拟基推断的一支，被引入引力波参数估计以应对高事件率时代的速度需求 [[Dax+ 2021]]，并在铃宕分析中开始被探索 [[Crisostomi+ 2023]]。本文在单模 Kerr220 波形、固定设计 PSD 的条件下验证了充分训练 NPE 的覆盖校准及其与 MCMC 的一致性，同时量化 glitch 注入时间与强度的影响，指出早期高振幅段污染造成的估计偏差最大。未来工作需扩展到包含高阶 QNM 的完整波形，并在训练中注入 glitch 作为有害效应；作者也建议类似 DINGO 的 PSD 条件化 [[Dax+ 2021]] 以提升对真实可变噪声的泛化，这是从“条件可靠”走向实际流水线的重要步骤。",
+        "citations": [
+          {
+            "label": "Isi+ 2019",
+            "authors": "Isi",
+            "year": "2019",
+            "title": "",
+            "ref": "M. Isi, M. Giesler, W. M. Farr, M. A. Scheel,  and S. A. Teukolsky, Phys. Rev. Lett. 123, 111102 (2019).",
+            "arxiv": "",
+            "doi": "10.1103/physrevlett.123.111102",
+            "bibcode": "",
+            "url": "https://doi.org/10.1103/physrevlett.123.111102",
+            "source": "crossref",
+            "verified": true
+          },
+          {
+            "label": "Dax+ 2021",
+            "authors": "Dax",
+            "year": "2021",
+            "title": "",
+            "ref": "M. Dax, S. R. Green, J. Gair, J. H. Macke, A. Buonanno,  and B. Schölkopf, Phys. Rev. Lett. 127, 241103 (2021b).",
+            "arxiv": "2106.12594",
+            "doi": "10.1103/PhysRevLett.127.241103",
+            "bibcode": "2021PhRvL.127x1103D",
+            "url": "https://arxiv.org/abs/2106.12594",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Crisostomi+ 2023",
+            "authors": "Crisostomi",
+            "year": "2023",
+            "title": "",
+            "ref": "M. Crisostomi, K. Dey, E. Barausse,  and R. Trotta, Physical Review D 108 (2023), 10.1103/physrevd.108.044029.",
+            "arxiv": "2305.18528",
+            "doi": "10.1103/PhysRevD.108.044029",
+            "bibcode": "2023PhRvD.108d4029C",
+            "url": "https://arxiv.org/abs/2305.18528",
+            "source": "ads",
+            "verified": true
+          }
+        ]
+      },
+      "dates": {
+        "preprint": "2026-03-12",
+        "accepted": "",
+        "published": "2026-11-17",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-03-16",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-03-12",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "方法验证类工作，仅在模拟数据上评估摊销式推断对铃宕参数的鲁棒性，未经真实观测数据验证，属常规增量进展。",
+        "watchlist": [],
+        "reviewed_at": "2026-11-28"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114j4058H",
+        "source": "ads",
+        "title": "Gravitational wave detection via photon-graviton scattering and quantum interference",
+        "authors": [
+          "Hari, K.",
+          "Shankaranarayanan, S."
+        ],
+        "abstract": "We present a fully quantum field-theoretic framework for gravitational wave (GW) detection, describing the interaction as inelastic photon-graviton scattering. We demonstrate that for a coherent graviton state this microscopic model explicitly reproduces the standard classical geometric-optics time delay, providing a rigorous consistency test of the correspondence limit. We propose a detection scheme based on Hong--Ou--Mandel interference, where the GW-induced spectral shifts render entangled photon pairs distinguishable. This encodes the gravitational signal into the modulation of photon coincidence rates---a quantum observable robust against laser intensity noise. Furthermore, we show that nonclassical graviton states, such as squeezed states, induce unique decoherence signatures, establishing theoretical bounds on gravitational decoherence and defining the operational limits for probing the quantum nature of gravity.",
+        "categories": [
+          "gr-qc",
+          "hep-th",
+          "physics.optics",
+          "quant-ph",
+          "General relativity",
+          "alternative theories of gravity",
+          "General Relativity and Quantum Cosmology",
+          "High Energy Physics - Theory",
+          "Optics",
+          "Quantum Physics"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114j4058H/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2601.20553",
+        "doi": "10.1103/qrbz-6kt7",
+        "external_ids": {
+          "ads": "2026PhRvD.114j4058H",
+          "arxiv": "2601.20553",
+          "doi": "10.1103/qrbz-6kt7"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 8,
+        "tags": [
+          "多信使触发与联合"
+        ],
+        "layer": "edge",
+        "reason": "论文是引力波量子探测与基础理论方法研究，仅在宽泛主题上与引力波相关，与团队高能暂现源和多信使观测目标无实质直接联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题为“Gravitational wave detection via photon-graviton scattering and quantum interference”，摘要提出全量子场论框架、Hong–Ou–Mandel干涉探测方案及非经典引力子态退相干特征；未涉及高能暂现源、引力波电磁对应体、LIGO/Virgo/KAGRA后随观测或GECAM/Insight-HXMT/SVOM等任务。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114j4058H",
+        "title_zh": "通过光子-引力子散射与量子干涉探测引力波",
+        "team": "",
+        "tldr": "论文建立全量子场论框架，将引力波探测描述为非弹性光子-引力子散射，证明相干引力子态可再现经典光学时延，并提出基于Hong-Ou-Mandel干涉、以光子符合率调制编码引力信号的探测方案，同时讨论压缩引力子态的退相干特征。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-01-28",
+        "accepted": "",
+        "published": "2026-11-17",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-02-11",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-01-28",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvL.137u1401H",
+        "source": "ads",
+        "title": "Granular Mass Perturbations on the Pulsar-Supermassive Black Hole System",
+        "authors": [
+          "Hu, Zexin",
+          "Shao, Lijing"
+        ],
+        "abstract": "Discovery and timing observations of a radio pulsar orbiting around Sagittarius A*, the supermassive black hole (SMBH) in our Galactic Center (GC), will provide unprecedented opportunities of studying the SMBH spacetime, testing gravity theories, and probing the astrophysical environment in the GC. However, unknown mass distributions might cause timing residuals that are much larger than the timing precision. With extensive numerical simulations, for the first time we find that the perturbations caused by a granular cusp of stellar-mass black holes in the GC lead to postfit timing residuals of 10--100 s---contrary to traditional wisdom---even for a pulsar in a tight orbit with an orbital period <inline-formula><mml:math><mml:mrow><mml:msub><mml:mrow><mml:mi>P</mml:mi></mml:mrow><mml:mrow><mml:mi>b</mml:mi></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mn>0.5</mml:mn><mml:mtext> </mml:mtext><mml:mtext> </mml:mtext><mml:mi>yr</mml:mi></mml:mrow></mml:math></inline-formula>. Such a large timing residual can lead to significant measurement bias or even prevent construction of a phase-connected timing solution for the full orbit. We revisit the idea of extracting SMBH parameters only with data around periastron where the perturbation is small. Under the realistic phase-disconnected assumption, we point out that it is vital to consider the frame-dragging effect in the light propagation, which breaks parameter degeneracy and leads to an order of magnitude improvement for the measurement precision of the SMBH spin.",
+        "categories": [
+          "astro-ph.HE",
+          "gr-qc",
+          "Cosmology",
+          "Astrophysics",
+          "and Gravitation",
+          "High Energy Astrophysical Phenomena",
+          "General Relativity and Quantum Cosmology"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvL.137u1401H/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2606.04762",
+        "doi": "10.1103/r814-r99k",
+        "external_ids": {
+          "ads": "2026PhRvL.137u1401H",
+          "arxiv": "2606.04762",
+          "doi": "10.1103/r814-r99k"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 12,
+        "tags": [
+          "脉冲星计时",
+          "超大质量黑洞",
+          "引力检验"
+        ],
+        "layer": "edge",
+        "reason": "该论文属于脉冲星-SMBH 系统计时与引力检验，与团队高能暂现源科学及任务能力没有实质联系，仅背景涉及致密天体。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题和摘要聚焦于围绕 Sgr A* 的射电脉冲星计时、恒星质量黑洞颗粒质量扰动导致的计时残差，以及提取超大质量黑洞参数和 frame-dragging 效应；未涉及伽马暴、引力波电磁对应体、磁星、FRB、X 射线暂现、TDE 等高能暂现源，也未使用 GECAM/Insight-HXMT/SVOM 等任务数据或方法。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvL.137u1401H",
+        "title_zh": "脉冲星—超大质量黑洞系统中的颗粒质量扰动",
+        "team": "",
+        "tldr": "通过数值模拟发现，银河系中心恒星级黑洞的颗粒状质量分布可使绕Sgr A*脉冲星的拟合后计时残差达10–100秒，并指出利用近星点数据和光传播中的参考系拖曳效应可显著提升黑洞自旋测量精度。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-06-03",
+        "accepted": "",
+        "published": "2026-11-17",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-06-03",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2026-06-03",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026ScPP...21..121E",
+        "source": "ads",
+        "title": "Quark and lepton mixing in the asymptotically safe Standard Model",
+        "authors": [
+          "Eichhorn, Astrid",
+          "Gyftopoulos, Zois",
+          "Held, Aaron"
+        ],
+        "abstract": "The quark mixing (CKM) matrix is near-diagonal, whereas the lepton mixing (PMNS) matrix is not. We learn that both observations can generically be explained within an ultraviolet completion of the Standard Model with gravity. This ultraviolet completion results in approximate relations between CKM matrix elements. The accuracy with which these hold translates into the length of asymptotically safe scaling regimes. Experimental data are consistent with the theoretical expectations arising from a fixed-point cascade at transplanckian scales. Similar results would hold for the PMNS matrix if neutrino Yukawa couplings were large. The ultraviolet complete theory, therefore, must -- and in fact can -- avoid such an outcome. It achieves this through a dynamical mechanism that limits the size of neutrino Yukawa couplings. Thus, large neutrino mixing is intimately tied to small Dirac neutrino masses, \\sum m_{\\nu} ≲ {\\mathcal{O}} (1) \\mathrm{eV}∑mν≲𝒪(1)eV and a mass gap in the Standard Model fermion masses.",
+        "categories": [
+          "hep-ph",
+          "gr-qc",
+          "hep-th",
+          "High Energy Physics - Phenomenology",
+          "General Relativity and Quantum Cosmology",
+          "High Energy Physics - Theory"
+        ],
+        "published": "2026-11-26",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026ScPP...21..121E/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2507.18304",
+        "doi": "10.21468/SciPostPhys.21.5.121",
+        "external_ids": {
+          "ads": "2026ScPP...21..121E",
+          "arxiv": "2507.18304",
+          "doi": "10.21468/SciPostPhys.21.5.121"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 5,
+        "tags": [
+          "基础物理"
+        ],
+        "layer": "edge",
+        "reason": "论文属于粒子物理味混合与紫外完备理论，与高能暂现源研究无实质联系，仅可视为基础物理背景。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题和摘要讨论的是 CKM/PMNS 混合矩阵、渐近安全标准模型、中微子 Yukawa 耦合与狄拉克中微子质量，未涉及高能暂现源、引力波电磁对应体、FRB、磁星、X 射线双星或 GECAM/Insight-HXMT/SVOM 等任务观测与方法。"
+      },
+      "summary": {
+        "paper_id": "ads:2026ScPP...21..121E",
+        "title_zh": "渐近安全标准模型中的夸克与轻子混合",
+        "team": "",
+        "tldr": "论文在渐近安全引力的标准模型紫外完备框架中解释CKM近对角与PMNS大混合，并表明大中微子混合与小的狄拉克中微子质量及标准模型费米子质量间隙相关。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2025-07-24",
+        "accepted": "",
+        "published": "2026-11-16",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "",
+        "ingested": "2026-11-28"
+      },
+      "archive_date": "2025-07-24",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    }
+  ]
+}
