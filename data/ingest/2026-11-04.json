@@ -5318,8 +5318,10 @@
         "published": "2026-11-03",
         "url": "https://arxiv.org/abs/2611.04833v1",
         "pdf_url": "https://arxiv.org/pdf/2611.04833v1",
-        "doi": null,
+        "doi": "10.3390/universe12110338",
         "external_ids": {
+          "ads": "2026Univ...12..338D",
+          "doi": "10.3390/universe12110338",
           "arxiv": "2611.04833"
         },
         "pubdate": ""
@@ -5417,9 +5419,9 @@
       "dates": {
         "preprint": "2026-11-03",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-11-05",
+        "published_precision": "day",
+        "published_source": "crossref-online",
         "received": "",
         "ingested": "2026-11-04"
       },

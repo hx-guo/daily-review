@@ -10875,8 +10875,10 @@
         "published": "2026-09-22",
         "url": "https://arxiv.org/abs/2609.25810v1",
         "pdf_url": "https://arxiv.org/pdf/2609.25810v1",
-        "doi": null,
+        "doi": "10.3390/universe12110333",
         "external_ids": {
+          "ads": "2026Univ...12..333S",
+          "doi": "10.3390/universe12110333",
           "arxiv": "2609.25810"
         },
         "pubdate": ""
@@ -10909,9 +10911,9 @@
       "dates": {
         "preprint": "2026-09-22",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-11-03",
+        "published_precision": "day",
+        "published_source": "crossref-online",
         "received": "",
         "ingested": "2026-09-23"
       },
@@ -10947,8 +10949,10 @@
         "published": "2026-09-22",
         "url": "https://arxiv.org/abs/2609.25842v1",
         "pdf_url": "https://arxiv.org/pdf/2609.25842v1",
-        "doi": null,
+        "doi": "10.1093/mnras/stag2243",
         "external_ids": {
+          "ads": "2026MNRAS.tmp.2060E",
+          "doi": "10.1093/mnras/stag2243",
           "arxiv": "2609.25842"
         },
         "pubdate": ""
@@ -11085,9 +11089,9 @@
       "dates": {
         "preprint": "2026-09-22",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-11-20",
+        "published_precision": "day",
+        "published_source": "crossref-online",
         "received": "",
         "ingested": "2026-09-23"
       },

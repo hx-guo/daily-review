@@ -9518,8 +9518,10 @@
         "published": "2026-10-11",
         "url": "https://arxiv.org/abs/2610.15703v1",
         "pdf_url": "https://arxiv.org/pdf/2610.15703v1",
-        "doi": null,
+        "doi": "10.3847/1538-4357/aeb2f2",
         "external_ids": {
+          "ads": "2026ApJ..1012..186X",
+          "doi": "10.3847/1538-4357/aeb2f2",
           "arxiv": "2610.15703"
         },
         "pubdate": ""
@@ -9618,9 +9620,9 @@
       "dates": {
         "preprint": "2026-10-11",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-12",
+        "published_precision": "month",
+        "published_source": "ads-pubdate",
         "received": "",
         "ingested": "2026-10-14"
       },

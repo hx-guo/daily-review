@@ -7255,6 +7255,7 @@
         "doi": "10.1103/6ygv-gxq2",
         "external_ids": {
           "ads": "2026PhRvD.114h2002L",
+          "arxiv": "2606.24149",
           "doi": "10.1103/6ygv-gxq2"
         },
         "pubdate": "2026-10-00"
@@ -7470,6 +7471,7 @@
         "doi": "10.1103/k5ts-8cpr",
         "external_ids": {
           "ads": "2026PhRvD.114h3014P",
+          "arxiv": "2607.21484",
           "doi": "10.1103/k5ts-8cpr"
         },
         "pubdate": "2026-10-00"
@@ -7609,6 +7611,7 @@
         "doi": "10.1103/kmtf-sc2j",
         "external_ids": {
           "ads": "2026PhRvD.114h3018F",
+          "arxiv": "2605.03947",
           "doi": "10.1103/kmtf-sc2j"
         },
         "pubdate": "2026-10-00"
@@ -7751,6 +7754,7 @@
         "doi": "10.1103/4fr7-xqxt",
         "external_ids": {
           "ads": "2026PhRvD.114h3022C",
+          "arxiv": "2308.16783",
           "doi": "10.1103/4fr7-xqxt"
         },
         "pubdate": "2026-10-00"
@@ -7961,6 +7965,7 @@
         "doi": "10.1103/xxs8-th7s",
         "external_ids": {
           "ads": "2026PhRvD.114h3025Z",
+          "arxiv": "2606.17231",
           "doi": "10.1103/xxs8-th7s"
         },
         "pubdate": "2026-10-00"
@@ -10726,8 +10731,10 @@
         "published": "2026-10-16",
         "url": "https://arxiv.org/abs/2610.22790v1",
         "pdf_url": "https://arxiv.org/pdf/2610.22790v1",
-        "doi": null,
+        "doi": "10.3847/1538-4357/aeb40c",
         "external_ids": {
+          "ads": "2026ApJ..1012..225D",
+          "doi": "10.3847/1538-4357/aeb40c",
           "arxiv": "2610.22790"
         },
         "pubdate": ""
@@ -10813,11 +10820,11 @@
       },
       "dates": {
         "preprint": "2026-10-16",
-        "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
-        "received": "",
+        "accepted": "2026-10-12",
+        "published": "2026-11-25",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-09-08",
         "ingested": "2026-10-19"
       },
       "archive_date": "2026-10-16",

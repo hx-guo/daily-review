@@ -13264,8 +13264,9 @@
         "pdf_url": "https://arxiv.org/pdf/2611.31819v1",
         "doi": "10.3390/astronomy5040021",
         "external_ids": {
-          "arxiv": "2611.31819",
-          "doi": "10.3390/astronomy5040021"
+          "ads": "2026Astro...5...21S",
+          "doi": "10.3390/astronomy5040021",
+          "arxiv": "2611.31819"
         },
         "pubdate": ""
       },
