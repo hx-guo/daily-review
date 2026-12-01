@@ -3830,11 +3830,11 @@
       },
       "dates": {
         "preprint": "2026-09-15",
-        "accepted": "",
+        "accepted": "2026-10-29",
         "published": "2026-12",
         "published_precision": "month",
         "published_source": "ads-pubdate",
-        "received": "",
+        "received": "2026-09-26",
         "ingested": "2026-09-16"
       },
       "archive_date": "2026-09-15",
