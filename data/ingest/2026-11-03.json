@@ -17434,9 +17434,11 @@
         "published": "2026-11-01",
         "url": "https://arxiv.org/abs/2611.02307v1",
         "pdf_url": "https://arxiv.org/pdf/2611.02307v1",
-        "doi": null,
+        "doi": "10.1103/zwzh-p14f",
         "external_ids": {
-          "arxiv": "2611.02307"
+          "ads": "2026PhRvD.114j2006L",
+          "arxiv": "2611.02307",
+          "doi": "10.1103/zwzh-p14f"
         },
         "pubdate": ""
       },
@@ -17522,10 +17524,10 @@
       "dates": {
         "preprint": "2026-11-01",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
-        "received": "",
+        "published": "2026-11-30",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2025-11-26",
         "ingested": "2026-11-03"
       },
       "archive_date": "2026-11-01",
