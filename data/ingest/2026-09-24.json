@@ -7415,8 +7415,10 @@
         "published": "2026-09-23",
         "url": "https://arxiv.org/abs/2609.28217v1",
         "pdf_url": "https://arxiv.org/pdf/2609.28217v1",
-        "doi": null,
+        "doi": "10.1051/0004-6361/202660603",
         "external_ids": {
+          "ads": "2026A&A...715A.310I",
+          "doi": "10.1051/0004-6361/202660603",
           "arxiv": "2609.28217"
         },
         "pubdate": ""
@@ -7505,9 +7507,9 @@
       "dates": {
         "preprint": "2026-09-23",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-11",
+        "published_precision": "month",
+        "published_source": "ads-pubdate",
         "received": "",
         "ingested": "2026-09-24"
       },

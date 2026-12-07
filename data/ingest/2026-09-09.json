@@ -8962,8 +8962,10 @@
         "published": "2026-09-07",
         "url": "https://arxiv.org/abs/2609.07863v1",
         "pdf_url": "https://arxiv.org/pdf/2609.07863v1",
-        "doi": null,
+        "doi": "10.1093/pasj/psag163",
         "external_ids": {
+          "ads": "2026PASJ..tmp..250U",
+          "doi": "10.1093/pasj/psag163",
           "arxiv": "2609.07863"
         },
         "pubdate": ""
@@ -9074,9 +9076,9 @@
       "dates": {
         "preprint": "2026-09-07",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-12",
+        "published_precision": "month",
+        "published_source": "ads-pubdate",
         "received": "",
         "ingested": "2026-09-09"
       },

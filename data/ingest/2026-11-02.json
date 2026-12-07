@@ -4258,8 +4258,10 @@
         "published": "2026-10-30",
         "url": "https://arxiv.org/abs/2610.41749v1",
         "pdf_url": "https://arxiv.org/pdf/2610.41749v1",
-        "doi": null,
+        "doi": "10.1051/0004-6361/202662666",
         "external_ids": {
+          "ads": "2026A&A...716A..48L",
+          "doi": "10.1051/0004-6361/202662666",
           "arxiv": "2610.41749"
         },
         "pubdate": ""
@@ -4370,9 +4372,9 @@
       "dates": {
         "preprint": "2026-10-30",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-12",
+        "published_precision": "month",
+        "published_source": "ads-pubdate",
         "received": "",
         "ingested": "2026-11-02"
       },

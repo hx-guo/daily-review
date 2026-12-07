@@ -9155,8 +9155,10 @@
         "published": "2026-12-01",
         "url": "https://arxiv.org/abs/2612.02189v1",
         "pdf_url": "https://arxiv.org/pdf/2612.02189v1",
-        "doi": null,
+        "doi": "10.1093/mnras/stag2323",
         "external_ids": {
+          "ads": "2026MNRAS.tmp.2132F",
+          "doi": "10.1093/mnras/stag2323",
           "arxiv": "2612.02189"
         },
         "pubdate": ""
@@ -9230,9 +9232,9 @@
       "dates": {
         "preprint": "2026-12-01",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-12-02",
+        "published_precision": "day",
+        "published_source": "crossref-online",
         "received": "",
         "ingested": "2026-12-03"
       },

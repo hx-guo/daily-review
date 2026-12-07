@@ -452,8 +452,10 @@
         "published": "2026-07-28",
         "url": "https://arxiv.org/abs/2607.26125v1",
         "pdf_url": "https://arxiv.org/pdf/2607.26125v1",
-        "doi": null,
+        "doi": "10.1093/mnras/stag2132",
         "external_ids": {
+          "ads": "2026MNRAS.tmp.2125C",
+          "doi": "10.1093/mnras/stag2132",
           "arxiv": "2607.26125"
         },
         "pubdate": ""
@@ -483,9 +485,9 @@
       "dates": {
         "preprint": "2026-07-28",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-11-30",
+        "published_precision": "day",
+        "published_source": "crossref-online",
         "received": "",
         "ingested": "2026-07-30"
       },
