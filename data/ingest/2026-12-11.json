@@ -2225,6 +2225,145 @@
     },
     {
       "paper": {
+        "id": "ads:2026EPJC...86.1367A",
+        "source": "ads",
+        "title": "Structured generalized sliced Wasserstein distance for keV X-ray polarization analysis with gas pixel detector",
+        "authors": [
+          "Ai, Pengcheng",
+          "Qin, Hongtao",
+          "Sun, Xiangming",
+          "Wang, Dong",
+          "Feng, Huanbo",
+          "Liu, Hongbang"
+        ],
+        "abstract": "",
+        "categories": [
+          "physics.data-an",
+          "astro-ph.IM",
+          "physics.ins-det",
+          "Information and Computing Sciences",
+          "Artificial Intelligence and Image Processing",
+          "Data Analysis",
+          "Statistics and Probability",
+          "Instrumentation and Methods for Astrophysics",
+          "Instrumentation and Detectors"
+        ],
+        "published": "2026-12-10",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026EPJC...86.1367A/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2603.03384",
+        "doi": "10.1140/epjc/s10052-026-16660-6",
+        "external_ids": {
+          "ads": "2026EPJC...86.1367A",
+          "arxiv": "2603.03384",
+          "doi": "10.1140/epjc/s10052-026-16660-6"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 25,
+        "tags": [
+          "数据产品与方法"
+        ],
+        "layer": "edge",
+        "reason": "论文是X射线偏振数据分析的统计方法，与团队高能暂现源科学目标及GECAM/Insight-HXMT/SVOM等任务能力无直接联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题为“Structured generalized sliced Wasserstein distance for keV X-ray polarization analysis with gas pixel detector”，摘要缺失；标题仅表明论文提出用于气体像素探测器keV X射线偏振分析的统计距离方法，未涉及高能暂现源、团队任务数据或暂现源科学目标。"
+      },
+      "summary": {
+        "paper_id": "ads:2026EPJC...86.1367A",
+        "title_zh": "用于气体像素探测器keV X射线偏振分析的结构化广义切片Wasserstein距离",
+        "team": "",
+        "tldr": "提出一种结构化广义切片Wasserstein距离方法，用于气体像素探测器的keV X射线偏振分析。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-03-03",
+        "accepted": "2026-11-06",
+        "published": "2026-11-24",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-03-10",
+        "ingested": "2026-12-11"
+      },
+      "archive_date": "2026-03-03",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026EPJC...86.1403B",
+        "source": "ads",
+        "title": "General relativistic limit of f(R) gravity scalaron mass through black hole shadow",
+        "authors": [
+          "Bhattacharjee, Pranjali",
+          "Kalita, Sanjeev",
+          "Paul, Debojit",
+          "Shaikh, Rajibul"
+        ],
+        "abstract": "",
+        "categories": [
+          "gr-qc",
+          "General Relativity and Quantum Cosmology"
+        ],
+        "published": "2026-12-10",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026EPJC...86.1403B/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2601.15825",
+        "doi": "10.1140/epjc/s10052-026-16650-8",
+        "external_ids": {
+          "ads": "2026EPJC...86.1403B",
+          "arxiv": "2601.15825",
+          "doi": "10.1140/epjc/s10052-026-16650-8"
+        },
+        "pubdate": "2026-11-00"
+      },
+      "score": {
+        "score": 5,
+        "tags": [
+          "基础物理应用"
+        ],
+        "layer": "edge",
+        "reason": "纯引力的黑洞阴影理论研究，与高能暂现源科学及团队任务能力无实质联系，仅属邻近基础物理背景。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题与摘要仅涉及 f(R) 引力中 scalaron 质量与黑洞阴影的一般相对论极限，分类为 gr-qc；未涉及任何高能暂现源、观测事件或 GECAM/Insight-HXMT/SVOM 等任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026EPJC...86.1403B",
+        "title_zh": "通过黑洞阴影给出的 f(R) 引力标量子质量的广义相对论极限",
+        "team": "",
+        "tldr": "论文利用黑洞阴影观测来约束 f(R) 引力中标量子（scalaron）的质量，并讨论该质量回到广义相对论极限时的行为。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-01-22",
+        "accepted": "2026-11-02",
+        "published": "2026-11-30",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-08-06",
+        "ingested": "2026-12-11"
+      },
+      "archive_date": "2026-01-22",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
         "id": "ads:2026JApA...47...81R",
         "source": "ads",
         "title": "Discovery of GeV bursts using plot-based feature extraction",
@@ -2437,7 +2576,7 @@
       },
       "archive_date": "2026-11-30",
       "decision": null,
-      "review_attempts": 1,
+      "review_attempts": 2,
       "decision_final": false
     },
     {
