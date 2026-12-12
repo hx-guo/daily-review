@@ -2576,8 +2576,8 @@
       },
       "archive_date": "2026-11-30",
       "decision": null,
-      "review_attempts": 2,
-      "decision_final": false
+      "review_attempts": 3,
+      "decision_final": true
     },
     {
       "paper": {

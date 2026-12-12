@@ -1,0 +1,504 @@
+{
+  "ingested": "2026-12-12",
+  "items": [
+    {
+      "paper": {
+        "id": "arxiv:2612.11893",
+        "source": "arxiv",
+        "title": "At core collapse, most Gaia black hole companions were largely convective pre-main-sequence stars",
+        "authors": [
+          "Serat M. Saad",
+          "K. Z. Stanek"
+        ],
+        "abstract": "Black holes discovered by Gaia have surprisingly low-mass stellar companions. If the two stars in the binary were formed at the same time, we expect the black hole progenitor to expire long before its companion fully contracts onto the main sequence. We show that this is indeed the case for the 23 Gaia black holes whose companions have not experienced a significant mass loss, using a published initial-final mass relation for black hole progenitors, and stellar evolution models. In 22 of the 23 systems the black hole formed 3.5 to 9.6 Myr after birth, well before its companion reached the zero-age main sequence. At that time the median companion had a radius $\\sim$1.5 times its ZAMS radius, and its outer convective zone held $\\sim$70% of its mass rather than the few percent of a main-sequence star. Any ejected material that these inflated companions captured when their black holes formed would therefore leave a much weaker surface signature than in a main-sequence star.",
+        "categories": [
+          "astro-ph.SR",
+          "astro-ph.GA",
+          "astro-ph.HE"
+        ],
+        "published": "2026-12-07",
+        "url": "https://arxiv.org/abs/2612.11893v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.11893v1",
+        "doi": null,
+        "external_ids": {
+          "arxiv": "2612.11893"
+        },
+        "pubdate": ""
+      },
+      "score": {
+        "score": 28,
+        "tags": [
+          "X 射线双星与吸积致密天体",
+          "黑洞双星形成",
+          "恒星演化"
+        ],
+        "layer": "edge",
+        "reason": "论文核心是 Gaia 黑洞双星伴星的恒星演化与双星形成背景，与团队高能暂现源观测和任务能力无直接实质联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要研究 23 个 Gaia 黑洞双星中伴星在黑洞形成时的演化状态，指出多数伴星尚未到达零龄主序且具有大质量对流包层；未涉及吸积、X/γ 射线暂现、引力波、中微子或 GECAM/Insight-HXMT/SVOM 等任务数据。"
+      },
+      "summary": {
+        "paper_id": "arxiv:2612.11893",
+        "title_zh": "在核心坍缩时，大多数Gaia黑洞的伴星是尚以对流为主的从前主序星",
+        "team": "",
+        "tldr": "作者用初始-最终质量关系结合恒星演化模型分析23个Gaia黑洞双星，发现其中22个黑洞在伴星到达零龄主序前（诞生后3.5–9.6 Myr）就已形成；当时伴星半径约为其零龄主序半径的1.5倍，外对流区含约70%的质量，因此黑洞形成时被这些膨胀伴星俘获的抛射物在表面留下的特征应远弱于主序星情形。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-12-07",
+        "accepted": "",
+        "published": "",
+        "published_precision": "",
+        "published_source": "",
+        "received": "",
+        "ingested": "2026-12-12"
+      },
+      "archive_date": "2026-12-07",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "arxiv:2612.11894",
+        "source": "arxiv",
+        "title": "Axion Strings from Strong-Lens Polarimetry",
+        "authors": [
+          "Sai Charan Chandrasekar",
+          "Stefano Profumo"
+        ],
+        "abstract": "A photon loop formed by strongly lensed images can link a cosmic axion string and acquire an achromatic polarization difference set by the electromagnetic anomaly of the axion. We show that a static differential offset exactly mimics this signal in a double, while a quad can test the restricted image patterns of a locally straight string. Even in a quad, a single anomalous image can mimic a string. We develop a broadband Stokes analysis and a survey test for a common rotation quantum. For CLASS B$1608+656$, conditional on a crossing, our forecast at $1008$~h on source gives $50\\%$ detection efficiency at anomaly coefficient $1.18$ for an ordered 1-pc polarized region, rising to $23.3$ for a strongly tangled region of the same width. In the most sensitive of three $10^{5}$-h survey designs at anomaly coefficient $2.49$, $50\\%$ power requires a benchmark string density of about $7700$ Hubble lengths per Hubble volume. The results quantify how polarized source structure and rare string crossings limit the reach of lens surveys.",
+        "categories": [
+          "hep-ph",
+          "astro-ph.CO"
+        ],
+        "published": "2026-12-07",
+        "url": "https://arxiv.org/abs/2612.11894v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.11894v1",
+        "doi": null,
+        "external_ids": {
+          "arxiv": "2612.11894"
+        },
+        "pubdate": ""
+      },
+      "score": {
+        "score": 12,
+        "tags": [
+          "宇宙学与基础物理应用",
+          "强透镜偏振",
+          "轴子弦"
+        ],
+        "layer": "edge",
+        "reason": "论文主题为轴子弦强透镜偏振宇宙学检验，与高能暂现源及团队任务能力没有实质联系，仅属邻近基础物理背景。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要研究强透镜光子环与宇宙轴子弦产生的无色散偏振差，并针对 CLASS B1608+656 和透镜巡天做探测 forecast；未涉及高能暂现源、引力波/中微子触发、X/γ 射线观测或 GECAM/Insight-HXMT/SVOM 等任务数据。"
+      },
+      "summary": {
+        "paper_id": "arxiv:2612.11894",
+        "title_zh": "来自强透镜偏振测量的轴子弦",
+        "team": "",
+        "tldr": "论文研究强透镜光子环连接宇宙轴子弦所产生的无色散偏振差，发展宽带斯托克斯分析与共同旋转量子巡天检验，并评估CLASS B1608+656及巡天设计的探测能力与限制。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-12-07",
+        "accepted": "",
+        "published": "",
+        "published_precision": "",
+        "published_source": "",
+        "received": "",
+        "ingested": "2026-12-12"
+      },
+      "archive_date": "2026-12-07",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "arxiv:2612.15116",
+        "source": "arxiv",
+        "title": "Quantum geometry as its own coarse graining: a reduced LQG cosmological model",
+        "authors": [
+          "Renata Ferrero",
+          "Muxin Han",
+          "Hongguang Liu"
+        ],
+        "abstract": "In quantum gravity there is no background metric to give the renormalization group scale a physical meaning. We propose to define the scale, and the ordering of fluctuations relative to it, from physical geometric observables. We implement this in a homogeneous cosmological model with dust as a physical clock, motivated by reduced loop quantum gravity: the scale is set by the physical volume of the universe, and fluctuations are ordered by their frequency in dust time.   The flow acts on an effective Hamiltonian, which fixes how momentum and velocity are related; this relation changes with scale. We let the normalization of the canonical variables run and absorb the leading derivative corrections into the Hamiltonian by a field redefinition. Even a quadratic Hamiltonian then acquires a nonlinear dependence on the momentum. In the simplest nonlinear truncation, an interacting saddle separates trajectories that run in the infrared toward the Gaussian fixed point from those that end at a second, infrared attractive interacting fixed point. On the boundary where the quadratic kinetic term vanishes there is a further fixed point, at which the Lagrangian scales non-analytically in the velocity. Interacting fixed points persist when the truncation is extended up to degree sixteen, and their kinetic profiles change only slowly with the order. The fixed points and critical exponents depend on the number of cells into which the scale-setting rule divides the universe, which stays fixed along the flow. We determine how they scale when the cells are few or many.",
+        "categories": [
+          "gr-qc",
+          "hep-th"
+        ],
+        "published": "2026-12-09",
+        "url": "https://arxiv.org/abs/2612.15116v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.15116v1",
+        "doi": null,
+        "external_ids": {
+          "arxiv": "2612.15116"
+        },
+        "pubdate": ""
+      },
+      "score": {
+        "score": 8,
+        "tags": [
+          "宇宙学与基础物理",
+          "其他"
+        ],
+        "layer": "edge",
+        "reason": "纯引力量子化与宇宙学重整化群理论研究，与高能暂现源及团队任务无实质联系，属边缘关注。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题与摘要讨论约化圈量子引力宇宙学模型中的粗粒化、重整化群流与红外不动点，属纯量子引力/宇宙学理论；摘要未涉及伽马暴、引力波、磁星、X 射线双星或任何高能暂现观测，也未涉及 GECAM、Insight-HXMT、SVOM 等任务。"
+      },
+      "summary": {
+        "paper_id": "arxiv:2612.15116",
+        "title_zh": "量子几何作为自身的粗粒化：一个约化圈量子引力宇宙学模型",
+        "team": "",
+        "tldr": "该文在约化圈量子引力的均匀宇宙学模型中，以宇宙物理体积定义粗粒化尺度、按尘埃时间中的频率排序涨落，研究有效哈密顿量随尺度的流并发现红外相互作用不动点及其对单元数的依赖。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-12-09",
+        "accepted": "",
+        "published": "",
+        "published_precision": "",
+        "published_source": "",
+        "received": "",
+        "ingested": "2026-12-12"
+      },
+      "archive_date": "2026-12-09",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "arxiv:2612.17097",
+        "source": "arxiv",
+        "title": "Dark Matter Relic Abundance from a Late First-Order Phase Transition",
+        "authors": [
+          "Rouzbeh Allahverdi",
+          "Cash Hauptmann",
+          "Peisi Huang"
+        ],
+        "abstract": "We propose a scenario in which the dark matter (DM) relic abundance is not tied to its present-day mass and annihilation cross section. In this scenario, thermal freeze-out of DM is followed by a first-order phase transition (FOPT) in a dark sector. The observed relic abundance is then set by the pre-FOPT annihilation cross section and the ratio of the DM masses before and after the transition, up to dilution from entropy released by the FOPT. As an explicit realization, we study Dirac fermion DM charged under a dark $U(1)^{\\prime}$ that is broken by the FOPT, with kinetic mixing as the only portal to the Standard Model. Thermal equilibrium before freeze-out and current direct-detection limits confine the kinetic mixing to a viable window, and post-FOPT annihilation lies well below limits from DM indirect-detection searches. The FOPT also sources a stochastic background of gravitational waves (GWs). We present benchmarks that fit the NANOGrav signal or lie within reach of LISA and THEIA, and show how a measured GW spectrum would imply lower bounds on DM masses.",
+        "categories": [
+          "hep-ph",
+          "astro-ph.CO"
+        ],
+        "published": "2026-12-10",
+        "url": "https://arxiv.org/abs/2612.17097v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.17097v1",
+        "doi": null,
+        "external_ids": {
+          "arxiv": "2612.17097"
+        },
+        "pubdate": ""
+      },
+      "score": {
+        "score": 12,
+        "tags": [
+          "引力波宇宙学",
+          "基础物理"
+        ],
+        "layer": "edge",
+        "reason": "主题是粒子宇宙学暗物质与随机引力波背景，仅与团队引力波/宇宙学标签有间接关键词联系，没有实质服务高能暂现源或任务目标。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "论文研究暗物质遗迹丰度与暗扇区一阶相变，并提及该相变产生随机引力波背景、可拟合 NANOGrav 或进入 LISA/THEIA 探测范围；未涉及高能暂现源、引力波电磁对应体、触发后随或 GECAM/Insight-HXMT/SVOM 等任务数据与方法。"
+      },
+      "summary": {
+        "paper_id": "arxiv:2612.17097",
+        "title_zh": "晚期一阶相变产生的暗物质遗迹丰度",
+        "team": "",
+        "tldr": "论文提出暗物质热冻结后暗区发生一阶相变，遗迹丰度由相变前湮灭截面与相变前后质量比决定；论文以暗 U(1)′ Dirac 费米子模型具体实现，给出可拟合 NANOGrav 或落入 LISA/THEIA 探测范围的引力波基准点，并说明测得的引力波谱可以给出暗物质质量下限。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-12-10",
+        "accepted": "",
+        "published": "",
+        "published_precision": "",
+        "published_source": "",
+        "received": "",
+        "ingested": "2026-12-12"
+      },
+      "archive_date": "2026-12-10",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "arxiv:2612.17108",
+        "source": "arxiv",
+        "title": "Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic",
+        "authors": [
+          "Óscar Marzal Bardón",
+          "Javier Carrón Duque"
+        ],
+        "abstract": "Statistical isotropy is a foundational assumption of $Λ$CDM, but persistent unexplained features in the largest scales of the cosmic microwave background (CMB) motivate the search for models that break it. Given that the orientation of any such model is unknown, a robust test of isotropy should be invariant under rotations of the sky. We present aGNNostic, a graph neural network (GNN) for orientation-agnostic statistical tests of isotropy in the CMB. We test its performance and assess the relative importance of geometric and spectral information across four different models. With full-sky CMB realizations ($\\ell_{\\textrm{max}}=20$), we compute the multipole vectors (MVs) and build a sparse graph from their pairwise distances, ensuring invariance to $SO(3)$ (and, more generally, $O(3)$) by construction. Using a transformer-based GNN, we classify CMB realizations between isotropic or anisotropic cosmologies, evaluating four different anisotropic models: a cubic 3-torus cosmic topology, a Bianchi VII$_0$ vector-mode cosmology, and dipolar and quadrupolar modulations. Using only rotationally invariant geometric information, aGNNostic can distinguish all four models from isotropic $Λ$CDM, reaching $70\\%$ accuracy at torus size $L = 0.45$ (in units of the last-scattering surface diameter), Bianchi amplitude $η= 0.80$, and modulation amplitudes $A_{\\mathrm{dip}} = 0.25$ and $A_{\\mathrm{quad}} = 0.35$. Additionally including $C_{\\ell}$ information does not change the modulation thresholds, but significantly improves sensitivity to physical models ($L=0.75$ for the torus, $η=0.45$ for Bianchi). Geometric information alone is sufficient to detect each of the four anisotropic signatures in a rotationally invariant way, while the angular power spectrum adds sensitivity only for the physical models. (abridged)",
+        "categories": [
+          "astro-ph.CO"
+        ],
+        "published": "2026-12-10",
+        "url": "https://arxiv.org/abs/2612.17108v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.17108v1",
+        "doi": null,
+        "external_ids": {
+          "arxiv": "2612.17108"
+        },
+        "pubdate": ""
+      },
+      "score": {
+        "score": 5,
+        "tags": [],
+        "layer": "edge",
+        "reason": "该文是 CMB 宇宙学与机器学习方法研究，与高能暂现源科学及团队任务能力没有实质联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题与摘要聚焦 CMB 统计各向同性的图神经网络检验，涉及 cosmic topology、Bianchi 模型与偶极/四极调制；未涉及伽马暴、引力波电磁对应体、磁星、FRB、X射线双星、TDE、太阳耀斑或 GECAM/Insight-HXMT/SVOM 等高能暂现任务。"
+      },
+      "summary": {
+        "paper_id": "arxiv:2612.17108",
+        "title_zh": "用 aGNNostic 检验宇宙微波背景中的统计各向同性",
+        "team": "",
+        "tldr": "提出旋转不变图神经网络 aGNNostic，以多极矢量构建稀疏图，对四种各向异性模型（环面拓扑、Bianchi VII₀、偶极与四极调制）进行 CMB 统计各向同性检验，并比较几何信息与角功率谱的贡献。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-12-10",
+        "accepted": "",
+        "published": "",
+        "published_precision": "",
+        "published_source": "",
+        "received": "",
+        "ingested": "2026-12-12"
+      },
+      "archive_date": "2026-12-10",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "arxiv:2612.17161",
+        "source": "arxiv",
+        "title": "Three-dimensional hydrodynamical simulations of an eccentric main-sequence star merger: implications for blue straggler formation",
+        "authors": [
+          "Jing-Qi Chen",
+          "Chen Wang",
+          "Taeho Ryu",
+          "Pavan Vynatheya",
+          "Dengkai Jiang",
+          "Facundo D. Moyano",
+          "Zhengwei Liu",
+          "Xuefei Chen",
+          "Zhanwen Han"
+        ],
+        "abstract": "Blue straggler stars (BSSs) are found above the main-sequence turnoff (MSTO) of star clusters and are thought to form through mass transfer, stellar mergers, or collisions. Recent Gaia surveys show BSSs are abundant in intermediate-age open clusters with MSTO masses of 1.7 to 2.2 M_sun. Mergers of MS stars on eccentric orbits offer a possible pathway to BSSs formation, but the associated mass loss, angular-momentum redistribution, and remnant structure remain poorly understood. We carry out three dimensional (3D) smoothed particle hydrodynamics (SPH) simulations with the Gadget-4 code of the dynamical coalescence of a 2 M_sun and a 1 M_sun MS binary. The binary is initialized on a bound eccentric orbit (e = 0.75), leading to deep contact and coalescence during the first periastron passage. The merger remnant is strongly oblate and differentially rotating. It contains \\sim 72% of its angular momentum contained within a cylindrical radius of 3 R_sun, and its angular velocity remains below about 60% of the local Keplerian value. The dynamical mass loss is modest (\\sim 0.037 M_sun, or 1.2% of the initial binary mass). If the full rotational energy adopted in our spin down estimate goes into unbinding material, the total mass loss could reach \\sim 8.4%. Our results explore a possible pathway to BSS formation through the dynamical coalescence of an eccentric MS binary and the immediate structural and rotational properties of a potential BSS progenitor.",
+        "categories": [
+          "astro-ph.SR"
+        ],
+        "published": "2026-12-10",
+        "url": "https://arxiv.org/abs/2612.17161v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.17161v1",
+        "doi": null,
+        "external_ids": {
+          "arxiv": "2612.17161"
+        },
+        "pubdate": ""
+      },
+      "score": {
+        "score": 8,
+        "tags": [
+          "恒星并合",
+          "蓝离散星",
+          "流体模拟"
+        ],
+        "layer": "edge",
+        "reason": "恒星并合与蓝离散星形成属恒星演化问题，与高能暂现源及团队任务能力无实质联系，仅属边缘关注。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题与摘要聚焦偏心主序星并合的 3D SPH 模拟及蓝离散星（BSS）形成，涉及 2+1 M_sun 主序双星并合后的质量损失、角动量分布与遗迹结构，属于 astro-ph.SR 恒星物理，未涉及高能暂现、致密天体吸积或 GECAM/Insight-HXMT/SVOM 等任务目标。"
+      },
+      "summary": {
+        "paper_id": "arxiv:2612.17161",
+        "title_zh": "偏心主序星并合的三维流体动力学模拟：对蓝离散星形成的启示",
+        "team": "",
+        "tldr": "用Gadget-4对2+1太阳质量偏心主序双星（e=0.75）做三维SPH模拟，发现首次近星点即深度接触并合，遗迹呈强扁率、较差自转，动力学质量损失仅约1.2%（计入自转能释放时可达8.4%），为蓝离散星形成提供一条可能通道。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-12-10",
+        "accepted": "",
+        "published": "",
+        "published_precision": "",
+        "published_source": "",
+        "received": "",
+        "ingested": "2026-12-12"
+      },
+      "archive_date": "2026-12-10",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "arxiv:2612.17318",
+        "source": "arxiv",
+        "title": "Priming black hole perturbations for the strong field",
+        "authors": [
+          "Julio Parra-Martinez",
+          "Zihan Zhou"
+        ],
+        "abstract": "We compute the multipolar waveform of a test mass on an equatorial circular orbit around a Kerr black hole to 500th post-Newtonian (PN) order, leveraging properties of the recent factorization of Cipriani et al. with finite-field arithmetic and rational reconstruction. We find that the PN series has a finite domain of convergence, limited by a branch point of the renormalized angular momentum. For the quadrupole, the PN series ceases to converge before the orbit reaches the innermost stable circular orbit (ISCO) for spins above about $0.77$. This branch point is not a true singularity of the waveform. By constructing quantities that are single-valued around it, we are able to extend the domain of convergence of the PN expansion and reproduce the numerical Teukolsky waveform within numerical precision through the Schwarzschild light ring, and to 11 digits through the ISCO of a Kerr black hole of spin $0.9$. Our methods pave the way toward high-precision analytical predictions of extreme-mass-ratio inspirals in the strong-field regime.",
+        "categories": [
+          "gr-qc",
+          "astro-ph.HE",
+          "hep-ph",
+          "hep-th"
+        ],
+        "published": "2026-12-10",
+        "url": "https://arxiv.org/abs/2612.17318v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.17318v1",
+        "doi": null,
+        "external_ids": {
+          "arxiv": "2612.17318"
+        },
+        "pubdate": ""
+      },
+      "score": {
+        "score": 12,
+        "tags": [],
+        "layer": "edge",
+        "reason": "论文属于黑洞扰动与 EMRI 引力波波形的理论计算，与团队高能暂现源及多信使电磁对应体目标没有实质联系，仅作邻近背景。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要计算 Kerr 黑洞赤道圆轨道试验质量的 500 阶 PN 多极波形，讨论 PN 级数收敛域与强场 EMRI 波形；未涉及高能暂现源、电磁对应体或 GECAM/Insight-HXMT/SVOM 等任务观测。"
+      },
+      "summary": {
+        "paper_id": "arxiv:2612.17318",
+        "title_zh": "为强场黑洞微扰作准备",
+        "team": "",
+        "tldr": "该文将Kerr黑洞赤道圆轨道检验质量的多极波形算到500阶后牛顿，发现收敛受重整化角动量分支点限制，并通过构造单值量延拓收敛域至强场区。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-12-10",
+        "accepted": "",
+        "published": "",
+        "published_precision": "",
+        "published_source": "",
+        "received": "",
+        "ingested": "2026-12-12"
+      },
+      "archive_date": "2026-12-10",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "arxiv:2612.17327",
+        "source": "arxiv",
+        "title": "Cosmic Magnetogenesis from Population III.1 Flash Induction",
+        "authors": [
+          "Jorie McDermott",
+          "Jonathan C. Tan"
+        ],
+        "abstract": "The origin of large scale cosmic and galactic magnetic fields remains a major open question. The Population (Pop) III.1 model for supermassive black hole (SMBH) seeding predicts that progenitor supermassive stars flash ionized the universe at redshifts of $z\\sim20$ via a burst of overlapping R-type HII regions of typical size $\\sim1$ cMpc. We evaluate the implications of this model for the generation of cosmic magnetic ($B-$) fields that would permeate the intergalactic medium (IGM) and early galactic halos. In a process we term ``Flash Induction'', electrons gain radially directed motion in advance of the R-type ionization front, leading to transient electric currents and induced magnetic fields of up to $\\sim1$ G. We estimate a fraction, $\\sim10^{-5}$, of these magnetic fields remain frozen in the high-redshift IGM due to local gas motions. For early galaxies, such an initial seed $B-$fields of $\\sim10$ ${\\rm μG}$ would be dynamically important, without need for significant further dynamo amplification. After cosmic expansion to the present day, the IGM $B-$field strength is estimated to be $\\sim10^{-11}$ G and with coherence length scales $\\lesssim1$ cMpc. Such a field is consistent with observational lower limit constraints from TeV blazars and upper limit constraints from rotation measures of extragalactic radio sources.",
+        "categories": [
+          "astro-ph.CO"
+        ],
+        "published": "2026-12-10",
+        "url": "https://arxiv.org/abs/2612.17327v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.17327v1",
+        "doi": null,
+        "external_ids": {
+          "arxiv": "2612.17327"
+        },
+        "pubdate": ""
+      },
+      "score": {
+        "score": 8,
+        "tags": [],
+        "layer": "edge",
+        "reason": "论文主题为早期宇宙磁场起源，与高能暂现源及团队任务目标没有实质联系，仅属背景性宇宙学物理。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要研究 Pop III.1 模型下 R-type 电离前沿诱导的暂态电流与宇宙磁场生成，讨论高红移 IGM 和早期星系种子磁场；未涉及高能暂现源观测、触发、后随或 GECAM/Insight-HXMT/SVOM 等任务数据。"
+      },
+      "summary": {
+        "paper_id": "arxiv:2612.17327",
+        "title_zh": "星族III.1闪光诱导产生的宇宙磁场",
+        "team": "",
+        "tldr": "论文提出星族III.1超大质量黑洞种子模型中的闪光电离会驱动瞬态电流并产生磁场，估算其冻结在早期星系和IGM中的种子场及现今剩余强度与相干尺度，并说明与观测限制相符。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-12-10",
+        "accepted": "",
+        "published": "",
+        "published_precision": "",
+        "published_source": "",
+        "received": "",
+        "ingested": "2026-12-12"
+      },
+      "archive_date": "2026-12-10",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    }
+  ]
+}
