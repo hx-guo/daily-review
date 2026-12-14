@@ -8647,9 +8647,11 @@
         "published": "2026-09-07",
         "url": "https://arxiv.org/abs/2609.07844v1",
         "pdf_url": "https://arxiv.org/pdf/2609.07844v1",
-        "doi": null,
+        "doi": "10.1016/j.ascom.2026.101217",
         "external_ids": {
-          "arxiv": "2609.07844"
+          "ads": "2027A&C....5801217N",
+          "arxiv": "2609.07844",
+          "doi": "10.1016/j.ascom.2026.101217"
         },
         "pubdate": ""
       },
@@ -8746,9 +8748,9 @@
       "dates": {
         "preprint": "2026-09-07",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-11-11",
+        "published_precision": "day",
+        "published_source": "crossref-created",
         "received": "",
         "ingested": "2026-09-09"
       },

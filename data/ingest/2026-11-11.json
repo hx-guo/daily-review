@@ -957,9 +957,11 @@
         "published": "2026-11-09",
         "url": "https://arxiv.org/abs/2611.13035v1",
         "pdf_url": "https://arxiv.org/pdf/2611.13035v1",
-        "doi": null,
+        "doi": "10.1016/j.jheap.2026.100777",
         "external_ids": {
-          "arxiv": "2611.13035"
+          "ads": "2027JHEAp..5600777G",
+          "arxiv": "2611.13035",
+          "doi": "10.1016/j.jheap.2026.100777"
         },
         "pubdate": ""
       },
@@ -992,9 +994,9 @@
       "dates": {
         "preprint": "2026-11-09",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-11-10",
+        "published_precision": "day",
+        "published_source": "crossref-created",
         "received": "",
         "ingested": "2026-11-11"
       },

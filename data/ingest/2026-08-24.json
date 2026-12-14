@@ -7544,8 +7544,10 @@
         "published": "2026-08-21",
         "url": "https://arxiv.org/abs/2608.20752v1",
         "pdf_url": "https://arxiv.org/pdf/2608.20752v1",
-        "doi": null,
+        "doi": "10.1016/j.jheap.2026.100783",
         "external_ids": {
+          "ads": "2027JHEAp..5700783L",
+          "doi": "10.1016/j.jheap.2026.100783",
           "arxiv": "2608.20752"
         },
         "pubdate": ""
@@ -7643,9 +7645,9 @@
       "dates": {
         "preprint": "2026-08-21",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-11-26",
+        "published_precision": "day",
+        "published_source": "crossref-created",
         "received": "",
         "ingested": "2026-08-24"
       },

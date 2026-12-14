@@ -8124,9 +8124,11 @@
         "published": "2026-08-24",
         "url": "https://arxiv.org/abs/2608.23522v1",
         "pdf_url": "https://arxiv.org/pdf/2608.23522v1",
-        "doi": null,
+        "doi": "10.1016/j.newast.2026.102685",
         "external_ids": {
-          "arxiv": "2608.23522"
+          "ads": "2027NewA..13102685K",
+          "arxiv": "2608.23522",
+          "doi": "10.1016/j.newast.2026.102685"
         },
         "pubdate": ""
       },
@@ -8224,9 +8226,9 @@
       "dates": {
         "preprint": "2026-08-24",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-11-03",
+        "published_precision": "day",
+        "published_source": "crossref-created",
         "received": "",
         "ingested": "2026-08-25"
       },

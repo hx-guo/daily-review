@@ -21180,8 +21180,10 @@
         "published": "2026-07-20",
         "url": "https://arxiv.org/abs/2607.18449v1",
         "pdf_url": "https://arxiv.org/pdf/2607.18449v1",
-        "doi": null,
+        "doi": "10.1103/c5l9-q1vk",
         "external_ids": {
+          "ads": "2026PhRvD.114l3508B",
+          "doi": "10.1103/c5l9-q1vk",
           "arxiv": "2607.18449"
         },
         "pubdate": ""
@@ -21211,10 +21213,10 @@
       "dates": {
         "preprint": "2026-07-20",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
-        "received": "",
+        "published": "2026-12-01",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-08-27",
         "ingested": "2026-07-22"
       },
       "archive_date": "2026-07-20",
