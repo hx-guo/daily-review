@@ -13003,9 +13003,10 @@
         "published": "2026-12-11",
         "url": "https://arxiv.org/abs/2612.18935v1",
         "pdf_url": "https://arxiv.org/pdf/2612.18935v1",
-        "doi": null,
+        "doi": "10.33232/001c.177102",
         "external_ids": {
-          "arxiv": "2612.18935"
+          "arxiv": "2612.18935",
+          "doi": "10.33232/001c.177102"
         },
         "pubdate": ""
       },
@@ -13034,9 +13035,9 @@
       "dates": {
         "preprint": "2026-12-11",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-12-14",
+        "published_precision": "day",
+        "published_source": "crossref-online",
         "received": "",
         "ingested": "2026-12-14"
       },
