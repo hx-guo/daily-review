@@ -6,7 +6,7 @@ from typing import Callable
 
 from gdr import config
 from gdr.jsonutil import extract_json
-from gdr.llm import LLM, tier_model
+from gdr.llm import LLM, describe_error, tier_model
 from gdr.models import DailyReview
 
 
@@ -106,7 +106,7 @@ def _complete_json_object(llm: LLM, user: str, validate: Callable[[dict], dict],
             last_error = exc
     raise TypeError("editorial decision returned invalid JSON "
                     f"{config.EDITORIAL_ATTEMPTS} times; last error: "
-                    f"{last_error}") from last_error
+                    f"{describe_error(last_error)}") from last_error
 
 
 def _candidate_decision(data: dict, paper_id: str) -> dict:
@@ -332,7 +332,8 @@ def review_paper(item: dict, llm: LLM, *, breaker: Breaker | None = None,
                                                 candidate["decision"]),
                 sleep=sleep)
     except Exception as exc:
-        print(f"[gdr] review failed for {paper_id}: {exc}", file=sys.stderr)
+        print(f"[gdr] review failed for {paper_id}: {describe_error(exc)}",
+              file=sys.stderr)
         if breaker is not None:
             breaker.record(False)
             if breaker.tripped():

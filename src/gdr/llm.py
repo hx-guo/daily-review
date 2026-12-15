@@ -1,3 +1,4 @@
+import json
 import uuid
 from typing import Protocol
 
@@ -18,6 +19,32 @@ _TIERS = {
 
 def tier_model(tier: str) -> str:
     return _TIERS[tier]
+
+
+_ERROR_BODY_LIMIT = 500
+
+
+def describe_error(exc: BaseException) -> str:
+    """An exception as log text, plus the upstream response body when it has one.
+
+    openai-python only lifts a top-level `error.message` or `message` into the
+    exception text. HEPAI nests its reason under `detail`, so from 2026-12-07 to
+    12-10 a key that had lost access to the triage model surfaced as a bare
+    "Error code: 403" on every paper, while the body said
+    `api_key_model_forbidden`. Printing the body puts the cause in the log.
+    """
+    text = str(exc)
+    body = getattr(exc, "body", None)
+    if body is None or body == "":
+        return text
+    if not isinstance(body, str):
+        try:
+            body = json.dumps(body, ensure_ascii=False, separators=(",", ":"))
+        except (TypeError, ValueError):
+            body = repr(body)
+    if len(body) > _ERROR_BODY_LIMIT:
+        body = body[:_ERROR_BODY_LIMIT] + "…"
+    return f"{text} | body: {body}"
 
 
 class OpenAICompatLLM:

@@ -357,6 +357,25 @@ def test_sync_fails_loudly_when_every_fresh_paper_fails(tmp_path):
         _sync(store, papers, _DeadLLM())
 
 
+class _ForbiddenModelLLM:
+    """HEPAI on 2026-12-07: the SDK text is a bare status, the reason is in the body."""
+
+    def complete(self, *a, **k):
+        exc = RuntimeError("Error code: 403")
+        exc.body = {"detail": {"error": "api_key_model_forbidden"}}
+        raise exc
+
+
+def test_sync_outage_names_the_upstream_reason(tmp_path, capsys):
+    store = Store(tmp_path / "data")
+    papers = [_paper("2612.1"), _paper("2612.2")]
+
+    with pytest.raises(RuntimeError, match="api_key_model_forbidden"):
+        _sync(store, papers, _ForbiddenModelLLM())
+
+    assert "api_key_model_forbidden" in capsys.readouterr().err
+
+
 class _FlakyLLM:
     """Delegates, but fails every call that mentions one paper."""
 

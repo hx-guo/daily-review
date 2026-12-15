@@ -44,3 +44,44 @@ def test_make_llm_defaults_to_the_configured_provider():
     llm = make_llm(api_key="k")
 
     assert str(llm._client.base_url).startswith("https://aiapi.ihep.ac.cn/apiv2")
+
+
+class _StatusError(Exception):
+    """Stand-in for openai.APIStatusError: bare text, parsed body alongside."""
+
+    def __init__(self, text, body):
+        super().__init__(text)
+        self.body = body
+
+
+def test_describe_error_appends_a_nested_body():
+    # HEPAI puts its reason under `detail`, which the SDK never lifts into the
+    # exception text -- without the body a model-permission 403 is anonymous.
+    from gdr.llm import describe_error
+
+    exc = _StatusError("Error code: 403", {"detail": {
+        "error": "api_key_model_forbidden", "message": "API Key 无权访问模型"}})
+
+    text = describe_error(exc)
+
+    assert text.startswith("Error code: 403 | body: ")
+    assert "api_key_model_forbidden" in text
+    assert "无权访问模型" in text  # not \u-escaped
+
+
+def test_describe_error_leaves_plain_exceptions_alone():
+    from gdr.llm import describe_error
+
+    assert describe_error(RuntimeError("boom")) == "boom"
+    assert describe_error(_StatusError("Error code: 500", None)) == "Error code: 500"
+    assert describe_error(_StatusError("Error code: 502", "")) == "Error code: 502"
+
+
+def test_describe_error_truncates_a_long_body():
+    # An HTML error page from a gateway must not flood one log line per paper.
+    from gdr.llm import describe_error
+
+    text = describe_error(_StatusError("Error code: 502", "<html>" + "x" * 5000))
+
+    assert text.endswith("…")
+    assert len(text) < 600

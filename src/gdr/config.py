@@ -15,8 +15,12 @@ _PROVIDERS = {
     "hepai": {
         "base_url": "https://aiapi.ihep.ac.cn/apiv2",
         "key_env": "HEPAI_API_KEY",
+        # write moved off v4-pro on 2026-12-15: it is ~20x synth's token volume,
+        # and an A/B on stored papers showed no drop in completeness or citation
+        # resolution (docs/flash-ab-eval.md).
+        # synth stays on glm-5.2: flash kept only 3 of 12 past news decisions.
         "models": {"triage": "deepseek-ai/deepseek-v4-flash",
-                   "write": "deepseek-ai/deepseek-v4-pro",
+                   "write": "deepseek-ai/deepseek-v4.1-flash",
                    "synth": "zhipu/glm-5.2"},
     },
 }

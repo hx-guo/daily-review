@@ -45,7 +45,7 @@ def test_default_tier_models_come_from_the_provider():
     assert config.LLM_PROVIDER == "hepai"
     assert config.LLM_BASE_URL == "https://aiapi.ihep.ac.cn/apiv2"
     assert config.MODEL_TRIAGE == "deepseek-ai/deepseek-v4-flash"
-    assert config.MODEL_WRITE == "deepseek-ai/deepseek-v4-pro"
+    assert config.MODEL_WRITE == "deepseek-ai/deepseek-v4.1-flash"
     assert config.MODEL_SYNTH == "zhipu/glm-5.2"
 
 def test_unknown_provider_names_the_known_ones():

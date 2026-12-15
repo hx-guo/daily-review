@@ -4,6 +4,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from gdr import config
+from gdr.llm import describe_error
 from gdr.relevance import score_paper
 from gdr.store import Store
 
@@ -34,7 +35,8 @@ def reclassify_day(date: str, store: Store, llm, *,
                 updated += 1
             except Exception as exc:
                 failed += 1
-                print(f"[gdr] keeping old classification for {item['paper'].id}: {exc}",
+                print(f"[gdr] keeping old classification for {item['paper'].id}: "
+                      f"{describe_error(exc)}",
                       file=sys.stderr)
 
     store.save_ingest(day)

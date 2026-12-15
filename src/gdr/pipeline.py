@@ -9,6 +9,7 @@ from gdr.dates import parse_partial_date
 from gdr.datesource import fetch_arxiv_v1_date, fetch_crossref_dates
 from gdr.dedup import dedupe, paper_keys
 from gdr.fulltext import fetch_fulltext as _real_fetch_fulltext
+from gdr.llm import describe_error
 from gdr.models import IngestDay, make_item
 from gdr.relevance import score_paper
 from gdr.store import Store
@@ -33,7 +34,7 @@ class PartialFailure(Exception):
         self.dates = list(dates)
         super().__init__(
             f"{failed} of {fresh} fresh papers failed ({failed / fresh:.0%}); "
-            f"the survivors were stored. last error: {last_error}")
+            f"the survivors were stored. last error: {describe_error(last_error)}")
 
 
 def _doi_of(paper) -> str:
@@ -276,7 +277,7 @@ def sync(run_date, source, llm, store: Store,
                     items.append(fut.result())
                 except Exception as exc:  # per-paper resilience
                     failure = exc
-                    print(f"[gdr] skipping {paper.id}: {exc}", file=sys.stderr)
+                    print(f"[gdr] skipping {paper.id}: {describe_error(exc)}", file=sys.stderr)
 
     # Per-paper resilience must not swallow a whole-pipeline outage. Losing
     # every single paper is never a quiet day -- fetch_fulltext and the date
@@ -285,7 +286,8 @@ def sync(run_date, source, llm, store: Store,
     # instead of reporting success with nothing ingested.
     if fresh and not items:
         raise RuntimeError(
-            f"all {len(fresh)} fresh papers failed to process; last error: {failure}")
+            f"all {len(fresh)} fresh papers failed to process; "
+            f"last error: {describe_error(failure)}")
 
     if not items:
         return []
