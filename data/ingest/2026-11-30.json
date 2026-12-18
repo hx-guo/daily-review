@@ -5150,8 +5150,9 @@
         "pdf_url": null,
         "doi": "10.3390/universe12110353",
         "external_ids": {
-          "ads": "2026Univ...12..353L",
-          "doi": "10.3390/universe12110353"
+          "arxiv": "2612.27434",
+          "doi": "10.3390/universe12110353",
+          "ads": "2026Univ...12..353L"
         },
         "pubdate": "2026-11-00"
       },
