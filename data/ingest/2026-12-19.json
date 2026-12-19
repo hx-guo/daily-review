@@ -1,0 +1,227 @@
+{
+  "ingested": "2026-12-19",
+  "items": [
+    {
+      "paper": {
+        "id": "ads:2024ResPh..5607221X",
+        "source": "ads",
+        "title": "Experimental demonstration of sub-100 picometer level signal extraction with time-delay interferometry technique",
+        "authors": [
+          "Xu, Mingyang",
+          "Tan, Yujie",
+          "Liang, Yurong",
+          "Zhi, Jiawen",
+          "Guo, Xiaoyang",
+          "Luo, Dan",
+          "Wang, Panpan",
+          "Wu, Hanzhong",
+          "Shao, Chenggang"
+        ],
+        "abstract": "In this work, we have built an experimental setup to simulate the clock noise transmission between two spacecrafts, and further demonstrated the extraction of picometer level signal drowned by the large laser frequency noise and clock noise with the data post-processing method. Laser frequency noise is almost eliminated by using the idea of time-delay interferometry (TDI) to construct an equal arm interferometer. Clock asynchronism and clock jitter noise are significantly suppressed by laser sideband transmitting the clock noise with an electro-optic modulator (EOM). Experimental results show a reduction in laser frequency noise by approximately <mml:math><mml:mrow><mml:mn>1</mml:mn><mml:msup><mml:mrow><mml:mn>0</mml:mn></mml:mrow><mml:mrow><mml:mn>5</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math> and clock noise by <mml:math><mml:mrow><mml:mn>1</mml:mn><mml:msup><mml:mrow><mml:mn>0</mml:mn></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math>, recovering a weak displacement signal with an average amplitude about 60 picometer and period 1 s. This work has achieved the principle verification of the noise reduction function of TDI technique to some extent, serving the data processing research of space-borne gravitational wave detection.",
+        "categories": [
+          "astro-ph.IM",
+          "gr-qc",
+          "physics.ins-det",
+          "Space-borne gravitational wave detection",
+          "Time-delay interferometry",
+          "Clock noise reduction",
+          "Clock synchronization",
+          "Astrophysics - Instrumentation and Methods for Astrophysics",
+          "General Relativity and Quantum Cosmology",
+          "Physics - Instrumentation and Detectors"
+        ],
+        "published": "2026-12-17",
+        "url": "https://ui.adsabs.harvard.edu/abs/2024ResPh..5607221X/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2310.18380",
+        "doi": "10.1016/j.rinp.2023.107221",
+        "external_ids": {
+          "ads": "2024ResPh..5607221X",
+          "arxiv": "2310.18380",
+          "doi": "10.1016/j.rinp.2023.107221"
+        },
+        "pubdate": "2024-01-00"
+      },
+      "score": {
+        "score": 12,
+        "tags": [
+          "引力波电磁对应体",
+          "多信使触发与联合"
+        ],
+        "layer": "edge",
+        "reason": "该文是空间引力波探测器（LISA类）的干涉测量与噪声抑制仪器方法，未涉及引力波电磁对应体、暂现源触发后随或任何高能暂现观测，仅与团队引力波主题存在间接背景联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题与摘要聚焦空间引力波探测的时延干涉（TDI）技术实验验证：模拟两航天器间时钟噪声传输，用EOM边带抑制时钟噪声、构造等臂干涉仪消除激光频率噪声，恢复约60皮米、周期1秒的位移信号，服务于星载引力波探测的数据处理研究。"
+      },
+      "summary": {
+        "paper_id": "ads:2024ResPh..5607221X",
+        "title_zh": "利用时延干涉测量技术实验演示亚100皮米级信号提取",
+        "team": "",
+        "tldr": "搭建模拟两航天器间时钟噪声传输的实验装置，通过时延干涉数据处理抑制激光频率噪声和时钟噪声，恢复出平均振幅约60皮米、周期1秒的弱位移信号。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2023-10-27",
+        "accepted": "",
+        "published": "2023-11-25",
+        "published_precision": "day",
+        "published_source": "crossref-created",
+        "received": "",
+        "ingested": "2026-12-19"
+      },
+      "archive_date": "2023-10-27",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026MPLA...4150139B",
+        "source": "ads",
+        "title": "Stochastic background of gravitational waves from cosmic-rays",
+        "authors": [
+          "Barrau, Aurélien",
+          "García-Bellido, Juan",
+          "Martineau, Killian",
+          "Yushchenko, Daryna"
+        ],
+        "abstract": "Cosmic-rays are charged particles moving in magnetic fields. They not only emit well-known synchrotron photons but also gravitational radiation. We clarify the characteristics of the gravitational wave signal in this specific situation and underline some unexpected features. A phenomenological approximation for the radiated power is given. We derive the shape and peaking frequency of the associated stochastic backgrounds of gravitational waves for both electrons and protons, either of galactic or extra-galactic origin.",
+        "categories": [
+          "gr-qc",
+          "astro-ph.CO",
+          "astro-ph.GA",
+          "hep-ph",
+          "Cosmic rays",
+          "gravitational waves",
+          "stochastic background",
+          "General Relativity and Quantum Cosmology",
+          "Cosmology and Nongalactic Astrophysics",
+          "Astrophysics of Galaxies",
+          "High Energy Physics - Phenomenology"
+        ],
+        "published": "2026-12-17",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026MPLA...4150139B/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2506.13237",
+        "doi": "10.1142/S0217732326501397",
+        "external_ids": {
+          "ads": "2026MPLA...4150139B",
+          "arxiv": "2506.13237",
+          "doi": "10.1142/S0217732326501397"
+        },
+        "pubdate": "2026-08-00"
+      },
+      "score": {
+        "score": 8,
+        "tags": [
+          "引力波电磁对应体",
+          "多信使触发与联合"
+        ],
+        "layer": "edge",
+        "reason": "论文是宇宙线诱导随机引力波背景的理论研究，与团队关注的高能暂现源及多信使后随观测没有实质直接联系，仅属邻近背景。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要研究宇宙线带电粒子在磁场中产生的引力辐射及其随机引力波背景，给出辐射功率近似和电子/质子的背景形状与峰值频率；未涉及引力波电磁对应体、暂现源触发或高能天文任务观测。"
+      },
+      "summary": {
+        "paper_id": "ads:2026MPLA...4150139B",
+        "title_zh": "宇宙线产生的引力波随机背景",
+        "team": "",
+        "tldr": "论文阐明宇宙线带电粒子在磁场中除同步辐射外还发射引力辐射，给出辐射功率的唯象近似，并推导银河系及河外起源的电子和质子所产生引力波随机背景的形状与峰值频率。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2025-06-16",
+        "accepted": "",
+        "published": "2026-05-08",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "",
+        "ingested": "2026-12-19"
+      },
+      "archive_date": "2025-06-16",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2027PrPNP.15204272G",
+        "source": "ads",
+        "title": "State of the art in direct dark matter detectors: Technologies, performance, and future directions",
+        "authors": [
+          "Ghaith, Muad",
+          "Obaideen, Khaled"
+        ],
+        "abstract": "Identifying the particle nature of dark matter remains one of the most significant challenges in modern physics. Direct detection experiments aim to observe rare scattering events between dark matter particles and terrestrial targets, a task that demands extreme background suppression and sensitivity to minute energy depositions. This review critically assesses the current experimental landscape, organizing detector technologies by the fundamental physical trade-offs that define their scientific reach. We contrast the multi-tonne scalability of noble-liquid Time Projection Chambers (TPCs), which currently define the sensitivity frontier for high-mass Weakly Interacting Massive Particles (WIMPs), with the precision of cryogenic semiconductors and Charge-Coupled Device (CCD)- based sensors, which dominate the search for low-mass and sub-GeV candidates. Special emphasis is placed on the role of advanced reconstruction pipelines and machine learning (ML) as integral components of detector performance. Finally, we discuss the strategic roadmap for the next decade as experiments approach the neutrino fog, where coherent elastic neutrino-nucleus scattering (<mml:math><mml:mrow><mml:mtext>CE</mml:mtext><mml:mi>ν</mml:mi><mml:mtext>NS</mml:mtext></mml:mrow></mml:math>) produces an increasingly significant and ultimately irreducible background that can mimic DM-induced nuclear recoils. We argue that future progress will rely not on a single technology but on a complementary global program combining increased target mass, ultra-low energy thresholds, improved background discrimination, and distinct observables - such as directionality and temporal signatures - to maintain robust discovery capability in the presence of neutrino-induced backgrounds.",
+        "categories": [
+          "physics.ins-det",
+          "astro-ph.GA",
+          "Dark matter",
+          "WIMPs",
+          "Direct detection",
+          "Detector technology",
+          "Calibration",
+          "Instrumentation and Detectors",
+          "Astrophysics of Galaxies"
+        ],
+        "published": "2026-12-17",
+        "url": "https://ui.adsabs.harvard.edu/abs/2027PrPNP.15204272G/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2610.01266",
+        "doi": "10.1016/j.ppnp.2026.104272",
+        "external_ids": {
+          "ads": "2027PrPNP.15204272G",
+          "arxiv": "2610.01266",
+          "doi": "10.1016/j.ppnp.2026.104272"
+        },
+        "pubdate": "2027-01-00"
+      },
+      "score": {
+        "score": 5,
+        "tags": [],
+        "layer": "edge",
+        "reason": "该文是暗物质直接探测实验技术综述，与团队高能暂现源科学目标及 GECAM/Insight-HXMT/SVOM 等任务能力无实质联系，仅属邻近基础物理背景。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题与摘要聚焦直接暗物质探测器的技术、性能与未来方向（TPC、低温半导体、CCD、机器学习重建、CEνNS 中微子背景），未涉及伽马暴、引力波电磁对应体、磁星、FRB、X 射线双星或高能暂现源观测与任务。"
+      },
+      "summary": {
+        "paper_id": "ads:2027PrPNP.15204272G",
+        "title_zh": "直接暗物质探测器的最新技术进展：技术、性能与未来方向",
+        "team": "",
+        "tldr": "这篇综述按物理权衡分类梳理了直接探测暗物质的各类探测器技术（惰性液体TPC、低温半导体与CCD等）及其性能，强调机器学习重建的作用，并指出在接近中微子雾时未来需依靠多技术互补的全球计划（增大靶质量、超低阈值、更强本底甄别及方向性与时间特征等观测量）来维持发现能力。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-10-01",
+        "accepted": "",
+        "published": "2026-09-27",
+        "published_precision": "day",
+        "published_source": "crossref-created",
+        "received": "",
+        "ingested": "2026-12-19"
+      },
+      "archive_date": "2026-09-27",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    }
+  ]
+}
