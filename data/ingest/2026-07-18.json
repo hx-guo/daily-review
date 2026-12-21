@@ -9552,8 +9552,12 @@
         "published": "2026-07-14",
         "url": "https://arxiv.org/abs/2607.12427v1",
         "pdf_url": "https://arxiv.org/pdf/2607.12427v1",
-        "doi": null,
-        "external_ids": {},
+        "doi": "10.1093/mnras/stag2208",
+        "external_ids": {
+          "ads": "2027MNRAS.554g2208L",
+          "arxiv": "2607.12427",
+          "doi": "10.1093/mnras/stag2208"
+        },
         "pubdate": ""
       },
       "score": {
@@ -9585,9 +9589,9 @@
       "dates": {
         "preprint": "2026-07-14",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-11-18",
+        "published_precision": "day",
+        "published_source": "crossref-online",
         "received": "",
         "ingested": "2026-07-18"
       },

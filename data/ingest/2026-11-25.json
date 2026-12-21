@@ -8087,8 +8087,10 @@
         "published": "2026-11-23",
         "url": "https://arxiv.org/abs/2611.30591v1",
         "pdf_url": "https://arxiv.org/pdf/2611.30591v1",
-        "doi": null,
+        "doi": "10.1051/0004-6361/202663483",
         "external_ids": {
+          "ads": "2026A&A...716A.180K",
+          "doi": "10.1051/0004-6361/202663483",
           "arxiv": "2611.30591"
         },
         "pubdate": ""
@@ -8148,9 +8150,9 @@
       "dates": {
         "preprint": "2026-11-23",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-12-16",
+        "published_precision": "day",
+        "published_source": "crossref-online",
         "received": "",
         "ingested": "2026-11-25"
       },

@@ -7471,8 +7471,9 @@
         "pdf_url": null,
         "doi": "10.1016/j.jheap.2026.100761",
         "external_ids": {
-          "ads": "2027JHEAp..5600761H",
-          "doi": "10.1016/j.jheap.2026.100761"
+          "arxiv": "2612.29780",
+          "doi": "10.1016/j.jheap.2026.100761",
+          "ads": "2027JHEAp..5600761H"
         },
         "pubdate": "2027-02-00"
       },
@@ -13423,8 +13424,10 @@
         "published": "2026-10-25",
         "url": "https://arxiv.org/abs/2610.34445v1",
         "pdf_url": "https://arxiv.org/pdf/2610.34445v1",
-        "doi": null,
+        "doi": "10.3847/2041-8213/aec5ee",
         "external_ids": {
+          "ads": "2026ApJ..1013L..24L",
+          "doi": "10.3847/2041-8213/aec5ee",
           "arxiv": "2610.34445"
         },
         "pubdate": ""
@@ -13456,11 +13459,11 @@
       },
       "dates": {
         "preprint": "2026-10-25",
-        "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
-        "received": "",
+        "accepted": "2026-11-24",
+        "published": "2026-12-11",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-10-25",
         "ingested": "2026-10-27"
       },
       "archive_date": "2026-10-25",
