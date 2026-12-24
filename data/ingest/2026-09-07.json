@@ -1179,8 +1179,9 @@
         "pdf_url": null,
         "doi": "10.1103/2crw-p17x",
         "external_ids": {
-          "ads": "2026PhRvD.114d3074P",
-          "doi": "10.1103/2crw-p17x"
+          "arxiv": "2612.39735",
+          "doi": "10.1103/2crw-p17x",
+          "ads": "2026PhRvD.114d3074P"
         },
         "pubdate": "2026-08-00"
       },
