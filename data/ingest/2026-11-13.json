@@ -4312,9 +4312,11 @@
         "published": "2026-11-11",
         "url": "https://arxiv.org/abs/2611.14902v1",
         "pdf_url": "https://arxiv.org/pdf/2611.14902v1",
-        "doi": null,
+        "doi": "10.3847/1538-4357/aec150",
         "external_ids": {
-          "arxiv": "2611.14902"
+          "ads": "2026ApJ..1013...54O",
+          "arxiv": "2611.14902",
+          "doi": "10.3847/1538-4357/aec150"
         },
         "pubdate": ""
       },
@@ -4504,11 +4506,11 @@
       },
       "dates": {
         "preprint": "2026-11-11",
-        "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
-        "received": "",
+        "accepted": "2026-11-09",
+        "published": "2026-12-03",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-09-19",
         "ingested": "2026-11-13"
       },
       "archive_date": "2026-11-11",
@@ -15784,9 +15786,11 @@
         "published": "2026-11-12",
         "url": "https://arxiv.org/abs/2611.16127v1",
         "pdf_url": "https://arxiv.org/pdf/2611.16127v1",
-        "doi": null,
+        "doi": "10.3847/1538-4357/aec165",
         "external_ids": {
-          "arxiv": "2611.16127"
+          "ads": "2027ApJ..1014...53K",
+          "arxiv": "2611.16127",
+          "doi": "10.3847/1538-4357/aec165"
         },
         "pubdate": ""
       },
@@ -15922,11 +15926,11 @@
       },
       "dates": {
         "preprint": "2026-11-12",
-        "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
-        "received": "",
+        "accepted": "2026-11-10",
+        "published": "2026-12-23",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-07-24",
         "ingested": "2026-11-13"
       },
       "archive_date": "2026-11-12",
@@ -22799,9 +22803,11 @@
         "published": "2026-11-12",
         "url": "https://arxiv.org/abs/2611.16914v1",
         "pdf_url": "https://arxiv.org/pdf/2611.16914v1",
-        "doi": null,
+        "doi": "10.3847/2041-8213/aeccd9",
         "external_ids": {
-          "arxiv": "2611.16914"
+          "ads": "2027ApJ..1014L..25D",
+          "arxiv": "2611.16914",
+          "doi": "10.3847/2041-8213/aeccd9"
         },
         "pubdate": ""
       },
@@ -22833,11 +22839,11 @@
       },
       "dates": {
         "preprint": "2026-11-12",
-        "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
-        "received": "",
+        "accepted": "2026-12-09",
+        "published": "2026-12-23",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-11-27",
         "ingested": "2026-11-13"
       },
       "archive_date": "2026-11-12",

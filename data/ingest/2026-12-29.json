@@ -4114,9 +4114,9 @@
       "dates": {
         "preprint": "2026-12-26",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-12-01",
+        "published_precision": "day",
+        "published_source": "crossref-online",
         "received": "",
         "ingested": "2026-12-29"
       },

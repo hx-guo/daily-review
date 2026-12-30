@@ -9666,9 +9666,11 @@
         "published": "2026-08-21",
         "url": "https://arxiv.org/abs/2608.21196v1",
         "pdf_url": "https://arxiv.org/pdf/2608.21196v1",
-        "doi": null,
+        "doi": "10.1017/pasa.2026.10285",
         "external_ids": {
-          "arxiv": "2608.21196"
+          "ads": "2026PASA...43..152G",
+          "arxiv": "2608.21196",
+          "doi": "10.1017/pasa.2026.10285"
         },
         "pubdate": ""
       },
@@ -9766,9 +9768,9 @@
       "dates": {
         "preprint": "2026-08-21",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-12-21",
+        "published_precision": "day",
+        "published_source": "crossref-online",
         "received": "",
         "ingested": "2026-08-24"
       },

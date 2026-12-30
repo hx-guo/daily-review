@@ -4759,6 +4759,7 @@
         "pdf_url": "https://arxiv.org/pdf/2609.09710v1",
         "doi": "10.1088/1674-4527/aea492",
         "external_ids": {
+          "ads": "2027RAA....27d5023C",
           "arxiv": "2609.09710",
           "doi": "10.1088/1674-4527/aea492"
         },
@@ -4846,11 +4847,11 @@
       },
       "dates": {
         "preprint": "2026-09-09",
-        "accepted": "",
+        "accepted": "2026-08-27",
         "published": "2026-09-08",
         "published_precision": "day",
         "published_source": "crossref-online",
-        "received": "",
+        "received": "2026-05-19",
         "ingested": "2026-09-10"
       },
       "archive_date": "2026-09-08",
