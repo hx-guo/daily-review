@@ -4079,9 +4079,9 @@
       "dates": {
         "preprint": "2026-12-30",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-12-16",
+        "published_precision": "day",
+        "published_source": "crossref-online",
         "received": "",
         "ingested": "2026-12-31"
       },
@@ -5342,9 +5342,9 @@
       "dates": {
         "preprint": "2026-12-30",
         "accepted": "",
-        "published": "",
-        "published_precision": "",
-        "published_source": "",
+        "published": "2026-12-19",
+        "published_precision": "day",
+        "published_source": "crossref-online",
         "received": "",
         "ingested": "2026-12-31"
       },
