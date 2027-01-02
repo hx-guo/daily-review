@@ -7829,6 +7829,7 @@
         "pdf_url": "https://arxiv.org/pdf/2611.30560v1",
         "doi": "10.1088/1361-6382/aec405",
         "external_ids": {
+          "ads": "2026CQGra..43x5010I",
           "arxiv": "2611.30560",
           "doi": "10.1088/1361-6382/aec405"
         },
@@ -7926,11 +7927,11 @@
       },
       "dates": {
         "preprint": "2026-11-23",
-        "accepted": "",
+        "accepted": "2026-11-18",
         "published": "2026-11-18",
         "published_precision": "day",
         "published_source": "crossref-online",
-        "received": "",
+        "received": "2026-07-20",
         "ingested": "2026-11-25"
       },
       "archive_date": "2026-11-18",

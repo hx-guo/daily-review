@@ -1,0 +1,1180 @@
+{
+  "ingested": "2027-01-02",
+  "items": [
+    {
+      "paper": {
+        "id": "ads:2000TJPhy..24....1C",
+        "source": "ads",
+        "title": "Mass-radius Relations for Helium White Dwarfs",
+        "authors": [
+          "Civelek, Rikkat",
+          "Kiziloğlu, Nilgün"
+        ],
+        "abstract": "We studied the static mass-radius relation of white dwarf stars with masses greater than 0.45 $M_\\odot$. We assumed pure degenerate helium interiors at a finite temperature with luminosity-mass ratio due to neutrino energy loss. We compared the obtained M-R relation with those of other writers.",
+        "categories": [
+          "astro-ph",
+          "Astrophysics"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2000TJPhy..24....1C/abstract",
+        "pdf_url": "https://arxiv.org/pdf/astro-ph/9808132",
+        "doi": "10.55730/1300-0101.2046",
+        "external_ids": {
+          "ads": "2000TJPhy..24....1C",
+          "arxiv": "astro-ph/9808132",
+          "doi": "10.55730/1300-0101.2046"
+        },
+        "pubdate": "2000-01-00"
+      },
+      "score": {
+        "score": 5,
+        "tags": [],
+        "layer": "edge",
+        "reason": "论文仅讨论氦白矮星静态质量—半径关系，与高能暂现源及团队任务能力无实质联系，属于边缘关注。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题为“Mass-radius Relations for Helium White Dwarfs”，摘要研究质量大于0.45 M⊙的氦白矮星静态质量—半径关系，假设有限温度纯简并氦内部并考虑中微子能量损失，未涉及暂现源、爆发、引力波/中微子多信使或高能观测任务。"
+      },
+      "summary": {
+        "paper_id": "ads:2000TJPhy..24....1C",
+        "title_zh": "氦白矮星的质量-半径关系",
+        "team": "",
+        "tldr": "研究了质量大于0.45太阳质量的氦白矮星的静态质量-半径关系，假设有限温度下纯简并氦内部并考虑中微子能量损失导致的光度-质量比，并与他人结果进行比较。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "1998-08-13",
+        "accepted": "",
+        "published": "2000-01-01",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "1998-08-13",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026CQGra..43x5011C",
+        "source": "ads",
+        "title": "Fundamental noise and gravitational-wave sensitivity of the laser interferometer lunar antenna (LILA)",
+        "authors": [
+          "Creighton, Teviet",
+          "Lognonné, Philippe",
+          "Panning, Mark P.",
+          "Trippe, James",
+          "Quetschke, Volker",
+          "Jani, Karan"
+        ],
+        "abstract": "The Earth's Moon presents a uniquely advantageous environment for detecting astrophysical gravitational waves (GWs) in the frequency range of millihertz to decihertz. Unlike Terrestrial GW detectors, the quiet seismic environment of the Moon does not impede detection in this band; in fact the ground motions of the Moon will be excited by GWs, making the Moon a resonant amplifier at low frequencies. The laser interferometer lunar antenna (LILA) mission aims to be limited by thermal Brownian noise in its optics across most target frequencies. By taking advantage of the lunar normal mode resonances, we show that the initial phase of the mission, iLILA, achieves the GW sensitivity required to study astrophysical sources through the millihertz to decihertz range. The advanced phase of the mission, LILA Observatory Lunar Deformation Channel, would increase GW sensitivity to the cosmological horizon in this band.",
+        "categories": [
+          "gr-qc",
+          "astro-ph.IM",
+          "gravitational waves",
+          "lunar detectors",
+          "LILA",
+          "General Relativity and Quantum Cosmology",
+          "Instrumentation and Methods for Astrophysics"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026CQGra..43x5011C/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2508.18437",
+        "doi": "10.1088/1361-6382/aec756",
+        "external_ids": {
+          "ads": "2026CQGra..43x5011C",
+          "arxiv": "2508.18437",
+          "doi": "10.1088/1361-6382/aec756"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 18,
+        "tags": [
+          "引力波电磁对应体",
+          "多信使触发与联合"
+        ],
+        "layer": "edge",
+        "reason": "论文是未来月球引力波探测器的噪声与灵敏度论证，与团队高能暂现及电磁对应体目标无实质联系，仅在引力波多信使背景下相关。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题与摘要聚焦 LILA 月球激光干涉仪的噪声预算与毫赫兹至分赫兹引力波灵敏度（热布朗噪声、月球简正模共振、iLILA/LILA Observatory），未涉及伽马暴、千新星等电磁对应体或 O4/O5 后随观测，也未涉及 GECAM/HXMT/SVOM 任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026CQGra..43x5011C",
+        "title_zh": "激光干涉月球天线（LILA）的基本噪声与引力波灵敏度",
+        "team": "",
+        "tldr": "该文分析LILA的基本噪声并利用月球简正模共振，表明初始阶段iLILA可在毫赫兹至分赫兹频段达到探测天体物理引力波所需灵敏度，进阶阶段可拓展至宇宙学视界。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2025-08-25",
+        "accepted": "2026-11-26",
+        "published": "2026-12-22",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-09-10",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "2025-08-25",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026JPhG...53l5201S",
+        "source": "ads",
+        "title": "Systematic study of scalar, vector, and mixed density dependencies in relativistic mean-field descriptions of hyperonic matter in neutron stars",
+        "authors": [
+          "Shrivastava, Aprajita",
+          "Char, Prasanta",
+          "Gautam, Sakshi",
+          "Banik, Sarmistha"
+        ],
+        "abstract": "We investigate the equation of state of hyperonic neutron star (NS) matter within a density-dependent relativistic mean-field framework performing a systematic and uniform comparison of all parametrizations proposed by Typel (2018 Particles 1 3--22) spanning scalar, vector, and mixed density dependencies in meson-baryon couplings, combined with rational and exponential forms of the isovector coupling. Each parametrization is applied to both nucleonic and full baryon-octet matter. Two scalar density-dependent sets (SZR, SZE) develop acausal sound speeds in the nucleonic phase for <inline-formula> <mml:math><mml:mrow><mml:mi>β</mml:mi></mml:mrow></mml:math></inline-formula>-equilibrated NS matter, hence are excluded from the comparative analyses. Despite the hyperon-induced softening, all five retained parametrizations yield maximum masses in the range <inline-formula> <mml:math><mml:mrow><mml:mn>2.03</mml:mn></mml:mrow></mml:math></inline-formula>--<inline-formula> <mml:math><mml:mrow><mml:mn>2.27</mml:mn><mml:mstyle></mml:mstyle><mml:msub><mml:mi>M</mml:mi><mml:mo>⊙</mml:mo></mml:msub></mml:mrow></mml:math></inline-formula>, satisfying the <inline-formula> <mml:math><mml:mrow><mml:mn>2</mml:mn><mml:mstyle></mml:mstyle><mml:msub><mml:mi>M</mml:mi><mml:mo>⊙</mml:mo></mml:msub></mml:mrow></mml:math></inline-formula> lower bound, and confirming that the hyperon puzzle is not fatal within this framework. The mass--radius sequences are consistent with the NICER mass--radius measurements of PSR J0740+6620 and PSR J0030+0451. We also check the tidal deformability against the upper bound inferred from GW170817, for the star with canonical mass for all the models.",
+        "categories": [
+          "nucl-th",
+          "astro-ph.HE",
+          "density-dependent RMF models",
+          "neutron stars",
+          "equation of state",
+          "Nuclear Theory",
+          "High Energy Astrophysical Phenomena"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026JPhG...53l5201S/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2511.01505",
+        "doi": "10.1088/1361-6471/aecc61",
+        "external_ids": {
+          "ads": "2026JPhG...53l5201S",
+          "arxiv": "2511.01505",
+          "doi": "10.1088/1361-6471/aecc61"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 18,
+        "tags": [
+          "引力波电磁对应体",
+          "NICER"
+        ],
+        "layer": "edge",
+        "reason": "论文核心是核物质状态方程与中子星结构，仅将 NICER 和 GW170817 作为约束背景，未涉及高能暂现源观测、触发、后随或团队任务数据，属边缘关注。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要研究 hyperonic neutron star matter 的 density-dependent relativistic mean-field 状态方程，比较 Typel (2018) 参数化，给出最大质量 2.03–2.27 M⊙，并用 NICER 对 PSR J0740+6620、PSR J0030+0451 的质量—半径测量及 GW170817 的潮汐形变上限作检验。"
+      },
+      "summary": {
+        "paper_id": "ads:2026JPhG...53l5201S",
+        "title_zh": "中子星超子物质的相对论平均场描述中标量、矢量与混合密度依赖性的系统研究",
+        "team": "",
+        "tldr": "在密度依赖的相对论平均场框架下，系统比较了 Typel (2018) 提出的全部参数化方案（涵盖标量、矢量与混合密度依赖的介子-重子耦合以及有理式和指数形式的同位旋矢量耦合），对核子物质与完整重子八重态物质进行计算；排除两个在 β 平衡核子物质中声速非因果的标量集后，其余五个模型的最大质量均在 2.03–2.27 倍太阳质量之间，满足 2 倍太阳质量观测下限，表明超子疑难在该框架内并非致命，且质量-半径关系与 NICER 对 PSR J0740+6620 和 PSR J0030+0451 的测量一致，各模型在典型质量星上的潮汐形变也满足 GW170817 给出的上限。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2025-11-03",
+        "accepted": "2026-12-09",
+        "published": "2026-12-23",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-08-13",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "2025-11-03",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114k1502A",
+        "source": "ads",
+        "title": "Confinement transition to gravitational waves in the one-flavor <inline-formula><mml:math><mml:mrow><mml:mi>S</mml:mi><mml:mi>U</mml:mi><mml:mo>(</mml:mo><mml:mn>4</mml:mn><mml:mo>)</mml:mo></mml:mrow></mml:math></inline-formula> hyperstealth dark matter theory",
+        "authors": [
+          "Ayyar, V.",
+          "Brower, R. C.",
+          "Fleming, G. T.",
+          "Ingoldby, J.",
+          "Jin, X. Y.",
+          "Matsumoto, N.",
+          "Meyer, A. S.",
+          "Neil, E. T.",
+          "Osborn, J. C.",
+          "Park, S.",
+          "Peterson, C. T.",
+          "Schaich, D.",
+          "Vranas, P.",
+          "Witzel, O.",
+          "Lattice Strong Dynamics Collaboration"
+        ],
+        "abstract": "The thermodynamics of the <inline-formula><mml:math><mml:mi>S</mml:mi><mml:mi>U</mml:mi><mml:mo>(</mml:mo><mml:mn>4</mml:mn><mml:mo>)</mml:mo></mml:math></inline-formula> gauge theory with a single flavor of fundamental quarks is analyzed on the lattice with dynamical fermion simulations, which is the low-energy sector of a realistic, strongly interacting dark matter model---hyperstealth dark matter. The gravitational wave spectrum from the first-order confinement transition in the early Universe is further calculated, where the effect of the dark sea quarks, which decrease the interface tension in the effective potential of the Polyakov loop, is shown numerically to lower the gravitational wave amplitude.",
+        "categories": [
+          "hep-lat",
+          "astro-ph.CO",
+          "hep-ph",
+          "High Energy Physics - Lattice",
+          "Cosmology and Nongalactic Astrophysics",
+          "High Energy Physics - Phenomenology"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114k1502A/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2602.23002",
+        "doi": "10.1103/x8tn-vtsl",
+        "external_ids": {
+          "ads": "2026PhRvD.114k1502A",
+          "arxiv": "2602.23002",
+          "doi": "10.1103/x8tn-vtsl"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 8,
+        "tags": [],
+        "layer": "edge",
+        "reason": "该文是早期宇宙相变原初引力波的理论格点研究，与高能暂现源及团队任务能力无实质联系，仅“引力波”关键词形似相关。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题与摘要聚焦一风味 SU(4) hyperstealth 暗物质理论的格点 QCD 热力学与早期宇宙一阶禁闭相变产生的原初引力波谱，并未涉及伽马暴、磁星、FRB、X 射线双星等暂现源观测或 GECAM/HXMT/SVOM 任务。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114k1502A",
+        "title_zh": "单味 SU(4) 超隐身暗物质理论中通向引力波的禁闭相变",
+        "team": "",
+        "tldr": "该论文在晶格上对含单个基本味夸克的 SU(4) 规范理论进行动力学费米子模拟，并计算早期宇宙一阶禁闭相变产生的引力波谱，数值表明暗海夸克会降低界面张力、进而压低引力波幅度。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-02-26",
+        "accepted": "",
+        "published": "2026-12-21",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-03-07",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "2026-02-26",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114k1702B",
+        "source": "ads",
+        "title": "Gravitational wave imprints of a high-quality axion and the origin of flavor hierarchies",
+        "authors": [
+          "Babu, K. S.",
+          "Chandrasekar, Sai Charan",
+          "Jana, Sudip",
+          "Manna, Sudip"
+        ],
+        "abstract": "Axions, arising from an anomalous global Peccei-Quinn symmetry <inline-formula><mml:math><mml:mi>U</mml:mi><mml:mo>(</mml:mo><mml:mn>1</mml:mn><mml:msub><mml:mo>)</mml:mo><mml:mrow><mml:mi>PQ</mml:mi></mml:mrow></mml:msub></mml:math></inline-formula>, offer a compelling solution to the strong <inline-formula><mml:math><mml:mi>C</mml:mi><mml:mi>P</mml:mi></mml:math></inline-formula> problem but are vulnerable to Planck-suppressed operators. Gauged Abelian flavor symmetries <inline-formula><mml:math><mml:mi>U</mml:mi><mml:mo>(</mml:mo><mml:mn>1</mml:mn><mml:msub><mml:mo>)</mml:mo><mml:mi>F</mml:mi></mml:msub></mml:math></inline-formula>, invoked to explain the flavor hierarchies via the Froggatt-Nielsen mechanism, can naturally shield the axion from such effects, yielding an accidental high-quality flavored axion with unit domain wall number. Such constructions predict two complementary signatures: (i) flavor-changing neutral currents from <inline-formula><mml:math><mml:mi>K</mml:mi><mml:mo>--&gt;</mml:mo><mml:mi>π</mml:mi><mml:mi>a</mml:mi></mml:math></inline-formula> decays, typically associated with high flavor scales <inline-formula><mml:math><mml:msub><mml:mi>Λ</mml:mi><mml:mrow><mml:mi>FN</mml:mi></mml:mrow></mml:msub><mml:mo>≳</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mi>a</mml:mi></mml:msub></mml:math></inline-formula>, and (ii) stochastic gravitational waves (GWs) sourced by the evolution and decay of gauged flavonic and axionic cosmic-string networks. In addition, global axionic strings can efficiently radiate axions, potentially accounting for the observed dark matter relic abundance. We show that the resulting characteristic plateau-valley structure in the GW spectrum provides a distinctive and powerful probe of high-quality flavored axion dark matter models, complementary to low-energy flavor experiments.",
+        "categories": [
+          "hep-ph",
+          "astro-ph.CO",
+          "astro-ph.HE",
+          "hep-ex",
+          "High Energy Physics - Phenomenology",
+          "Cosmology and Nongalactic Astrophysics",
+          "High Energy Astrophysical Phenomena",
+          "High Energy Physics - Experiment"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114k1702B/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2606.05320",
+        "doi": "10.1103/fp7z-fc2v",
+        "external_ids": {
+          "ads": "2026PhRvD.114k1702B",
+          "arxiv": "2606.05320",
+          "doi": "10.1103/fp7z-fc2v"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 8,
+        "tags": [],
+        "layer": "edge",
+        "reason": "这是粒子物理与宇宙学理论论文，随机引力波仅作为轴子暗物质/味模型探针，与团队高能暂现源及多信使后随目标无实质联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题与摘要聚焦高质量味轴子、Froggatt-Nielsen 味对称性及宇宙弦网络产生的随机引力波背景，并以 K→πa 味实验和随机 GW 谱作为模型探针；未涉及高能暂现源、引力波电磁对应体、联合触发或 GECAM/Insight-HXMT/SVOM 等任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114k1702B",
+        "title_zh": "高质量轴子与味等级起源的引力波印记",
+        "team": "",
+        "tldr": "论文提出规范阿贝尔味对称性可自然保护出单位畴壁数的高质量味轴子，并表明其预言K→πa味改变中性流及味子与轴子宇宙弦网络产生的随机引力波平台-谷结构，可互补探测此类暗物质模型。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-06-03",
+        "accepted": "",
+        "published": "2026-12-28",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-07-05",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "2026-06-03",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114k5042R",
+        "source": "ads",
+        "title": "Impact of supercooling on direct searches for dark matter and gravitational wave backgrounds",
+        "authors": [
+          "Racco, Davide",
+          "Stanzione, Alfredo"
+        ],
+        "abstract": "An interesting feature of a cosmological phase transition can be a stage of exponential expansion (supercooling). The modified expansion history and the entropy injection at reheating, can affect the final energy fraction of dark matter. In this paper, we revisit the calculation of the freeze-out and freeze-in dynamics, showing additional effects on top of the standard dilution factor if the dark matter production is completed during the supercooling stage. We explicitly show how these effects can be particularly interesting for direct detection, as the parameter space for weakly interacting massive particle (WIMP)-like candidates shifts from excluded to allowed regions, and freeze-in candidates get closer to experimental reach. A phenomenological motivation to consider supercooling is the associated gravitational wave background. The implications of a finite-duration reheating stage, when the equation of state is close to matter-domination, are a peculiar low-frequency spectrum, and its shift to lower frequencies. These effects are a complementary test of the dynamics that we study for dark matter production, and remarkably can link direct detection of dark matter and gravitational wave astronomy.",
+        "categories": [
+          "hep-ph",
+          "astro-ph.CO",
+          "hep-th",
+          "Beyond the standard model",
+          "High Energy Physics - Phenomenology",
+          "Cosmology and Nongalactic Astrophysics",
+          "High Energy Physics - Theory"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114k5042R/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2512.16809",
+        "doi": "10.1103/dfwh-2yft",
+        "external_ids": {
+          "ads": "2026PhRvD.114k5042R",
+          "arxiv": "2512.16809",
+          "doi": "10.1103/dfwh-2yft"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 5,
+        "tags": [
+          "由暂现源样本驱动的总体统计、宇宙学与基础物理应用"
+        ],
+        "layer": "edge",
+        "reason": "该文属于粒子宇宙学与随机引力波背景研究，仅与团队引力波/基础物理方向有间接主题邻近性，与高能暂现源及任务能力无实质联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要讨论宇宙相变超冷阶段、暗物质 freeze-out/freeze-in 动力学、WIMP 直接探测参数空间及低频引力波背景谱，未涉及伽马暴、磁星、FRB、X 射线双星等高能暂现源，也未使用 GECAM/Insight-HXMT/SVOM 等任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114k5042R",
+        "title_zh": "超冷对暗物质直接探测与引力波背景的影响",
+        "team": "",
+        "tldr": "本文重新计算超冷（指数膨胀）阶段暗物质的冻结与冻结入动力学，指出在超冷期间完成产生的暗物质会带来超出标准稀释因子的额外效应，使WIMP类参数空间由排除区转向允许区、冻结入候选更接近实验灵敏度，并将这一动力学与再加热阶段产生的特征低频引力波谱联系起来，实现暗物质直接探测与引力波天文学的互补检验。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2025-12-18",
+        "accepted": "",
+        "published": "2026-12-28",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-09-10",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "2025-12-18",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114l1305K",
+        "source": "ads",
+        "title": "Gravitational waves from primordial black holes: Connecting low-frequency scalar-induced signatures to high-frequency binary mergers",
+        "authors": [
+          "Kushwaha, Ashu"
+        ],
+        "abstract": "Formation of primordial black holes (PBHs) requires a significant enhancement of curvature perturbations. This enhancement generates a twofold gravitational wave (GW) signature: a low-frequency stochastic background of scalar-induced GWs (SIGWs) and a distinct high-frequency signal from subsequent PBH binary mergers. Assuming a monochromatic PBH mass function, we use PBH abundance constraints on the primordial curvature power spectrum to evaluate the stochastic SIGW background. We also compute the stochastic GW background from mergers of the corresponding PBH binaries, incorporating merger-rate suppression effects to obtain realistic estimates. Furthermore, we derive a model-independent correspondence between the characteristic frequencies of these two signals. This unified framework links these otherwise distinct GW channels, enabling the same primordial fluctuations to be probed across widely separated frequency bands.",
+        "categories": [
+          "astro-ph.CO",
+          "gr-qc",
+          "hep-ph",
+          "Cosmology and Nongalactic Astrophysics",
+          "General Relativity and Quantum Cosmology",
+          "High Energy Physics - Phenomenology"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114l1305K/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2607.01818",
+        "doi": "10.1103/5xfp-63bg",
+        "external_ids": {
+          "ads": "2026PhRvD.114l1305K",
+          "arxiv": "2607.01818",
+          "doi": "10.1103/5xfp-63bg"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 5,
+        "tags": [],
+        "layer": "edge",
+        "reason": "论文属于原初黑洞与随机引力波背景的宇宙学/引力波物理，与团队关注的高能暂现源及引力波电磁对应体没有实质联系，仅可作为背景参考。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要研究原初黑洞形成的标量诱导引力波随机背景与PBH双星并合高频信号，给出两类信号特征频率的模型无关对应关系；未涉及高能暂现源、电磁对应体、多信使触发或GECAM/Insight-HXMT/SVOM等任务。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114l1305K",
+        "title_zh": "原初黑洞产生的引力波：连接低频标量诱导特征与高频双黑洞并合",
+        "team": "",
+        "tldr": "论文在单色原初黑洞质量函数假设下，利用原初曲率功率谱的丰度限制计算标量诱导引力波低频随机背景，并计入并合率抑制效应估算相应原初黑洞双星并合的高频随机背景，同时给出两类信号特征频率的模型无关对应关系，从而统一探测同一原初扰动。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-07-02",
+        "accepted": "",
+        "published": "2026-12-24",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-07-17",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "2026-07-02",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114l3044B",
+        "source": "ads",
+        "title": "Binary neutron star mergers with SPHINCS_BSSN: Temperature-dependent equations of state and damping of constraint violations",
+        "authors": [
+          "Biswas, Bhaskar",
+          "Rosswog, Stephan",
+          "Diener, Peter",
+          "Schnabel, Lukas"
+        ],
+        "abstract": "Neutron star mergers hold the key to several grand challenges of contemporary (astro-)physics. In view of the upcoming next generation of ground-based detectors, it is crucial to keep improving theoretical predictions to harvest the full scientific returns from these investments. We introduce here a substantial update of our Lagrangian numerical relativity code SPHINCS_BSSN. Apart from changing our unit system, we add constraint-damping terms to the Baumgarte-Shapiro-Shibata-Nakamura spacetime evolution equations. We demonstrate that this measure reduces, without noteworthy computational cost, the Hamiltonian constraint violations by more than an order of magnitude. We further implement contributions to thermal energy and pressure that are based on Fermi liquid theory and contain a parametrization of the Dirac effective mass. These terms can be combined with any cold equation of state, and they enhance the physical realism of our simulations and introduce a physics-based concept of a temperature. In a set of merger simulations, we demonstrate good agreement with other temperature-dependent numerical relativity simulations. For a fixed cold equation of state and binary configuration, we find that the explored range of Dirac effective masses translates into shifts of <inline-formula><mml:math><mml:mo>~</mml:mo><mml:mn>50</mml:mn><mml:mtext> </mml:mtext><mml:mtext> </mml:mtext><mml:mi>Hz</mml:mi></mml:math></inline-formula> in the dominant postmerger gravitational-wave peak frequency.",
+        "categories": [
+          "astro-ph.HE",
+          "gr-qc",
+          "nucl-th",
+          "Astrophysics and astroparticle physics",
+          "High Energy Astrophysical Phenomena",
+          "General Relativity and Quantum Cosmology",
+          "Nuclear Theory"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114l3044B/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2601.01402",
+        "doi": "10.1103/9h78-37b9",
+        "external_ids": {
+          "ads": "2026PhRvD.114l3044B",
+          "arxiv": "2601.01402",
+          "doi": "10.1103/9h78-37b9"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 65,
+        "tags": [
+          "引力波电磁对应体",
+          "多信使触发与联合"
+        ],
+        "layer": "related",
+        "reason": "该工作为BNS并合及后并合引力波提供数值模拟方法支撑，间接服务引力波对应体与多信使研究，但主要贡献是数值相对论模拟改进而非直接的高能暂现或电磁对应体观测。",
+        "relation": "enabling",
+        "core_path": "method",
+        "evidence": "摘要介绍SPHINCS_BSSN数值相对论代码的重大更新，加入约束阻尼项和基于费米液体理论、含狄拉克有效质量参数化的温度相关EOS，并展示BNS并合模拟中后并合引力波峰值频率约50 Hz的偏移；全文未涉及电磁对应体、kilonova或高能暂现观测。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114l3044B",
+        "title_zh": "双中子星并合的 SPHINCS_BSSN 模拟：温度相关状态方程与约束违反阻尼",
+        "team": "",
+        "tldr": "更新 SPHINCS_BSSN 代码：加入 BSSN 约束阻尼与基于费米液体理论的温度相关 EOS，并用双中子星并合模拟检验其对约束、抛射物和并合后引力波的影响。",
+        "review": "",
+        "highlight": "约束阻尼几乎不增加计算成本，却把哈密顿约束违反降低一个数量级以上；新的热 EOS 可叠加到任意冷 EOS 并给出物理温度，在固定冷 EOS 下 Dirac 有效质量参数使并合后主峰频移约 50 Hz，但当前分辨率差异仍大于该信号。",
+        "relation": "",
+        "authors_en": "Bhaskar Biswas (Hamburger Sternwarte, University of Hamburg; Oskar Klein Centre, Stockholm University; Shiv Nadar Institution of Eminence), Stephan Rosswog (Hamburger Sternwarte, University of Hamburg; Oskar Klein Centre, Stockholm University), Peter Diener (Center for Computation & Technology, Louisiana State University; Department of Physics & Astronomy, Louisiana State University) et al.",
+        "corresponding_en": "",
+        "context_outlook": "SPHINCS_BSSN 从最初的广义相对论 SPH 与均匀网格版本 [[Rosswog+ 2021]]，发展到含动态网格加密和局部回归映射的 v1.0 [[Rosswog+ 2023]]，并已用于双中子星并合抛射物与多信使研究 [[Diener+ 2022]]、[[Rosswog+ 2022]]。本文延续这一 Lagrangian 数值相对论路线，把 Eulerian 框架中提出的 BSSN 约束阻尼 [[Etienne 2024]] 移植到粒子-网格混合演化中，同时采用基于费米液体理论、可叠加到任意冷 EOS 的有限温度扩展 [[Raithel+ 2019]]；该框架此前已在 Eulerian 并合模拟中用于研究热效应和有效质量参数 [[Raithel+ 2021]]、[[Raithel+ 2023]]。与固定热指数近似和不同核子有效质量处理已有较大频移不同 [[Bauswein+ 2010]]、[[Fields+ 2023]]，本文在固定冷 EOS 下只得到约 50 Hz 的系统频移，且该差异目前仍小于分辨率带来的不确定度。展望未来，随着 Advanced LIGO A+、Einstein Telescope 和 Cosmic Explorer 等下一代探测器投入使用，并合后引力波谱有望与旋近阶段冷 EOS 约束联合，探测致密物质的有限温度性质；实现这一点需要更高分辨率模拟、改进波形建模和专门的统计分析。",
+        "citations": [
+          {
+            "label": "Rosswog+ 2021",
+            "authors": "Rosswog",
+            "year": "2021",
+            "title": "SPHINCS_BSSN: a general relativistic smooth particle hydrodynamics code for dynamical spacetimes",
+            "ref": "[97] S. Rosswog and P. Diener (2021) SPHINCS_BSSN: a general relativistic smooth particle hydrodynamics code for dynamical spacetimes. Classical and Quantum Gravity 38(11), pp. 115002. External Links: Document, 2012.13954",
+            "arxiv": "2012.13954",
+            "doi": "10.1088/1361-6382/abee65",
+            "bibcode": "2021CQGra..38k5002R",
+            "url": "https://arxiv.org/abs/2012.13954",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Rosswog+ 2023",
+            "authors": "Rosswog",
+            "year": "2023",
+            "title": "The Lagrangian Numerical Relativity code SPHINCS_BSSN_v1.0",
+            "ref": "[108] S. Rosswog, F. Torsello, and P. Diener (2023) The Lagrangian Numerical Relativity code SPHINCS_BSSN_v1.0. Front. Appl. Math. Stat. 9. External Links: Document, 2306.06226",
+            "arxiv": "2306.06226",
+            "doi": "10.48550/arXiv.2306.06226",
+            "bibcode": "2023arXiv230606226R",
+            "url": "https://arxiv.org/abs/2306.06226",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Diener+ 2022",
+            "authors": "Diener",
+            "year": "2022",
+            "title": "Simulating neutron star mergers with the Lagrangian Numerical Relativity code SPHINCS_BSSN",
+            "ref": "[33] P. Diener, S. Rosswog, and F. Torsello (2022) Simulating neutron star mergers with the Lagrangian Numerical Relativity code SPHINCS_BSSN. European Physical Journal A 58(4), pp. 74. External Links: Document, 2203.06478",
+            "arxiv": "2203.06478",
+            "doi": "10.1140/epja/s10050-022-00725-7",
+            "bibcode": "2022EPJA...58...74D",
+            "url": "https://arxiv.org/abs/2203.06478",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Rosswog+ 2022",
+            "authors": "Rosswog",
+            "year": "2022",
+            "title": "Thinking Outside the Box: Numerical Relativity with Particles",
+            "ref": "[106] S. Rosswog, P. Diener, and F. Torsello (2022) Thinking Outside the Box: Numerical Relativity with Particles. Symmetry 14(6), pp. 1280. External Links: Document, 2205.08130",
+            "arxiv": "2205.08130",
+            "doi": "10.3390/sym14061280",
+            "bibcode": "2022Symm...14.1280R",
+            "url": "https://arxiv.org/abs/2205.08130",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Etienne 2024",
+            "authors": "Etienne",
+            "year": "2024",
+            "title": "Improved moving-puncture techniques for compact binary simulations",
+            "ref": "[40] Z. B. Etienne (2024) Improved moving-puncture techniques for compact binary simulations. Phys. Rev. D 110(6), pp. 064045. External Links: Document, 2404.01137",
+            "arxiv": "2404.01137",
+            "doi": "10.1103/PhysRevD.110.064045",
+            "bibcode": "2024PhRvD.110f4045E",
+            "url": "https://arxiv.org/abs/2404.01137",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Raithel+ 2019",
+            "authors": "Raithel",
+            "year": "2019",
+            "title": "Finite-temperature extension for cold neutron star equations of state",
+            "ref": "[84] C. A. Raithel, F. Ozel, and D. Psaltis (2019) Finite-temperature extension for cold neutron star equations of state. Astrophys. J. 875(1), pp. 12. External Links: 1902.10735, Document",
+            "arxiv": "1902.10735",
+            "doi": "10.3847/1538-4357/ab08ea",
+            "bibcode": "2019ApJ...875...12R",
+            "url": "https://arxiv.org/abs/1902.10735",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Raithel+ 2021",
+            "authors": "Raithel",
+            "year": "2021",
+            "title": "Realistic finite-temperature effects in neutron star merger simulations",
+            "ref": "[85] C. A. Raithel, V. Paschalidis, and F. Özel (2021) Realistic finite-temperature effects in neutron star merger simulations. Phys. Rev. D 104(6), pp. 063016. External Links: Document, 2104.07226",
+            "arxiv": "2104.07226",
+            "doi": "10.1103/PhysRevD.104.063016",
+            "bibcode": "2021PhRvD.104f3016R",
+            "url": "https://arxiv.org/abs/2104.07226",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Raithel+ 2023",
+            "authors": "Raithel",
+            "year": "2023",
+            "title": "Influence of stellar compactness on finite-temperature effects in neutron star merger simulations",
+            "ref": "[86] C. A. Raithel and V. Paschalidis (2023) Influence of stellar compactness on finite-temperature effects in neutron star merger simulations. Phys. Rev. D 108(8), pp. 083029. External Links: Document, 2306.13144",
+            "arxiv": "2306.13144",
+            "doi": "10.1103/PhysRevD.108.083029",
+            "bibcode": "2023PhRvD.108h3029R",
+            "url": "https://arxiv.org/abs/2306.13144",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Bauswein+ 2010",
+            "authors": "Bauswein",
+            "year": "2010",
+            "title": "Testing Approximations of Thermal Effects in Neutron Star Merger Simulations",
+            "ref": "[15] A. Bauswein, H. -Th. Janka, and R. Oechslin (2010) Testing Approximations of Thermal Effects in Neutron Star Merger Simulations. Phys. Rev. D 82, pp. 084043. External Links: 1006.3315, Document",
+            "arxiv": "1006.3315",
+            "doi": "10.1103/PhysRevD.82.084043",
+            "bibcode": "2010PhRvD..82h4043B",
+            "url": "https://arxiv.org/abs/1006.3315",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Fields+ 2023",
+            "authors": "Fields",
+            "year": "2023",
+            "title": "Thermal Effects in Binary Neutron Star Mergers",
+            "ref": "[42] J. Fields, A. Prakash, M. Breschi, D. Radice, S. Bernuzzi, and A. da Silva Schneider (2023) Thermal Effects in Binary Neutron Star Mergers. Astrophys. J. Lett. 952(2), pp. L36. External Links: 2302.11359, Document",
+            "arxiv": "2302.11359",
+            "doi": "10.3847/2041-8213/ace5b2",
+            "bibcode": "2023ApJ...952L..36F",
+            "url": "https://arxiv.org/abs/2302.11359",
+            "source": "ads",
+            "verified": true
+          }
+        ]
+      },
+      "dates": {
+        "preprint": "2026-01-04",
+        "accepted": "",
+        "published": "2026-12-21",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2025-12-21",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "2026-01-04",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "数值相对论代码的增量方法改进，约束阻尼与热EOS更新均属已知技术的应用拓展，且50 Hz频移信号当前小于分辨率差异，未构成改变科学认识或观测能力的重大进展。",
+        "watchlist": [],
+        "reviewed_at": "2027-01-02"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114l3049W",
+        "source": "ads",
+        "title": "Neural Bayesian updates to populations with growing gravitational-wave catalogs",
+        "authors": [
+          "Wolfe, Noah E.",
+          "Mould, Matthew",
+          "Veitch, John",
+          "Vitale, Salvatore"
+        ],
+        "abstract": "As gravitational-wave catalogs grow, they will become increasingly computationally expensive to analyze in their entirety, especially when inferring astrophysical source populations with high-dimensional, flexible models. Bayesian statistics offers a natural remedy, letting us update our knowledge of physical models as new data arrive, without reanalyzing existing data. However, doing so requires the posterior probability density of model parameters for previous observations, which is typically intractable. Here, we use variational neural posterior estimation to rapidly update the inferred population of binary black holes as data are observed in gravitational-wave detectors. We apply this approach to real and simulated catalogs analyzed with both low- and high-dimensional population models, testing the reliability of three update cadences: with new catalogs of sources, month by month during an observing run, and as each new signal arrives. We investigate the success and failure modes of neural sequential updates, finding that the robustness of updating is sensitive to the information contained in each update and that updating is most effective when performed with larger segments of data. We outline one additional scientific application enabled by Bayesian updating: identification of events that are individually informative about the population. Neural Bayesian updates to astrophysical population models also provide efficient likelihood representations for joint analyses with other data, e.g., standard-siren cosmology, and similar methods can be used to perform Bayesian stochastic background searches.",
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.HE",
+          "gr-qc",
+          "Astrophysics and astroparticle physics",
+          "Instrumentation and Methods for Astrophysics",
+          "High Energy Astrophysical Phenomena",
+          "General Relativity and Quantum Cosmology"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114l3049W/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2602.20277",
+        "doi": "10.1103/jzm3-yg88",
+        "external_ids": {
+          "ads": "2026PhRvD.114l3049W",
+          "arxiv": "2602.20277",
+          "doi": "10.1103/jzm3-yg88"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 78,
+        "tags": [
+          "多信使触发与联合",
+          "由暂现源样本驱动的总体统计、宇宙学与基础物理应用"
+        ],
+        "layer": "core",
+        "reason": "该方法直接服务引力波暂现源样本的总体统计与宇宙学/基础物理应用，属于团队可采用的时域/总体推断方法。",
+        "relation": "enabling",
+        "core_path": "method",
+        "evidence": "摘要提出用变分神经后验估计随引力波探测器新数据快速更新双黑洞群体推断，测试按星表、按月、逐信号三种更新节奏，并指出可为标准汽笛宇宙学联合分析及随机背景搜索提供高效似然表示。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114l3049W",
+        "title_zh": "对不断增长的引力波星表进行群体模型的神经贝叶斯更新",
+        "team": "",
+        "tldr": "利用归一化流变分神经后验估计实现引力波双黑洞群体参数的序贯贝叶斯更新，并在真实GWTC-4与模拟星表上检验不同更新频率及高低维模型的可靠性。",
+        "review": "",
+        "highlight": "把难以复用的后验样本转成可快速评估的神经密度，使历史数据无需重分析；系统揭示更新粒度、单次信息量与模型维度对收敛和误差累积的影响，并指出高维/单事件更新中的模式寻求及自旋倾角易失稳问题。",
+        "relation": "",
+        "authors_en": "Noah E. Wolfe (LIGO Laboratory, Massachusetts Institute of Technology; Kavli Institute for Astrophysics and Space Research, MIT; Department of Physics, MIT), Matthew Mould (Nottingham Centre of Gravity & School of Mathematical Sciences, University of Nottingham; LIGO Laboratory, MIT; Kavli Institute for Astrophysics and Space Research, MIT; Department of Physics, MIT), John Veitch (Institute for Gravitational Research, School of Physics and Astronomy, University of Glasgow) et al.",
+        "corresponding_en": "Noah E. Wolfe",
+        "context_outlook": "引力波星表快速膨胀、群体模型走向高维灵活，逐次重分析全星表的计算与显存瓶颈日益突出；GWTC-4群体分析已采用高维强/弱模型并暴露了蒙特卡洛方差与系统误差压力 [[Abac+ 2025]]。此前 [[Mould+ 2025]] 用神经变分后验在数秒内完成当前星表的群体推断，[[Leyde+ 2024]] 以条件密度估计实现快速群体推断，但固定星表规模、组合子星表会累积误差；[[Heinzel+ 2025]] 的分箱非参数模型则把灵活高维推断推向实际应用。本文把可复用的神经后验密度作为下一次分析的先验，在真实O4a数据和未来高SNR模拟星表上系统检验按星表、按月与逐事件更新，发现更新信息量不足或维度升高时误差会累积并出现模式寻求，而增大每次更新数据量、降低学习率/流规模可恢复嵌套采样结果。未来这一框架可自然扩展到标准汽笛宇宙学、随机引力波背景和连续波/全局拟合等似然可按时段分解的问题，并需进一步发展稳健的高维变分流族、自适应更新策略与近似选择函数。",
+        "citations": [
+          {
+            "label": "Abac+ 2025",
+            "authors": "Abac",
+            "year": "2025",
+            "title": "GWTC-4.0: Population Properties of Merging Compact Binaries",
+            "ref": "[6] A. G. Abac et al. (2025) GWTC-4.0: Population Properties of Merging Compact Binaries. . External Links: 2508.18083 Cited by: Appendix C, §I, §I, §IV.1, §IV.2, §IV.4, §VI.",
+            "arxiv": "",
+            "doi": "",
+            "bibcode": "",
+            "url": "",
+            "source": "",
+            "verified": false
+          },
+          {
+            "label": "Mould+ 2025",
+            "authors": "Mould",
+            "year": "2025",
+            "title": "Rapid inference and comparison of gravitational-wave population models with neural variational posteriors",
+            "ref": "[103] M. Mould, N. E. Wolfe, and S. Vitale (2025) Rapid inference and comparison of gravitational-wave population models with neural variational posteriors. Phys. Rev. D 111 (12), pp. 123049. External Links: 2504.07197, Document Cited by: §I, §I, §II.3, §III.2, §IV.3, §V.1, §VI.",
+            "arxiv": "2504.07197",
+            "doi": "10.1103/xk1z-fxnm",
+            "bibcode": "2025PhRvD.111l3049M",
+            "url": "https://arxiv.org/abs/2504.07197",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Leyde+ 2024",
+            "authors": "Leyde",
+            "year": "2024",
+            "title": "Gravitational wave populations and cosmology with neural posterior estimation",
+            "ref": "[88] K. Leyde, S. R. Green, A. Toubiana, and J. Gair (2024) Gravitational wave populations and cosmology with neural posterior estimation. Phys. Rev. D 109 (6), pp. 064056. External Links: 2311.12093, Document Cited by: §I.",
+            "arxiv": "2311.12093",
+            "doi": "10.1103/PhysRevD.109.064056",
+            "bibcode": "2024PhRvD.109f4056L",
+            "url": "https://arxiv.org/abs/2311.12093",
+            "source": "ads",
+            "verified": true
+          },
+          {
+            "label": "Heinzel+ 2025",
+            "authors": "Heinzel",
+            "year": "2025",
+            "title": "High resolution nonparametric inference of gravitational-wave populations in multiple dimensions",
+            "ref": "[68] J. Heinzel, M. Mould, S. Álvarez-López, and S. Vitale (2025) High resolution nonparametric inference of gravitational-wave populations in multiple dimensions. Phys. Rev. D 111 (6), pp. 063043. External Links: 2406.16813, Document Cited by: §II.3, §V.3, §V.3, §VI.",
+            "arxiv": "2406.16813",
+            "doi": "10.1103/PhysRevD.111.063043",
+            "bibcode": "2025PhRvD.111f3043H",
+            "url": "https://arxiv.org/abs/2406.16813",
+            "source": "ads",
+            "verified": true
+          }
+        ]
+      },
+      "dates": {
+        "preprint": "2026-02-23",
+        "accepted": "",
+        "published": "2026-12-23",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-03-07",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "2026-02-23",
+      "decision": {
+        "level": "reject",
+        "title": "",
+        "evidence": "",
+        "impact": "",
+        "reason": "方法学进展论文，提出并测试神经序贯贝叶斯更新以避免重分析历史数据，但属于计算技术增量改进，未带来已证实的突破性科学认识或观测能力改变。",
+        "watchlist": [],
+        "reviewed_at": "2027-01-02"
+      },
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114l3050G",
+        "source": "ads",
+        "title": "New framework for lightning-fast gravitational wave analysis of pulsar timing data",
+        "authors": [
+          "Gundersen, Aiden",
+          "van Haasteren, Rutger",
+          "Cornish, Neil J.",
+          "Vallisneri, Michele",
+          "Meyers, Patrick M."
+        ],
+        "abstract": "Pulsar timing array data analysis is computationally expensive, limiting the complexity of models that can be studied. As pulsar timing datasets and their respective models grow in size and sophistication, faster and scalable inference methods are essential. In this paper, we accelerate pulsar timing analyses by sampling in the space of Fourier coefficients instead of analytically marginalizing over them. Previous studies have shown the Fourier space induces a complex, high-dimensional posterior geometry, from which it is generally difficult to sample. We show that under an appropriate coordinate transformation the Fourier coefficients approximately follow a standard normal distribution, and may be efficiently sampled using a Hamiltonian Monte Carlo scheme. Under this coordinate transformation, for datasets of size and complexity comparable to the NANOGrav 15-year release, the new method produces converged posterior distributions for a range of models that include interpulsar correlations and stochastic and deterministic signals in approximately 15 minutes on an NVIDIA GeForce RTX 3090 graphics processing unit. By comparison, the legacy pulsar timing analysis software ENTERPRISE would require months of computation on a CPU cluster to analyze comparable datasets under the same joint stochastic and deterministic models.",
+        "categories": [
+          "gr-qc",
+          "Astrophysics and astroparticle physics",
+          "General Relativity and Quantum Cosmology"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114l3050G/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2607.06834",
+        "doi": "10.1103/xb4c-rpwr",
+        "external_ids": {
+          "ads": "2026PhRvD.114l3050G",
+          "arxiv": "2607.06834",
+          "doi": "10.1103/xb4c-rpwr"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 15,
+        "tags": [
+          "多信使触发与联合"
+        ],
+        "layer": "edge",
+        "reason": "论文是脉冲星计时阵列引力波数据分析的计算方法，与团队高能暂现源及 LIGO/Virgo/KAGRA 电磁对应体目标无实质联系，仅因引力波数据分析关键词而边缘相关。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要聚焦脉冲星计时阵列数据推断的加速，提出在傅里叶系数空间采样并用 Hamiltonian Monte Carlo 在约15分钟内完成 NANOGrav 15年规模数据分析；未涉及伽马暴、引力波电磁对应体、磁星、FRB、X射线双星等高能暂现源，也未使用 GECAM、Insight-HXMT、SVOM 等任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114l3050G",
+        "title_zh": "超快脉冲星计时数据引力波分析的新框架",
+        "team": "",
+        "tldr": "该论文通过将傅里叶系数空间坐标变换为标准正态分布并用哈密顿蒙特卡洛采样，把类NANOGrav 15年数据的脉冲星计时联合分析从CPU集群的数月加速到GPU上约15分钟。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-07-07",
+        "accepted": "",
+        "published": "2026-12-23",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-07-07",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "2026-07-07",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvD.114l4075C",
+        "source": "ads",
+        "title": "Beyond diagonal approximations: Improved covariance modeling for pulsar timing array data analysis",
+        "authors": [
+          "Crisostomi, Marco",
+          "van Haasteren, Rutger",
+          "Meyers, Patrick M.",
+          "Vallisneri, Michele"
+        ],
+        "abstract": "Pulsar timing array (PTA) searches for nHz gravitational-wave backgrounds typically model time-correlated noise by assuming a diagonal covariance in Fourier space, neglecting inter-frequency correlations introduced by the finite observation window. We show that this diagonal approximation can produce method-dependent shifts in estimates of spectral parameters, especially for pulsars with shallow intrinsic red noise spectra. To address these limitations, we present a method that (i) computes the time-domain autocorrelation on a coarse grid using a fast Fourier transform, (ii) interpolates it accurately to the unevenly sampled observation times, and (iii) incorporates it into a low-rank likelihood via the Sherman-Morrison-Woodbury identity. Using both analytic covariance comparisons and end-to-end simulations inspired by the North American Nanohertz Observatory for Gravitational Waves 15-year dataset, we demonstrate that our method captures frequency correlations faithfully, avoids Gibbs ringing, and yields estimates closer to the injected values in the realization studied with modest computational cost. As PTA datasets increase in sensitivity and complexity, our approach offers a practical and scalable path to fully accurate covariance modeling for current and future analyses.",
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.CO",
+          "astro-ph.GA",
+          "astro-ph.HE",
+          "gr-qc",
+          "General relativity",
+          "alternative theories of gravity",
+          "Instrumentation and Methods for Astrophysics",
+          "Cosmology and Nongalactic Astrophysics",
+          "Astrophysics of Galaxies",
+          "High Energy Astrophysical Phenomena",
+          "General Relativity and Quantum Cosmology"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvD.114l4075C/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2506.13866",
+        "doi": "10.1103/bsrw-z7qx",
+        "external_ids": {
+          "ads": "2026PhRvD.114l4075C",
+          "arxiv": "2506.13866",
+          "doi": "10.1103/bsrw-z7qx"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 8,
+        "tags": [
+          "多信使触发与联合"
+        ],
+        "layer": "edge",
+        "reason": "该文属于PTA低频引力波背景数据分析方法，与高能暂现源、引力波电磁对应体及团队GECAM/Insight-HXMT/SVOM等任务目标无实质联系。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要聚焦脉冲星计时阵列（PTA）对nHz引力波背景搜索中的协方差建模，针对有限观测窗口导致的频率间相关性提出改进方法，并使用NANOGrav 15年数据模拟验证。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvD.114l4075C",
+        "title_zh": "超越对角近似：脉冲星测时阵列数据分析中改进的协方差建模",
+        "team": "",
+        "tldr": "该论文针对脉冲星测时阵列数据分析中惯用的傅里叶空间对角协方差近似，提出了一种用快速傅里叶变换在粗网格上计算时域自相关、进行精确插值，并借助 Sherman-Morrison-Woodbury 恒等式以低秩似然方式纳入的方法，从而准确刻画有限观测窗口导致的频率相关性并避免 Gibbs 振铃，仿真显示其能以适度计算成本给出更接近注入值的光谱参数估计。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2025-06-16",
+        "accepted": "",
+        "published": "2026-12-24",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2025-07-03",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "2025-06-16",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026PhRvP..26f4077E",
+        "source": "ads",
+        "title": "Clock-noise cancellation in heterodyne links between optical cavities for spaceborne gravitational-wave telescopes",
+        "authors": [
+          "Enomoto, Yutaro",
+          "Shibai, Subaru",
+          "Izumi, Kiwamu"
+        ],
+        "abstract": "Spaceborne gravitational-wave telescopes are key to extend the observation band below <inline-formula><mml:math><mml:mn>10</mml:mn><mml:mrow><mml:mtext> </mml:mtext></mml:mrow><mml:mi>Hz</mml:mi></mml:math></inline-formula>. The use of intersatellite optical cavities linked by heterodyne interferometry is a promising approach to reach the sensitivity level of <inline-formula><mml:math><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>-</mml:mo><mml:mn>22</mml:mn></mml:mrow></mml:msup><mml:mo>/</mml:mo><mml:msqrt><mml:mi>Hz</mml:mi></mml:msqrt></mml:math></inline-formula> in the decihertz band. While heterodyne interferometry is advantageous for relaxing arm-length control requirements, it introduces susceptibility to clock jitter, which can be a significant noise source. In the back-linked Fabry-Perot (BLFP) interferometer aiming at the decihertz band, the required clock stability exceeds that of current space-qualified oscillators by more than an order of magnitude. We propose a clock-noise cancellation scheme that uses two heterodyne signals with positive and negative beat-note frequencies, naturally obtained using both the incoming and outgoing laser beams of the arm cavities without additional clock modulation schemes. By forming a weighted combination of these signals with time-dependent coefficients, clock jitter contributions are eliminated while preserving gravitational-wave information. We present the theoretical framework, analyze performance under realistic arm-length drifts, and validate the approach through time-domain simulations using parameters from the B-DECIGO concept. Results show that the synthesized signal recovers the original sensitivity and even improves the signal-to-noise ratio by a factor of <inline-formula><mml:math><mml:msqrt><mml:mn>2</mml:mn></mml:msqrt></mml:math></inline-formula> for shot noise.",
+        "categories": [
+          "astro-ph.IM",
+          "gr-qc",
+          "physics.optics",
+          "Instrumentation and Methods for Astrophysics",
+          "General Relativity and Quantum Cosmology",
+          "Optics"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026PhRvP..26f4077E/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2604.17766",
+        "doi": "10.1103/b5p9-y6lv",
+        "external_ids": {
+          "ads": "2026PhRvP..26f4077E",
+          "arxiv": "2604.17766",
+          "doi": "10.1103/b5p9-y6lv"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 28,
+        "tags": [
+          "多信使触发与联合"
+        ],
+        "layer": "edge",
+        "reason": "该文属于空间引力波探测器光干涉噪声抑制的仪器方法，与团队高能暂现源科学目标及现役任务能力无实质直接联系，仅可作为多信使引力波探测的远期背景。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "标题与摘要聚焦空间引力波望远镜中光学腔外差链路的时钟噪声消除，提出利用正负拍频信号加权组合抑制时钟抖动，并以 B-DECIGO 参数进行时域仿真；未涉及伽马暴、引力波电磁对应体、磁星、FRB、X射线双星或 GECAM/Insight-HXMT/SVOM 等任务观测与触发。"
+      },
+      "summary": {
+        "paper_id": "ads:2026PhRvP..26f4077E",
+        "title_zh": "空间引力波望远镜光腔间外差链路的时钟噪声消除",
+        "team": "",
+        "tldr": "提出一种无需额外时钟调制、利用臂腔入射与出射激光自然获得的正负拍频双外差信号加权组合来消除时钟抖动的方案，理论分析并经B-DECIGO参数时域仿真验证，可恢复原灵敏度并在散粒噪声下使信噪比提升√2倍。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-04-20",
+        "accepted": "",
+        "published": "2026-12-28",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-04-21",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "2026-04-20",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2026RScI...97l4504S",
+        "source": "ads",
+        "title": "Successful irradiation campaign on PRobe far-infrared mission for astrophysics (PRIMA)/PRIMAger kinetic inductance detectors with the detector irRAdiation cryogenic faciLity for astrophysics (DRACuLA)",
+        "authors": [
+          "Sauvage, Valentin",
+          "Besnard, Anaïs",
+          "Conenna, Giulia",
+          "Karatsu, Kenichi",
+          "Yates, Stephen J. C.",
+          "Ferrari, Lorenza",
+          "Maffei, Bruno"
+        ],
+        "abstract": "Detector irRAdiation Cryogenic faciLity for Astrophysics is a mobile dilution refrigerator platform developed at the Institut d'Astrophysique Spatiale to expose sub-Kelvin detectors to particle beams at their nominal operating temperature, in the range 50--300 mK. We report on its design, beamline integration at the Particle Therapy Research Center in Groningen, and the operational performance achieved during the September 2025 irradiation campaign on kinetic inductance detector arrays developed by SRON for the PRIMA mission. The detector samples were maintained at 120 mK throughout a 12-hour proton irradiation run at 184 MeV. The scientific results of this campaign are reported in a companion paper.",
+        "categories": [
+          "astro-ph.IM",
+          "Instruments and Techniques for Astronomy and Astrophysics; Gravity and Gravitational Waves Detection; Space Probes",
+          "Remote Sensing",
+          "Instrumentation and Methods for Astrophysics"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2026RScI...97l4504S/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2604.23216",
+        "doi": "10.1063/5.0345246",
+        "external_ids": {
+          "ads": "2026RScI...97l4504S",
+          "arxiv": "2604.23216",
+          "doi": "10.1063/5.0345246"
+        },
+        "pubdate": "2026-12-00"
+      },
+      "score": {
+        "score": 5,
+        "tags": [
+          "任务方法"
+        ],
+        "layer": "edge",
+        "reason": "该文是远红外空间任务探测器的辐照测试与低温仪器方法，与高能暂现源科学及团队任务能力无实质联系，仅属仪器方法背景。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要报告的是为 PRIMA/PRIMAger 远红外动能电感探测器（KID）开展粒子束辐照的移动稀释制冷平台 DRACuLA，探测器在 120 mK 下接受 184 MeV 质子辐照 12 小时；标题和摘要均未涉及伽马暴、引力波对应体、磁星、FRB、X 射线双星或其他高能暂现源，也未涉及 GECAM、Insight-HXMT、SVOM 等团队任务。"
+      },
+      "summary": {
+        "paper_id": "ads:2026RScI...97l4504S",
+        "title_zh": "利用天体物理探测器辐照低温装置（DRACuLA）对PRIMA/PRIMAger动力学电感探测器成功开展辐照实验",
+        "team": "",
+        "tldr": "本文介绍了法国天体物理空间研究所研制的可移动稀释制冷平台DRACuLA的设计、在格罗宁根粒子治疗研究中心的束流线集成，以及在2025年9月辐照实验中保持SRON为PRIMA任务研制的动力学电感探测器阵列于120 mK、接受12小时184 MeV质子束照射的运行性能。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-04-25",
+        "accepted": "",
+        "published": "2026-12-24",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "2026-04-25",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    },
+    {
+      "paper": {
+        "id": "ads:2027PhyS..102a5003D",
+        "source": "ads",
+        "title": "Strong lensing and quasinormal modes of a black hole with a global monopole",
+        "authors": [
+          "Devi, Irengbam Roshila",
+          "Media, Ningthoujam",
+          "Singh, Yenshembam Priyobarta",
+          "Singh, Telem Ibungochouba"
+        ],
+        "abstract": "In this paper, we investigate various key aspects of a static and spherically symmetric black hole with a global monopole. Firstly, we analyze the deflection angle in the strong field limit of a spacetime with a global monopole. It shows that the angle of deflection increases when the two characteristic parameters for the monopole configuration, <inline-formula> <mml:math><mml:mrow><mml:mi>η</mml:mi></mml:mrow></mml:math></inline-formula> and <inline-formula> <mml:math><mml:mrow><mml:mi>λ</mml:mi></mml:mrow></mml:math></inline-formula>, increase. The influence of the global monopole parameter on the lensing observables and the black hole shadow is studied. This shows that a larger monopole parameter corresponds to larger shadow radii. The dynamics of timelike geodesics is also investigated in the spacetime. General circular orbits and the innermost stable circular orbits (ISCOs) of timelike particles are discussed, highlighting that the monopole parameter significantly affects the circular orbits and the ISCO. In particular, it is observed that the radius of ISCO rises monotonically with <inline-formula> <mml:math><mml:mrow><mml:mi>η</mml:mi></mml:mrow></mml:math></inline-formula>. In addition, the Lyapunov exponent is used to analyze the stability of timelike geodesics. We also determine the quasinormal modes (QNMs) under electromagnetic perturbations for different values of <inline-formula> <mml:math><mml:mrow><mml:mi>η</mml:mi></mml:mrow></mml:math></inline-formula>. Our findings indicate that increasing the monopole parameter gives rise to electromagnetic perturbations with more slowly damped oscillations. To further validate the derived QNM spectrum, we discuss the time-domain evolution of the perturbation, confirming the presence of the characteristic quasinormal ringing followed by late-time power-law tails. Finally, comparison with the EHT observations of M87* and Sgr A* determines the parameter combinations of <inline-formula> <mml:math><mml:mrow><mml:mi>η</mml:mi></mml:mrow></mml:math></inline-formula> and <inline-formula> <mml:math><mml:mrow><mml:mi>λ</mml:mi></mml:mrow></mml:math></inline-formula> compatible with current observations, and the observational prospects of the strong-lensing observables are discussed.",
+        "categories": [
+          "gr-qc",
+          "global monopole",
+          "strong gravitational lensing",
+          "ISCO",
+          "effective potential",
+          "timelike geodesic",
+          "quasinormal modes",
+          "General Relativity and Quantum Cosmology"
+        ],
+        "published": "2026-12-31",
+        "url": "https://ui.adsabs.harvard.edu/abs/2027PhyS..102a5003D/abstract",
+        "pdf_url": "https://arxiv.org/pdf/2604.05686",
+        "doi": "10.1088/1402-4896/aec8b9",
+        "external_ids": {
+          "ads": "2027PhyS..102a5003D",
+          "arxiv": "2604.05686",
+          "doi": "10.1088/1402-4896/aec8b9"
+        },
+        "pubdate": "2027-01-00"
+      },
+      "score": {
+        "score": 3,
+        "tags": [],
+        "layer": "edge",
+        "reason": "该文属于广义相对论黑洞时空与透镜/准正规模理论研究，与高能暂现源科学及 GECAM/Insight-HXMT/SVOM 等任务能力无实质联系，仅为背景性邻近理论。",
+        "relation": "contextual",
+        "core_path": "",
+        "evidence": "摘要研究带全局单极子的静态球对称黑洞的强引力透镜、阴影、类时测地线、ISCO 与电磁扰动准正规模，仅将 M87* 和 Sgr A* 的 EHT 观测用于参数约束，未涉及高能暂现源、爆发、触发、后随或团队任务数据。"
+      },
+      "summary": {
+        "paper_id": "ads:2027PhyS..102a5003D",
+        "title_zh": "带整体单极子的黑洞的强引力透镜与准正规模",
+        "team": "",
+        "tldr": "研究了含整体单极子黑洞的强场偏折、阴影、类时测地线与ISCO、电磁扰动准正规模及时间演化，并结合EHT对M87*和Sgr A*的观测限制单极子参数。",
+        "review": "",
+        "highlight": "",
+        "relation": "",
+        "authors_en": "",
+        "corresponding_en": "",
+        "context_outlook": "",
+        "citations": []
+      },
+      "dates": {
+        "preprint": "2026-04-07",
+        "accepted": "2026-12-01",
+        "published": "2026-12-29",
+        "published_precision": "day",
+        "published_source": "crossref-online",
+        "received": "2026-05-07",
+        "ingested": "2027-01-02"
+      },
+      "archive_date": "2026-04-07",
+      "decision": null,
+      "review_attempts": 0,
+      "decision_final": false
+    }
+  ]
+}
